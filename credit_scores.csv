@@ -1,0 +1,2001 @@
+score_id,customer_id,score,score_date,provider,risk_category,bureau_report_id,score_band,credit_utilization,total_credit_accounts,delinquent_accounts,hard_inquiries,monthly_debt,report_expiry_date,model_version,override_flag
+CS00001,C00252,529,02-09-2022,Internal,, MISSING ,Poor,0.5,-1,,2,-100,31-12-2026,,N
+CS00002,C00497,score unavailable,NULL,,High,,Poor,high,5,3,many,1000,bad_date,  ,N
+CS00003,C00608,,NULL,Experian,Low,,Excellent,-0.1,,1,-1,5000,18-11-2027,v2,N
+CS00004,C00683,,06-05-2020,Internal,Medium,MISSING,Good,0.5,-1,1,many,25000,31-12-2026,,N
+,C00474,999,19-11-2025,,Low,,Good,high,5,1,many,,31-12-2026,,Y
+CS00006, C00127 ,728,12-01-2022,CIBIL,,unknown,Poor,0.1,,,0,-100,18-11-2027,v2,
+CS00007,C00853,999,26-01-2020,Experian,Low,unknown,Excellent,0.5,5,0,0,1000,,v2,TRUE
+CS00008,C00463,999,06-04-2026,,Medium,,,0.5,1,0,many,-100,,V1,TRUE
+CS00009,C01022,665,14-08-2021,,,,GOOD,0.5,5,1,0,5000,31-12-2026,,TRUE
+CS00010,C01149,score unavailable,18-01-2022,,  ,unknown,GOOD,1.2,10,3,0,debt_unknown,bad_date,,
+CS00011,,897,13-11-2023,,,MISSING,Poor,0.1,ten,three,,-100,31-12-2026,V1,
+CS00012,C00829,999,13-06-2025,Internal,,,GOOD,,5,1,many,-100,,v1,
+,C01078,score unavailable, 2023-11-24 ,,Low,,Poor,0.1,5,,0,5000,,v2,Y
+CS00014, C00808 ,score unavailable,NULL,Experian,Low,MISSING,,,-1,0,,5000,18-11-2027,,N
+CS00015,C00951,,11-10-2020,,,, Poor ,-0.1,10,1,-1,25000,31-12-2026,v1,N
+CS00016,C00216,999,30-03-2024,Internal,Medium,unknown,GOOD,high, ten ,three,0,1000,18-11-2027,v2,
+CS00017,C01208,789,26-03-2025,Internal,Low,,GOOD,,-1,0,0,5000,31-12-2026,V1,
+CS00018,C01025,999,15-04-2020,,High,MISSING, Poor ,-0.1,ten,3,5,debt_unknown,18-11-2027,,TRUE
+CS00019,C00949,563,03-02-2026,Experian,,,Good,high,ten,three,-1,debt_unknown,31-12-2026,v2,
+CS00020,C00222,999,03-06-2024,Internal,Medium,,Good,0.5,ten,3,2,5000,,V1,
+CS00021,NULL,score unavailable,05-04-2024,Internal,Medium, unknown ,,1.2,-1,3,2,-100,18-11-2027,V1, N 
+CS00022,C01803,,03-07-2021,CIBIL,High,,Good,-0.1,5,0,0,25000,,v1,TRUE
+CS00023,C01536,score unavailable,23-02-2021,,Low,MISSING,Good,high,ten,three,many,1000,,V1,
+CS00024,C00691,score unavailable,,Experian,,,,1.2,10,0,5,debt_unknown,,v2,  
+CS00025,C01693,999,14-10-2026,,High,, Excellent ,0.1,,0, many ,5000,31-12-2026,,Y
+CS00026,,999,20-03-2026,Experian,High,,Excellent,0.1,-1,three,2,5000,,V1,
+CS00027,C00711,999,04-04-2021,CIBIL,Low, unknown ,,0.5,1,1,-1,5000,18-11-2027,V1,  
+CS00028,C00470,,15-09-2024,Internal,High,,,1.2,ten,-1,many,5000, bad_date ,,
+CS00029,C01114,845,26-12-2022,Internal,Medium,MISSING,,0.1,10,-1,,5000,18-11-2027,v2,N
+CS00030,C01609,,20-06-2025,CIBIL,Low,unknown,,,,3, many ,25000,,v1,TRUE
+,C00356,NULL,11-04-2021,Internal,High,,Excellent,high,ten,3,5,,18-11-2027,V1,TRUE
+,C00662,score unavailable,10-03-2020,CIBIL,,unknown,,high,5,-1,many,25000,31-12-2026,,
+CS00033,INVALID_G7ZXA,,27-05-2020,,High,,,0.1,,3,-1,1000, 2027-11-18 ,,
+CS00034,C01206,NULL,21-07-2022,Internal,Medium,unknown,Good,1.2,-1,1,-1,debt_unknown,bad_date,,Y
+CS00035,C01203,791,07-07-2024,, Low ,,,1.2,-1,,many,5000,,v1,TRUE
+CS00036,C00454,score unavailable,NULL,Internal,Medium, unknown ,Good,0.1,,1,many,debt_unknown,31-12-2026,v2, N 
+CS00037,C00608,,13-12-2022,,Medium,,,high,,3,-1,5000,31-12-2026,v2,N
+CS00038,INVALID_UJOYC,NULL,11-03-2021,CIBIL,,unknown,GOOD,-0.1,,0,many,-100,,,Y
+CS00039,C01506,999, 2024-06-19 ,,,MISSING,Poor,0.5, ten ,0,-1,,18-11-2027,,
+CS00040,C00665,,10-11-2021,Experian,Medium,,GOOD,-0.1,10,,many,debt_unknown,31-12-2026,V1,N
+NULL,,score unavailable,27-02-2026,CIBIL,Medium,,Poor,1.2,,3,,5000,31-12-2026,v1,
+ CS00042 ,C00510,,30-01-2021,Internal,Medium,,GOOD,1.2,ten,-1,many,5000,bad_date,v1,TRUE
+CS00043,C01649, score unavailable ,20-07-2020,,Medium,,Excellent,1.2,ten,1,2,,bad_date,,TRUE
+CS00044,C01199,,18-09-2023,CIBIL,,,GOOD,high,,1,0,1000,,,
+ CS00045 ,C00058,score unavailable,15-08-2026,CIBIL,Medium,,Excellent,,,,5,1000,  ,v2,N
+CS00046,C01143,999,07-03-2025,Experian,High,unknown, Poor ,,10,three,2,,bad_date,,N
+CS00047, C01640 ,888,15-11-2022,,High,unknown,,0.1,,, many ,5000,bad_date,v1,Y
+CS00048,C01928,999,,Internal,,,,0.5,10,-1,0,-100,bad_date,,
+CS00049, C01787 ,999,06-07-2022,,,unknown,GOOD,1.2,,0,-1,25000,,v1,TRUE
+CS00050,C01248,448,05-07-2025,Experian,Medium,unknown,,,-1,0,2,,bad_date, v1 ,
+CS00051,C01786,score unavailable, 2021-10-08 ,CIBIL,Medium,MISSING,Poor,-0.1,5,three,-1,25000,,v1,TRUE
+CS00052,C01553,999,24-01-2025,Experian,,MISSING,Good,high,10,0,many,25000,,,N
+CS00053,C00658,999,18-10-2023,CIBIL,High,unknown,GOOD,1.2,10,1,2,25000,,V1,N
+CS00054,C00853,,26-03-2022,Internal,Medium,unknown,,0.1,-1,,5,, bad_date ,v2,
+CS00055,C01165,score unavailable, 2021-10-28 ,,High,unknown, Poor ,0.1,-1,0,,debt_unknown,31-12-2026, v2 ,Y
+CS00056,C00050,  ,NULL,Internal,Medium,,Poor,,5,3,2,-100,,,TRUE
+CS00057,C01876,,01-05-2025,CIBIL,Medium, MISSING ,,0.1,1,1,many,1000, bad_date ,v2,Y
+CS00058,C00931,,06-12-2022,CIBIL,,unknown,Excellent,0.5,,1,5,25000, 2027-11-18 ,,TRUE
+CS00059, C00608 ,999,09-07-2022,CIBIL,,,Poor,1.2,1,3,-1,-100,,V1,
+CS00060,INVALID_ZM9PY,score unavailable,10-07-2021,Experian,High,unknown,,0.5,ten,0,,,,,Y
+CS00061,C00116, score unavailable ,03-05-2026,Experian,Low,MISSING, GOOD ,-0.1,-1,1,many,,bad_date,,TRUE
+CS00062,C01975,score unavailable,NULL,Experian,Low,,Excellent,high,ten, three ,5, debt_unknown ,31-12-2026,,N
+CS00063,C01313,score unavailable,06-02-2024,,,,,-0.1,5,1,,-100,18-11-2027,,
+,C01250,999,06-02-2023,Experian,NULL,,Excellent,high,10,0,2,5000,,v1, TRUE 
+CS00065,C00301,687,01-05-2022,Internal,Low,unknown,Excellent,0.1,5,three,5,25000,,,
+NULL,C01522,score unavailable,11-03-2026,Experian,Low,,Good,0.1,-1,1,,1000,bad_date,,N
+CS00067,C01581,score unavailable,07-04-2022,CIBIL,Medium,unknown,Good,,-1,three,0,5000,bad_date,,
+CS00068,C01950,999,16-06-2022,CIBIL,Low,,Excellent,0.5,,three,0,-100,,,
+CS00069,C01609,,11-03-2021,Internal,Low,unknown,Good,1.2,1,-1,-1,-100,,v1,Y
+CS00070,C00012,score unavailable,13-01-2023,Experian,High,,GOOD,1.2,-1,0,0,5000,  ,v2,TRUE
+NULL,C00756,,26-01-2021,,,MISSING,,high,1,1,0,5000,,v2,N
+CS00072,C01548,637,12-01-2020,Experian,Low,MISSING,GOOD,0.1,1,-1,2,25000,18-11-2027,v1,Y
+CS00073,INVALID_EEGEJ,,01-05-2026,Experian,High,, Excellent ,0.1,ten,-1,many,debt_unknown,,,
+CS00074,C00825,893,22-10-2022,,, unknown ,Good,1.2,5,3,5,5000, 2026/12/31 ,,N
+CS00075,C01175,score unavailable,25-01-2024,Internal,,unknown,Poor,0.5,-1,3,-1,-100,bad_date,v1,TRUE
+CS00076,C00856,670,20-12-2025,Experian,,unknown,GOOD,0.5,,1,5,1000,18-11-2027,v1,
+CS00077,C00167,score unavailable,08-06-2021,CIBIL,NULL,unknown,  ,0.1,5,1,2,debt_unknown,,,Y
+CS00078,INVALID_Z5OBB,,12-09-2020,,Low,MISSING,Excellent,0.1,1,three,-1,5000,,V1,N
+CS00079,NULL,score unavailable,15-01-2021,Internal,Low,,Good,0.1,ten,1,-1,5000,18-11-2027,v1,  
+,C00653,652,26-07-2022,CIBIL, Low ,MISSING,Excellent,0.5,1,0,5,,,,TRUE
+CS00081,C01448,,25-01-2023,CIBIL,,,Poor,,10,0,0,25000,,V1,
+CS00082,C01107,score unavailable,11-05-2023,,Medium,,,-0.1,,0,,5000,,v2,TRUE
+CS00083,C00739,849,14-11-2024,,,unknown,Excellent, high ,10,0,,25000,,v1,
+CS00084,C00574,898,17-02-2021, CIBIL ,Low,unknown,Good,0.1,1,-1,0,1000,31-12-2026,V1,Y
+CS00085, C01222 ,NULL,14-02-2024,,,, Excellent ,,10,-1,many,-100,31-12-2026,v2,TRUE
+CS00086,C01285,695,19-03-2024,NULL,Medium,unknown,GOOD,1.2,ten,,2,1000,,v1,
+CS00087,C01821,323,16-07-2023,CIBIL,,,GOOD,high,-1,0,5,,,,N
+CS00088,C00563,XYZ999,25-06-2025,,Medium,,Good,0.1,5,3,many,,18-11-2027,V1,
+CS00089,C00432,886,27-07-2021,Experian,,, Excellent ,0.5,ten,1,many,debt_unknown,,  ,
+CS00090,C01698,,22-01-2025,CIBIL,Low,MISSING,,1.2,1,0,5,5000,,V1,
+CS00091,C00179,XYZ999,01-05-2020,Internal,,,Poor,-0.1,1,-1,many,debt_unknown,18-11-2027,,N
+CS00092,C01908,,11-01-2024,CIBIL,Medium,unknown,GOOD,,ten,1,2,1000,,v2,Y
+CS00093,C01033,,03-11-2024,Internal,Low,MISSING,,0.1,10,1,5,25000,,v2,N
+CS00094,C01553,999,16-01-2024,Internal,Low,,Poor,0.5,ten,0, many ,25000,31-12-2026,v1,N
+CS00095,C00585,611,11-07-2022,Experian,High, unknown ,Poor,,5,0,many,1000,31-12-2026,,N
+CS00096,C00366,559,04-01-2020,Experian,,,  ,-0.1,1,-1,5,,18-11-2027,,Y
+CS00097,NULL,999,,Experian,Medium,unknown,,1.2,10,1,5,5000,18-11-2027,v2,
+CS00098,, score unavailable ,01-09-2023,Experian,Low,,,1.2,5,3,,-100,31-12-2026,V1,
+CS00099,C00946,,09-05-2022,CIBIL,,MISSING,GOOD,,5,0,many,debt_unknown,18-11-2027,,
+,C01677,XYZ999,19-09-2024,CIBIL,,unknown,Excellent,0.5,5,three,many,1000,18-11-2027,,N
+CS00101,C00758,464,03-01-2020,Experian,High,MISSING,,high,,,many,1000,,v1,TRUE
+CS00102,C00245,810,20-05-2020,Internal,Medium,unknown,,-0.1,10,,,25000,,,
+CS00103,C00116,372,08-01-2020,CIBIL,Low,unknown,Good,high,10,,2,5000,18-11-2027,v1,TRUE
+CS00104,C00085,score unavailable,11-03-2021,CIBIL,High,,Poor, high ,ten,-1,2,,,,Y
+CS00105,C00079,,15-02-2026,Internal,Medium,MISSING,Excellent,0.5,10,3, many ,5000,31-12-2026, v2 ,TRUE
+CS00106,C01758,,13-11-2022,,Medium,,Poor,1.2,ten,1,0,1000,, V1 ,TRUE
+CS00107,C01055,999,08-08-2024,Experian,,MISSING,,,,0,,5000, 2026/12/31 ,v1,
+CS00108,C00080,999,02-08-2020,CIBIL,,MISSING,GOOD,1.2,-1,1,0,5000,18-11-2027,,Y
+CS00109,C01257,NULL,06-09-2026,,High,unknown,,-0.1,ten,,0,debt_unknown,18-11-2027,,  
+CS00110,C01294,score unavailable,,,Low, unknown ,,0.5,ten,-1,many,,,V1,
+CS00111,C01085,859,15-01-2026,CIBIL,High,,GOOD,-0.1,5,-1,0,-100,18-11-2027,,
+CS00112,C00056,999,NULL,CIBIL,Low,MISSING,Poor,,5,-1,many,debt_unknown,,v2,
+CS00113,C01077,498,14-10-2021,Experian,Medium, unknown ,Poor,,10,-1,many,-100,,,
+CS00114,NULL,,,Experian,, unknown ,Good,high,-1,-1,many,5000,31-12-2026,,TRUE
+CS00115,C00565,999,10-07-2023,Internal,Medium, MISSING ,Poor,-0.1,,-1,,25000,18-11-2027,v1,
+CS00116,C01755,999,04-04-2023,Internal,High,,GOOD,,-1,,-1,25000,,,
+CS00117,C00902,999,04-09-2020,,Medium,,GOOD,0.1,,three, many ,5000,,v2,
+ CS00118 ,C00491,354,29-10-2023,Internal,Low,  ,,,1,three,-1,5000,31-12-2026,,Y
+CS00119,C00342,674,02-05-2020,Internal,High,MISSING,,,10,0,2,25000,,v1,
+CS00120,C00935,660,18-10-2023, Internal ,High,  ,GOOD,0.5,ten,3,many,-100,,,N
+CS00121,C01593,538, 2023-02-18 ,Experian,Medium,MISSING,Excellent,0.5,1,-1,2,,31-12-2026,v2,Y
+CS00122,C01897,,17-01-2021,Internal,,,Good,0.1,1,,,,18-11-2027,,TRUE
+CS00123,INVALID_GWCO2,score unavailable,30-12-2025,Internal,Low,,Excellent,-0.1,ten,,0,-100,bad_date,v1,
+CS00124,,score unavailable,02-04-2023, CIBIL ,Low,MISSING,GOOD,high,,-1,0,debt_unknown,,,TRUE
+CS00125,C00199,score unavailable,18-01-2020,Experian,Medium,,,0.5,5,three,-1,debt_unknown,bad_date,v1,Y
+CS00126,C01573,999,23-02-2023,Experian,High,,GOOD,0.1,1, three ,2,5000,,,
+ CS00127 ,C01347,NULL,18-08-2026,CIBIL,High, MISSING ,GOOD,0.5,1,3,5, debt_unknown ,,V1,
+CS00128,C00199,score unavailable,,Internal,High,unknown, GOOD ,1.2,-1,,many,-100, 2027-11-18 ,v2,TRUE
+CS00129,INVALID_93REZ,999,25-05-2023, Internal ,Low,,Excellent,-0.1,1,,5,25000,31-12-2026,,Y
+CS00130,C01991,score unavailable,26-04-2026,Internal,Low,,GOOD,,5,3,0,1000,,,
+CS00131,C01180,,25-07-2021,Experian,High,,Poor,0.5,,three,-1,debt_unknown,, v2 ,
+CS00132,C01491,NULL,09-09-2020,Internal,High,,,high,ten,-1,5,debt_unknown,,v2,
+CS00133,C00048,999,13-09-2020,Internal,High, MISSING ,Excellent,,,three,,1000,,,
+CS00134,C00473,score unavailable,15-09-2024,Experian,High,,GOOD,high,10,-1,many,1000,,, TRUE 
+CS00135,C01141,,07-12-2023,Experian, Low ,unknown,Poor,-0.1,,0,5,debt_unknown,bad_date,v2,
+CS00136,C02000,824,23-08-2025,Internal,High,,Excellent,high,10,three,0,-100,18-11-2027, V1 ,N
+CS00137,C00254,score unavailable,04-02-2022,CIBIL,,,Poor,1.2,5,,,1000,bad_date,v2,
+CS00138,C00101,score unavailable,18-04-2024, Experian ,,,,0.5,ten,-1,5,debt_unknown,bad_date,v2,
+CS00139,C01724,,06-06-2023,CIBIL,Low,,Good,0.5,10,,,5000,18-11-2027,,Y
+CS00140,C01765,999,26-09-2026,,Low,,  ,1.2,1,three,5,,18-11-2027, V1 ,N
+CS00141,C00599,999,19-04-2026,Internal,High,,Excellent,high,1,-1,many,,,V1,N
+CS00142,C00291,999,21-12-2025,Experian,Low,MISSING,GOOD,-0.1,-1,-1,2,5000,18-11-2027,v2,Y
+CS00143,C00459,,NULL,,Low,,Poor,,5,,,1000,,,
+CS00144,C01397,,,  ,NULL,,Good,0.1,5,three,0,,bad_date,,N
+CS00145,C01492,score unavailable,06-02-2021,NULL,,unknown,,0.5,ten,3,2,5000,bad_date,V1,
+CS00146,C00209,419,09-04-2024,Internal,NULL,,Poor,0.5,,,,25000,bad_date,,Y
+CS00147,C00451,, 2021-01-11 ,Experian,High,unknown,Excellent,-0.1,5,-1,2,5000,,,
+CS00148,C00745,999,04-08-2021,CIBIL,High,,Excellent,,,1,2,1000,bad_date,v1,N
+CS00149,C01398,,03-09-2021,,,,Good,1.2,ten,-1,many,-100,18-11-2027,v2,N
+CS00150,C00188,633,17-09-2023,, Low ,MISSING,Good,1.2,5,three,0,25000,bad_date,v2,TRUE
+CS00151,C01238,,23-09-2020,Internal,,unknown,,0.1,,-1,,,,,Y
+CS00152,C01734,score unavailable,20-12-2021,CIBIL,Low, unknown ,Poor,-0.1,,,-1,debt_unknown,bad_date,,N
+CS00153,C00905,999,24-10-2023,,Low,MISSING,GOOD,0.1,1,3,5,debt_unknown,,,
+CS00154,C00030,score unavailable,08-11-2023,Internal,High,,Good,,ten,3,,debt_unknown,18-11-2027,,
+CS00155,C00694,score unavailable,02-11-2020,Internal,High,,Poor,0.1,ten,3,many,1000,,v2,TRUE
+CS00156,C01576,999,04-10-2024,Experian,Medium,unknown, Excellent ,0.5,-1,three,2,25000,bad_date,,Y
+CS00157,C01758,572,08-08-2024,,,,  ,high,,-1,5,1000,18-11-2027,v1,  
+CS00158,C00396,,21-08-2022,Experian,Low,,Poor,-0.1,1,,-1,-100,18-11-2027, v2 ,
+CS00159,C00304,,20-07-2021,Experian,Low,,Good,high,5,,0,,31-12-2026,,N
+CS00160, C00980 ,,,Internal,NULL,,,0.1,ten,0,-1,5000,,,
+CS00161,NULL,NULL,18-02-2022,Experian,Low,unknown,,,10,three,,-100,,v1,TRUE
+CS00162,C00342,856,03-08-2025,Internal,High,MISSING,GOOD,1.2,,-1,-1,5000,31-12-2026,V1,Y
+CS00163,C00211,999,12-04-2024,,,unknown,Poor,high,5,,-1,debt_unknown,,,N
+CS00164,C00992,,17-01-2024, CIBIL ,,MISSING, GOOD ,,5,-1,many,5000,18-11-2027, V1 ,TRUE
+CS00165,C01812,XYZ999,10-10-2026,Internal,,  ,Excellent,1.2,10,3,-1,25000,18-11-2027,,TRUE
+CS00166,C00928,545,08-10-2023,Experian,Low,,,,-1,-1,5,1000,,v1,
+CS00167,C01601,999,17-11-2022,Internal,,,,1.2,,1,5,-100,,V1,N
+CS00168,C00109,999,14-08-2025,,,MISSING,GOOD,-0.1,1,3,5,25000, 2026/12/31 ,V1,Y
+CS00169,C01964,,12-12-2022,,  ,,Good,0.1,-1,three,,25000,31-12-2026,V1,
+CS00170,C01005,,,,Low,MISSING,Poor,0.5,10,three,0,25000, 2027-11-18 ,V1,N
+CS00171,C01066,999,28-01-2022,Experian,,unknown,Excellent,0.1,ten,1,many,-100,18-11-2027,V1,N
+NULL,C01852,999,16-09-2023,, High ,,,0.5,-1,-1,5,-100,18-11-2027,V1,Y
+CS00173,C01661,534,30-06-2025,,,,,high,10,1,-1,,18-11-2027,v1, Y 
+CS00174,C00845,600,02-09-2021,,Low,,Excellent,0.5,ten,1,many,25000,31-12-2026,,
+CS00175,C00455,score unavailable,09-11-2022,Internal,,,Poor,1.2,ten,1,,-100,,,
+CS00176,C00155,999,19-09-2025,CIBIL,Medium,MISSING,Excellent,,ten,,0,,31-12-2026,v2,TRUE
+CS00177, C00490 ,score unavailable,12-09-2024,CIBIL,,MISSING,,,-1,0,0,-100,,v2,
+,C01621,809,14-03-2020,Internal,Low,unknown,GOOD,-0.1,10,-1,5,5000,18-11-2027,v1,
+CS00179,C01461,score unavailable,06-08-2022,Internal,Low,,Good,,5,-1,,1000,,,
+CS00180,C01518,363,15-04-2022,Internal,Medium,,,1.2,10,-1, many ,,bad_date,V1,
+CS00181,C01386,score unavailable,18-06-2023,Internal,Low,,,1.2,-1,1,2, debt_unknown , 2027-11-18 ,,Y
+CS00182,C00366,,08-02-2021,,High,,,-0.1,10,,,25000,,,
+CS00183,C00250,674,26-04-2026,,High,,Good,-0.1,,1,-1,25000,bad_date, v1 ,Y
+CS00184,C01692,999,NULL,Experian,High,, Good ,1.2,10,3,2,5000,18-11-2027,,N
+CS00185,C01659,score unavailable,19-04-2022,,,,GOOD,high,,-1,many,debt_unknown,bad_date,V1,TRUE
+CS00186,C01637,853,11-08-2025,CIBIL,,,,-0.1,ten,1,5,-100,31-12-2026,V1,
+CS00187,,328,09-03-2023,CIBIL,,MISSING,,high,5,0,0,1000,31-12-2026,,
+CS00188,C00559,score unavailable,16-06-2026,,,unknown,,high,10,3,5,, 2026/12/31 ,v1,TRUE
+CS00189,C00883,999,12-07-2020,,,,Good,high,5,three,2,1000,,,
+CS00190,C01070,XYZ790,13-12-2021,Internal,Medium,MISSING,  ,-0.1,10,3,2,-100,,v2,
+CS00191,C00379,score unavailable, 2022-05-24 ,,Low,,Excellent,0.5,5,1,many,5000,,V1,
+CS00192,C00668,score unavailable,06-05-2022,CIBIL,Medium,unknown,GOOD,,1,0,2,1000,31-12-2026,v1,
+CS00193,C00377,score unavailable,28-02-2021,Experian,High,,,0.1,10,-1,0,25000,bad_date,,
+CS00194,C01125,score unavailable,14-05-2021,,Low,,Excellent,0.5,,-1,0,1000,18-11-2027,V1,Y
+,C00123,402,28-08-2021,CIBIL,Low,unknown,,0.5,1,three,many,1000,31-12-2026,v2,TRUE
+,C01236,578, 2020-04-04 ,,Medium,,GOOD,0.5,,3,,-100,18-11-2027,,TRUE
+CS00197,C01119,846,17-02-2022,,,,GOOD,0.5,1,3,many,25000,31-12-2026,V1,
+CS00198,C01984, score unavailable ,19-08-2024,CIBIL,Low,, Excellent ,0.1,1,3,,,bad_date,V1,
+CS00199,,NULL,25-01-2021,NULL,,,,0.5,5,three,,,,v1,TRUE
+CS00200,C01938,score unavailable,19-05-2020,Internal,,,,high,ten,three,,debt_unknown,bad_date,v2, Y 
+CS00201,C01491,score unavailable,11-08-2021,Experian,,unknown,,0.5,1,3,,1000,bad_date,,
+CS00202,C00195,score unavailable,20-11-2023,,Low, MISSING , Poor ,-0.1,ten,3,-1,25000,18-11-2027,V1,Y
+CS00203,C01442,755,14-02-2025,Experian,,,,1.2,,,,,bad_date,,N
+CS00204,C01107,score unavailable,29-03-2024,Internal,Low,MISSING,GOOD,-0.1,1,1,2,5000,,V1,N
+NULL,C00432,score unavailable,20-02-2026,,Low, unknown ,Good,1.2,1,3,0,1000,,v1,Y
+CS00206,C00108,999,15-04-2023, Experian ,,MISSING,Good,-0.1,1,,many,5000,18-11-2027,v1,TRUE
+CS00207,C01453,score unavailable,23-01-2020,Experian,Low,MISSING,,0.5,1,,5,-100,,v2,TRUE
+CS00208,C00178,,22-03-2022,,,,Good,1.2,,3,5,5000,  ,V1,
+CS00209,C01651,785,15-10-2022,CIBIL,Low,unknown,,0.1,ten,,many,,,V1,
+CS00210, C00027 ,,09-07-2024,Internal,NULL,MISSING,Excellent,,10,3,0,,bad_date,v2,TRUE
+CS00211,C01340,406,03-02-2022,Experian, Medium ,,,high,,0,0,debt_unknown,,,
+,C00758,694,27-01-2022,Internal,High,,,,,0,,1000,bad_date,V1,TRUE
+CS00213,C01855,,24-05-2024,CIBIL,Medium,,,-0.1,-1,three,0,,18-11-2027,V1,Y
+CS00214,C01854,,10-10-2023,Experian,NULL,unknown,GOOD,-0.1,5,3,-1,debt_unknown,18-11-2027, V1 ,TRUE
+CS00215,C01582,777,,CIBIL,High,,Poor,1.2,1,3,many,1000,,V1,
+CS00216,C00852,score unavailable,17-03-2026,,,,,0.1,-1,3,,1000, bad_date ,V1,
+NULL,C01242,score unavailable,28-07-2026,,NULL,,,high,-1,three,5,5000,31-12-2026, v1 ,
+CS00218, C00771 ,,03-01-2022,Internal,Low,,,0.1,10,0,0,25000,18-11-2027,v2,Y
+CS00219,C01287,465,19-12-2025,Internal,Low,MISSING,Excellent,1.2,5,0,-1,-100,18-11-2027,v1,
+CS00220,C01316,475,26-07-2020,Internal,Low,unknown,Poor,0.1,5,three,many,-100,18-11-2027,V1,TRUE
+CS00221,C01922,999,29-03-2021,,Low, MISSING ,Poor,1.2,,,5,-100,,v2,TRUE
+CS00222,C01231,,26-07-2025,Experian,Medium,unknown,Poor,high,5,1,-1,,bad_date,v1,TRUE
+CS00223,C00595,,24-03-2023,Internal,,,Poor,1.2,ten,-1,,debt_unknown, bad_date ,v2,
+CS00224,C00644,999,27-09-2025,Internal,Medium,  ,Poor,0.5,10,3,,-100,,,
+CS00225,C01821,999,09-07-2022,CIBIL,,,,1.2,,-1,0,1000,18-11-2027,v2,Y
+CS00226,C01168,434,01-09-2022,,Low,,Excellent,-0.1,5,-1,5,-100,31-12-2026,,
+CS00227,C00536,379,05-04-2020,CIBIL,Low,,Poor,0.1,-1,-1,2,1000,,,Y
+CS00228,C00014,score unavailable,19-09-2023,NULL,NULL,,Good,0.1,,three,many,5000, 2026/12/31 ,,N
+CS00229,C00410,,27-12-2021,Experian,High,MISSING,,-0.1,, three ,many,debt_unknown,,v1,  
+CS00230,C01497,,07-05-2021,,Low,MISSING,Good,-0.1, ten ,1,-1,25000,bad_date,  ,N
+CS00231,C01444,score unavailable,16-12-2020,,,MISSING,,0.5,,,2,1000,31-12-2026,v2,  
+CS00232,C01953,  ,10-06-2023,,High,unknown,,0.1,1,-1, many ,5000,,  ,
+CS00233,C01588,503,17-05-2022,,Medium,MISSING,Good,-0.1,10,1,0,5000,31-12-2026,V1,
+CS00234,C01580,NULL,09-02-2026,Internal,Low,MISSING,GOOD,0.1,ten,three,-1,,18-11-2027,v2,N
+CS00235,C00696,999,05-01-2022,NULL,  ,MISSING,Poor,-0.1,,1,2,,31-12-2026,V1,Y
+CS00236,C01348,999,19-12-2025,,,MISSING,GOOD,0.5,-1,-1,-1,,,v2,Y
+CS00237,C00488, score unavailable ,08-07-2024,,Medium, MISSING , GOOD ,high,5,0,0,,18-11-2027,, N 
+CS00238,C00906,999,20-10-2024,CIBIL,,,Excellent,high,10,three,0,1000,,,TRUE
+CS00239,C00872,,08-02-2025,,Low,MISSING,Poor,1.2,ten,0,2,-100,31-12-2026,V1,
+CS00240,C01933,727,16-11-2022,CIBIL,,,,-0.1,5,1,many,1000,,v2,
+CS00241,C01887,score unavailable,03-01-2021,Experian, Low ,,Good,0.1,,-1,2,,18-11-2027,,
+CS00242,C01512,score unavailable,20-08-2020,Internal,High,,,0.5,,1,0,,,v2,
+CS00243,,999,25-03-2025,NULL,High,unknown,,,5,3,2,1000,,v2,
+CS00244,C01758,898,24-10-2026,,  ,  ,Excellent,0.1,ten,three,-1,, 2027-11-18 ,V1,
+CS00245,C01639,,23-06-2024,Experian,, unknown ,,0.1,-1,,-1,1000,,V1, Y 
+CS00246,C01572,score unavailable,14-04-2020,,High,,,0.5,,3,0,5000,18-11-2027,v1,Y
+CS00247,C01967,999,16-12-2024,Internal,,unknown,,0.1,-1,1,many,-100,,,
+CS00248,C01165,897,04-06-2026,CIBIL,,,GOOD,0.1,10,three,,1000,,,N
+CS00249,C01195,999,04-04-2022,CIBIL,,unknown,Excellent,high,ten,0,many,5000,,,
+ CS00250 ,C01436,,15-07-2021,,,,,,ten,1,5,1000, bad_date ,,TRUE
+CS00251,C01678,,03-10-2020,,,,,0.1,1,-1,0,-100,bad_date,v2,TRUE
+CS00252,C01494,999,24-05-2024,  ,High,, Good ,0.5,-1,three,,debt_unknown,bad_date, v2 ,TRUE
+CS00253,C00007,score unavailable,15-08-2020,Internal,Medium,,GOOD,,ten,,0, debt_unknown ,bad_date,v1,N
+CS00254,C00444,,08-11-2025,,,,GOOD,0.5,ten,1,2,-100,31-12-2026,V1,Y
+CS00255,C00979,999,24-12-2020,CIBIL,High,, GOOD ,high,,three,0,25000, bad_date ,v2,
+ CS00256 ,C01084,888,25-04-2024,CIBIL,High,, Good ,0.5,5,-1,0,25000,,v2,
+CS00257,C01306,999,19-11-2024,CIBIL,High,,GOOD,1.2,5,three,0,,bad_date,v2,
+CS00258,C00471,496,19-04-2020,,High,,Excellent,0.1, ten ,3,many,1000,bad_date,,
+CS00259,C01458,,14-09-2020,CIBIL,,MISSING,,,5,,0,25000,31-12-2026,, TRUE 
+CS00260,C00850,999,24-10-2023,,Low,  ,GOOD,0.5,5, three ,many,5000,31-12-2026,,
+CS00261,C00578,,01-11-2023,,Low,MISSING,,high,10,-1,-1,,31-12-2026,v1,
+CS00262,C01323,score unavailable,25-10-2025,CIBIL,High,unknown,,-0.1,ten,3,-1,,,,
+CS00263,C00550,,20-02-2024,Internal,Low,unknown, Poor ,-0.1,1,0,,25000,18-11-2027,,Y
+CS00264,C00204,,15-11-2022,Experian,High, MISSING ,GOOD,0.1,,,-1,25000,,v2,TRUE
+CS00265,C00545,897,01-09-2025,,Medium,MISSING,Excellent,0.1,10,0,0,debt_unknown,,,N
+CS00266,,690,27-07-2025,Internal,,,,high,10,3,many,-100,31-12-2026,,N
+CS00267,C00479,score unavailable,04-01-2020,Internal,High,MISSING,,high,1, three ,2,5000,bad_date,v2,N
+CS00268,C00236,562,NULL,CIBIL,High,,Good,0.1,10,3,2,25000,,v2,
+CS00269,C00339,score unavailable,08-06-2021,Experian,Medium,MISSING,,,10,3,0,debt_unknown,18-11-2027,v2, N 
+NULL,C01990,999,02-02-2023,Experian,Medium,MISSING,,high,,0,0,5000, 2026/12/31 ,,N
+CS00271,C01997,999, 2021-06-12 ,,Medium,,Good,-0.1,10,-1,2,1000,bad_date,v2,
+CS00272,C00721,,13-09-2024,Internal,Medium,,GOOD,1.2,ten,0,2,25000,31-12-2026,V1,
+CS00273,C01872,,25-11-2024,Experian,High,MISSING,,0.5,-1,,5,debt_unknown,18-11-2027,,TRUE
+CS00274,C01900,438,11-05-2024,CIBIL,,MISSING,,0.1,ten,0,2,5000,,V1,N
+NULL,C01972,327,24-12-2025,Experian,,MISSING,Good,1.2,5,3,2,5000,,v1, TRUE 
+CS00276,C00693,NULL,03-03-2023,Experian,Low,MISSING,Good,0.5,,0,-1,,31-12-2026,v2,TRUE
+CS00277,INVALID_KTHVM,999,24-09-2023,CIBIL,Medium,  ,GOOD,,-1,1,0, debt_unknown ,,V1,
+CS00278,C00207,,18-07-2023,Experian, Medium ,,,0.1,1,0,-1,-100,,v1,TRUE
+CS00279,C00475,XYZ999,25-01-2021,CIBIL,,, Good ,0.5,,0,0,5000,bad_date,,Y
+CS00280,C00619,NULL,26-05-2025,NULL,Medium,MISSING,Poor,high,,three,5,5000,,,Y
+CS00281,C00764,999,27-06-2020,Internal,,,Excellent,0.1,,,5,25000,bad_date,v2,Y
+CS00282,C00487,NULL, 2020-01-16 ,Experian,High,,Excellent,1.2,ten,0,,1000,18-11-2027,v2,
+CS00283,C01873,score unavailable,16-09-2024, CIBIL ,Medium,,GOOD,1.2,,1,many,-100, 2026/12/31 ,,N
+CS00284,C00608,,22-02-2022,Internal,Medium,,GOOD,1.2,ten,3,many,,bad_date,  ,
+CS00285,C00778,826,21-12-2022,Experian,,,Poor,-0.1,ten,0,many,1000,,,
+CS00286,C00004,714,30-05-2021,,Low,unknown, GOOD ,-0.1,10,three,2,,,,
+CS00287,C00799,,14-02-2023, CIBIL ,,MISSING,GOOD,0.5,-1,,2, debt_unknown ,  ,V1,TRUE
+,C01517,742,27-10-2025,Experian,High,MISSING,,-0.1,ten,1, many ,25000,,v1,
+CS00289,C01158,score unavailable,14-11-2020,,High,unknown,Poor,,5,-1,5,,,,N
+CS00290,C01221,888,06-01-2021,CIBIL,Medium,MISSING,Good,0.1,1,three,0,25000, 2026/12/31 ,V1,N
+CS00291,C01694,,18-07-2023,Experian,,,GOOD,,5,three,,debt_unknown,18-11-2027,v1,TRUE
+ CS00292 ,C01224, score unavailable ,04-12-2025,Internal,,,Poor,1.2,5,0,2,25000,bad_date,V1,TRUE
+CS00293,C01823,585,21-09-2025,Internal,Medium,unknown,Good,,1,-1,5,-100,,,N
+CS00294,C00099,999,15-12-2023, Experian ,,MISSING,,1.2,10,3,0,,,v1,Y
+CS00295,C00259,999,01-06-2023,,High,,Good,,-1,-1,2,1000,18-11-2027,v1,N
+CS00296, C00929 , score unavailable ,06-04-2022,CIBIL,Medium,MISSING,Excellent,high,ten,-1,2,-100,,v1,
+CS00297,C01777,400,10-06-2024,Experian,Low,,,high,10,three,,1000,18-11-2027,,
+,C00641,,21-06-2026,Experian,Medium,,Poor,-0.1, ten ,1,5,5000,bad_date, v2 ,  
+CS00299,C00457,999,27-07-2020,CIBIL, Low ,MISSING,Good,-0.1,ten,-1,0,5000,31-12-2026,,  
+CS00300,C01624,,16-10-2021,CIBIL,Medium,,Poor,-0.1, ten ,1,2,-100,,v1,
+CS00301,,,03-04-2021,Internal,Low,,Good,0.5,5,1,2,5000,,v1,TRUE
+CS00302,NULL,NULL, 2021-10-30 ,,Medium,,Good,-0.1,5,0,,,  ,v1,Y
+CS00303,C01857,321,10-02-2021,,Medium,,Poor,0.5,5,0, many ,25000,,V1,Y
+CS00304,C00423,674,16-04-2020,CIBIL,High,MISSING,GOOD,0.1,ten,-1,-1,-100,31-12-2026,v1,TRUE
+CS00305,C00148,999,02-08-2020,CIBIL,Medium,unknown,,-0.1,10,,many,25000,31-12-2026,v2,
+CS00306,C00161,,24-08-2025,Experian,High,,Poor,1.2,1,, many ,5000,,v1,N
+CS00307,C01825,, 2023-10-12 ,Internal,Low,unknown,,-0.1,1,3,-1,1000,,, TRUE 
+CS00308,C00836,999,18-01-2021,,Medium,,Poor,0.5,1,three,-1,25000,, v1 ,
+CS00309,C01359,score unavailable,20-06-2020,CIBIL,Medium,unknown,Good,,10,three,0,5000,31-12-2026,v2,N
+ CS00310 ,C00857,score unavailable,07-12-2025,Experian,Medium,MISSING,,0.1,5,three,,1000,31-12-2026,V1,Y
+CS00311,C00629,885,12-05-2023,Experian,,unknown,  ,-0.1,1,1,0,25000,18-11-2027,v2,
+CS00312,C00697,999,04-04-2024,CIBIL,, MISSING ,Good,0.5,10,three,5,debt_unknown,31-12-2026,v2,TRUE
+CS00313,C00868,999,21-03-2025,CIBIL,Low, MISSING ,Good,,1,0,,25000,,,TRUE
+CS00314,C01302,score unavailable,18-04-2020,Internal, Low ,unknown,Poor,1.2,1,1,many,debt_unknown,,V1,
+CS00315,C00561,999,NULL,CIBIL,,,Poor,,-1,0,many,5000,bad_date,V1, TRUE 
+CS00316,C01238,score unavailable,26-02-2020,Experian, Medium ,,,0.5,10,0,many,1000,,v1,N
+CS00317,C00986,score unavailable,16-09-2025,,,MISSING, Poor ,1.2,,3,many,, bad_date ,v1,  
+CS00318,C01090,score unavailable,12-08-2022,CIBIL,High,  ,,1.2,-1,1,5,5000,18-11-2027,V1,
+CS00319,C00478,999,22-06-2025,Experian,High,,,0.1,5,0,,25000,,  ,
+CS00320,C00876,score unavailable, 2023-08-23 ,CIBIL,,,Excellent,-0.1,ten,0,,5000,,v1,
+CS00321,C00328,,27-01-2024,Experian,,MISSING,Poor,,-1,three,5,5000,,V1,N
+CS00322,C01938,,30-01-2021,,Low, MISSING ,,0.1,-1,1,5,25000,,,Y
+CS00323,C01685,score unavailable,19-03-2024,CIBIL,High,MISSING,,1.2,1,3,-1,debt_unknown,bad_date,,
+CS00324,C01989,,01-10-2020, Experian ,Low,,Poor,1.2,ten,0,-1,debt_unknown,18-11-2027,v1,Y
+CS00325,C00942,999, 2026-05-16 ,Experian,Medium,,Excellent,0.5,5,3,0,debt_unknown,,,
+CS00326,C00449,999,15-07-2021,,Medium,unknown,,-0.1,-1,0,5,,,V1,N
+CS00327,C00846,999,06-07-2026,Internal,Medium,,Good,high,ten,-1,2,1000,,,
+CS00328,C01098,612, 2022-12-31 ,CIBIL,Medium,MISSING,Good,high,1,,0, debt_unknown ,18-11-2027,v2,N
+CS00329,C01200,999, 2024-01-18 ,,Medium,  ,  ,high,,0,,25000, 2026/12/31 ,,N
+CS00330, C01260 ,,24-01-2020,,High,,Good,1.2,-1,three,0,25000,,v1,Y
+CS00331,C00587,,20-07-2022,CIBIL,High,,Good,high,-1,three,5,debt_unknown,  ,V1,N
+CS00332,C01848,607,10-01-2024,Experian,,,,1.2,10,1,2,1000,,v1,TRUE
+CS00333,C01059,999,10-07-2024,CIBIL,Medium,,GOOD,-0.1,ten,3,5,debt_unknown,18-11-2027,v2,
+CS00334,C00441,,,CIBIL,High,unknown,, high ,5,three,,5000,18-11-2027,v1,
+CS00335,C01855,score unavailable,25-05-2026,Internal,NULL,,GOOD,,-1,0, many ,1000,31-12-2026,,N
+CS00336,C01038,999,09-06-2021,,,MISSING,Good,1.2,-1,,many,5000, 2027-11-18 ,V1,TRUE
+CS00337,,528,15-08-2024,,Medium,MISSING,Good,,5,,5,,  ,v1,N
+CS00338,C00128,score unavailable,13-11-2025,Internal,Low,,,-0.1,5,,2,5000,bad_date,,
+CS00339,C01760,999,26-06-2024,Experian,High,, GOOD ,1.2,10,3,,debt_unknown,18-11-2027,,TRUE
+CS00340,C01006,568,26-04-2023,,, unknown ,GOOD,0.1,,-1,many,1000,bad_date,,N
+ CS00341 ,C01973,,04-05-2024,,NULL,MISSING,,,,,-1,debt_unknown,,,Y
+CS00342,C00824,999,21-01-2025,CIBIL,High,MISSING,Good,-0.1,5,0,0,-100,31-12-2026,,
+CS00343,C00294,score unavailable,24-09-2023,,,,,high,1,1,-1,,bad_date,V1,Y
+ CS00344 ,C00310,999,,,Medium,, Good ,-0.1,,-1,2,25000,bad_date,v2,
+CS00345,C00444,628,01-06-2024,Internal,Low,unknown,Poor,-0.1,ten,3,5,5000,31-12-2026,V1,Y
+CS00346,C01781,626,22-10-2026,Experian, Medium ,,Good,0.1,1,-1,many,debt_unknown,bad_date,v2,
+CS00347,C00614,, 2022-07-14 ,Experian,High,MISSING,Poor,high,ten,-1,5,debt_unknown,31-12-2026, v2 ,
+NULL,C00060,score unavailable,29-04-2026,NULL,High,, GOOD ,1.2,10,three,2,5000,,V1,Y
+CS00349,C01283,999,18-05-2022,,High,MISSING,Excellent,-0.1,,0,,-100,,V1,Y
+CS00350,C01412,431,,Internal,Low,MISSING,GOOD,0.1,ten,3,0,, 2027-11-18 ,v1,TRUE
+CS00351,C01531,,19-03-2026,CIBIL,Medium,MISSING,,0.1,5,0,,-100,,,TRUE
+CS00352,C01371,593,25-03-2023,,High,unknown,,-0.1,-1,three,many,25000,bad_date,v1,
+CS00353,C00569,score unavailable,09-02-2022,CIBIL,Low,,,1.2,ten,0,-1,,,V1,
+CS00354,C01776,,,Experian,Medium,,Excellent,1.2,,1,,5000,31-12-2026,V1,Y
+NULL,C00720,,09-04-2021,,Low,unknown,Excellent,,10,3,5,25000,31-12-2026,v2,
+CS00356,C01357,999,11-06-2021,,High,MISSING, Poor ,high,5,0,many,,bad_date,,
+CS00357,C01204,score unavailable,05-09-2026,Internal,Low,MISSING,,1.2,1,three,many,1000,,V1,
+CS00358,C01613,,07-03-2026,Internal,Low,unknown,Good,,,0,,-100,bad_date,v1,TRUE
+CS00359,C00847,score unavailable,07-11-2024,CIBIL,High,MISSING,Good,-0.1,1,,2,-100,,V1,
+CS00360,C01172,score unavailable,09-09-2021,Experian,Medium,,Good,0.5,-1,-1,many,debt_unknown,,v1,
+CS00361,C01879,999,18-06-2025,CIBIL,High,,,-0.1,1,3,5,5000,,,N
+CS00362,C00524,score unavailable,21-01-2024,Experian,,MISSING,,,-1,0,5,debt_unknown,,,Y
+ CS00363 ,,score unavailable,05-07-2024,Experian,, unknown ,,-0.1,10,three,2,1000,,,TRUE
+CS00364,C01102,547,28-06-2024,Internal,High,, Poor ,0.1,-1,1,5,1000,,V1,N
+CS00365,C00081,999,08-05-2022,Experian,High,unknown,GOOD,,10,three,2,1000,bad_date,,
+ CS00366 ,C00641,,17-01-2022,Internal,Low,MISSING,Good,high,5,,0,5000, bad_date ,,
+CS00367,C00882,,09-10-2026,,High,,Poor,,5,0,,debt_unknown, 2026/12/31 ,,
+CS00368,C01783,score unavailable,21-02-2026,,Low,,Good,0.1,-1,-1,0,debt_unknown,,v2,Y
+CS00369,C00388,,01-02-2025, Experian ,, MISSING , Poor ,-0.1,10,3,5,-100,,,Y
+CS00370,NULL,450,,Experian,Medium,,,0.5,1,0,5,5000,bad_date,v2,TRUE
+CS00371,NULL,score unavailable,31-03-2020,NULL,,unknown,Excellent,1.2,1,1,5,debt_unknown,bad_date,V1,Y
+CS00372,C01473,score unavailable,16-02-2025,,Medium,unknown,Good,1.2,5, three ,many,-100,31-12-2026,V1,Y
+CS00373,C01779, score unavailable ,NULL, Experian ,Medium,unknown,,1.2,ten,1,5,,31-12-2026,,
+CS00374,C01387,689,28-07-2024,Experian,Low,unknown, GOOD ,0.5,5,three,,5000,31-12-2026,, TRUE 
+CS00375,C00595,score unavailable,NULL,Experian,,MISSING,GOOD,0.1,5,-1,2,1000,31-12-2026,V1,TRUE
+CS00376,C00192,,27-04-2022,Internal,High,MISSING,Good,0.1,-1,-1,,debt_unknown,18-11-2027, v1 ,Y
+CS00377,C01790,999,22-07-2026,Experian,High,,,0.1,-1,three,2,,,,
+CS00378,C00208,381,09-07-2026,CIBIL,,unknown,,0.1,,three,,-100,18-11-2027,,Y
+CS00379,C01894,999,09-07-2020,Internal,Low,, GOOD ,0.5,,-1,many,5000,18-11-2027,,
+CS00380,C00662,,12-03-2024,Experian,,unknown, Excellent ,0.1,-1,3,0,1000, 2026/12/31 ,,
+ CS00381 ,C00271,999,25-06-2021,Experian,,,Excellent,0.5,1,-1, many ,-100,bad_date,v2,Y
+CS00382,C00020,score unavailable,25-04-2022,CIBIL,Medium,,Good,0.1,10,three,-1,5000,,,
+CS00383,NULL,999,27-12-2024,Experian,Low,unknown,Good,,1,,-1,1000,bad_date,V1,N
+CS00384,C01170,,18-06-2024,,Low,,,0.5,5, three ,many,1000,bad_date,v1,Y
+CS00385, C00572 ,768,20-07-2023,, High ,unknown,Poor,1.2,-1,3,2,1000,18-11-2027,v2,Y
+CS00386,NULL,476,04-09-2020,,Low,,GOOD,1.2,-1,,,-100,18-11-2027,,
+CS00387,C00371,score unavailable,10-04-2025,,Medium,unknown, Good ,,ten,,0,debt_unknown,,V1,  
+CS00388,C01306,786,08-07-2022,Experian,Low,MISSING,Good,0.1,ten,-1,2,debt_unknown,31-12-2026,v2,N
+CS00389,C01278,999,15-08-2026,,Medium,MISSING,Good,0.1,ten,-1,many,debt_unknown,bad_date,,
+CS00390,C01031,883,09-12-2023,Experian,Medium,MISSING,,,5,3,-1,,18-11-2027,v1,TRUE
+CS00391,C00877,999,25-08-2021,Internal,,,GOOD,0.5,-1,-1,,-100,  ,V1,
+CS00392,C01742,,12-09-2025,Internal,Medium,,Poor,0.5,10,1, many ,-100,bad_date,v1,TRUE
+CS00393,C01441,,25-04-2022,,Low,,GOOD,1.2,5,three,2,-100,18-11-2027,V1,
+CS00394,C00942,score unavailable,12-06-2021,,,,,1.2,,0,2,25000,bad_date,,Y
+CS00395,C01017,,04-09-2024,Experian,Medium,,Excellent,1.2,10,-1,many,debt_unknown,bad_date,v2, N 
+CS00396,C00879,,15-06-2026,,Medium,,,1.2,5,,2,1000,,,  
+ CS00397 ,C01544,,01-03-2025,,High,unknown,Poor,-0.1,,,-1,debt_unknown,18-11-2027,v2,Y
+CS00398, C01413 ,999,08-02-2021,,Low,,GOOD,,,,2,5000,,v1, Y 
+CS00399,C00217,score unavailable,03-10-2025,,High,,,0.1,10,3,many,25000,bad_date,V1,N
+CS00400,C01602,score unavailable,08-02-2025,CIBIL,High,,Good,0.5,5,three,5,5000,31-12-2026,V1,
+CS00401,C01944,826,20-01-2024,CIBIL,Medium, MISSING ,,0.1,10,0,5, debt_unknown ,,, Y 
+CS00402,C00032,,06-09-2022,Experian,,MISSING,GOOD,-0.1,ten,0,2,25000,18-11-2027,, Y 
+CS00403,C01699,,28-07-2023,CIBIL,High,,,high,10,-1,many,5000,bad_date,v1,Y
+CS00404,C01304,999,07-09-2026,CIBIL,Low,,,high,1,three,,5000,,,
+CS00405,C00912,999, 2020-05-06 ,Internal,NULL,,,0.1,ten,,0,5000,31-12-2026,,
+CS00406,C00618,373,22-11-2023,Experian,Low,MISSING,Poor,0.5, ten ,-1,many,-100,,v2,
+CS00407,C01584,,13-02-2026, CIBIL ,,,GOOD,-0.1,1,1,many,-100,31-12-2026,v2,  
+CS00408,C00693,XYZ338,14-05-2021,CIBIL,,,Good,1.2,-1,,5,1000,,,
+CS00409,C01558,score unavailable,09-07-2021,Internal,Low,unknown,GOOD,high,ten,0,many,-100,31-12-2026,v1,
+CS00410,C01330,,,Internal,High,unknown,,,10,0,5,1000,31-12-2026,,N
+CS00411,C01158,,29-02-2020,,,MISSING,Good,1.2,-1,1, many ,25000,31-12-2026,v2,
+CS00412,C00895,,02-10-2022, Internal ,,unknown,,,5,-1,2,25000,,V1,N
+CS00413,C00963,999,06-05-2026,Internal,Low,,Poor,,,-1,5,,,V1,
+ CS00414 ,C01296,693,27-05-2020,Experian,,,GOOD,,5,-1,5, debt_unknown ,,,N
+CS00415,C00970,523,07-07-2021,CIBIL,High,,GOOD,0.5,ten,-1,5,debt_unknown,bad_date, v2 ,Y
+CS00416,C00710,,28-04-2023,Internal,  ,unknown,,0.5,,,0,-100,bad_date,V1,
+CS00417,C00631,384,25-03-2024,Internal,Medium,,Good,-0.1,-1,3,many,25000,bad_date,,
+CS00418,C00096,810,26-04-2025,,Low,,Excellent,,-1,3,5,-100,18-11-2027,V1,N
+CS00419,C01717,416,23-08-2026,Internal,Low,unknown,,0.5,1,1,,5000,31-12-2026,,
+CS00420,C01303,score unavailable,27-09-2026,,Low,,Good,,10,1,0,,18-11-2027,v2,  
+CS00421,C01090,514,07-05-2024,Internal,,unknown,Excellent,0.5,ten,-1,,25000,,,  
+CS00422,C00188,,20-02-2020,Internal,Medium,,,-0.1,ten,-1,2,25000, 2027-11-18 ,,N
+CS00423,C00278,999,19-04-2021,,Low,,GOOD, high ,1,3,0,,31-12-2026,v2,N
+CS00424,C00760,607,08-06-2024,,High,unknown,Good,0.5,10,three,many,25000,18-11-2027,,
+CS00425,C01460,999, 2021-11-06 ,Internal,Low,,,0.1,5,1,-1,,,v2,Y
+CS00426,C01063,999,31-03-2026,,High,MISSING,Poor,0.1,10,-1,-1,,,,Y
+CS00427,C01314,999,13-07-2022,Experian,Medium,,GOOD,high,ten,0,,5000,bad_date,v2,
+CS00428,C00028,999,06-12-2020,Experian,Low, MISSING ,GOOD,0.1,-1,,,1000,bad_date,v1,TRUE
+CS00429,C00916,,14-09-2025,Internal,,unknown,Excellent,,10,, many ,-100,31-12-2026,,TRUE
+CS00430,C00032,999,NULL,CIBIL,Medium,,Excellent,0.5,1,-1,-1,-100,31-12-2026,v1,
+CS00431,C01657,score unavailable,15-01-2025,,,,Poor,high,10,0,many,debt_unknown,31-12-2026,v1,Y
+CS00432,C01057,,25-06-2022,NULL,Low,,  ,,5,3,-1,,, V1 ,N
+CS00433,C00396,score unavailable,05-02-2022,Experian,,unknown,Excellent,0.5,10,0,-1,debt_unknown, 2027-11-18 ,V1,TRUE
+CS00434,C00756,score unavailable,19-10-2026,Internal,Low,unknown,Excellent,-0.1,-1,3,0,debt_unknown,31-12-2026,v2,
+CS00435,C00719,NULL,23-08-2023,CIBIL,Medium,,Poor,high,-1,three,many,debt_unknown,31-12-2026,,Y
+CS00436,C00775,score unavailable,17-08-2025,NULL,High,,GOOD,0.5,5,1,0,5000,bad_date,v1,  
+CS00437, C00339 ,score unavailable,01-01-2024,,Medium,MISSING,GOOD,0.1,,3,,1000,,v1,
+CS00438,C00902,555,02-01-2025,CIBIL,,MISSING,Poor,,5,three,-1,-100,bad_date,v2,
+CS00439,C01368,770,17-05-2023,,Medium,,,high,10,-1,0,5000,18-11-2027,,
+,C00517,,24-05-2026,,Low,MISSING,,-0.1,-1,-1,0,25000,18-11-2027,v2,N
+CS00441,C00482,999,13-03-2025,CIBIL,Medium,MISSING,,0.1,10,-1,-1,debt_unknown,, V1 ,Y
+CS00442,C00906,,29-05-2021,Internal,High,,Excellent,0.1,ten,-1,2,-100,,  ,Y
+CS00443,C01815,score unavailable,31-07-2022,Internal,Low,,,,1,,5,-100,,v2,
+CS00444,C01704,356,18-02-2024,CIBIL,High,MISSING,GOOD,0.5,10,1,-1,-100,,,
+,C00893,, 2024-08-06 ,Experian,Low,,GOOD,,ten,3,5,debt_unknown,,,TRUE
+CS00446,,,10-07-2022,Internal,,MISSING,Poor,,10,3,0,debt_unknown,18-11-2027,v1, TRUE 
+CS00447,C00727,score unavailable,29-05-2023,Experian,Low,,Good,high,10,0,2,-100,,,Y
+CS00448,,,28-07-2024,Experian,Low,,Good,high,,-1,,25000,,V1,
+CS00449,,999,17-06-2022,NULL,  ,,Excellent,0.5,ten,1,-1,25000,18-11-2027,,Y
+CS00450,C01487,,06-05-2026,Internal,,MISSING,,0.1,,3,5,-100,,v1,
+CS00451,C00459,score unavailable,26-10-2021,Internal,Low,MISSING,Good,1.2,,,5,-100,18-11-2027,,N
+CS00452,C01952,score unavailable,26-02-2026,CIBIL,,unknown,Poor,0.5,5,-1,,debt_unknown,18-11-2027,v1,N
+CS00453,C01802,,04-07-2023,Internal,High,MISSING,Excellent,-0.1,-1,0,-1,,18-11-2027,,TRUE
+CS00454,C00579,score unavailable,08-05-2021,,Low,,,-0.1,1,-1,,debt_unknown,, v2 ,
+CS00455,C01368,865,18-06-2026,Experian,Low,,Poor,,-1,-1,-1,,bad_date,V1,TRUE
+CS00456,C01016,999,19-02-2020,CIBIL,Low,unknown,,-0.1,-1,1,many,1000,,V1,TRUE
+CS00457,C01062,999,29-10-2026,CIBIL,,unknown,GOOD,,,three,2,25000, 2027-11-18 ,v1,TRUE
+CS00458,C00661,737,13-02-2022,CIBIL,Medium,  ,GOOD,0.1,1,,many,-100,bad_date,,N
+CS00459,C01928,796,27-06-2021,CIBIL,High,unknown,,0.5,10,3,many,1000,bad_date,,TRUE
+CS00460,C00498,999,23-09-2022,Experian,High,MISSING,Poor,0.1,5,0,-1,1000,,v1,N
+CS00461,C01657,,02-06-2023,Internal,Low,,GOOD,high,10,,0,debt_unknown,31-12-2026,V1,
+CS00462,C00415,400,01-12-2021,,Low,unknown,,0.5,,1,,1000,31-12-2026,V1,N
+ CS00463 ,C01089,,18-03-2024,CIBIL,Medium,unknown,Excellent,high,10,0,many,,,v1,TRUE
+CS00464,C01091,836,17-09-2020,  ,Medium,,Excellent,0.5,,-1,0,25000,,,
+ CS00465 ,C00629,587,27-09-2022,Experian,Medium,MISSING,,1.2,5,-1,5,5000,,,Y
+CS00466,C00977,score unavailable,16-04-2026,,High,MISSING,Excellent,,10,-1,2,-100,31-12-2026,v2,TRUE
+CS00467,C00875,, 2022-09-06 , Experian ,High,,,0.1,5,0,2,5000,18-11-2027,v2,TRUE
+CS00468,C01157,score unavailable,30-06-2020,  ,Low,unknown,,0.1,,,-1,1000,18-11-2027,v1,Y
+CS00469,C00494,352,04-10-2021,Internal,Low,unknown,,0.5,1,0,5,,,v1,TRUE
+CS00470,C01301,,23-01-2020,,Medium,MISSING,Good,high,-1,-1,-1,,,v1,TRUE
+CS00471,C00989,600,11-11-2023,CIBIL,High,MISSING, GOOD ,0.1,10,-1,2,1000,18-11-2027,v1,N
+CS00472,C01236,999,06-12-2022,,Medium,,GOOD,0.1,,-1,5,debt_unknown,31-12-2026,,N
+ CS00473 ,C01722,517,12-02-2021,NULL,Medium,,,,-1,3,,1000,,v2,Y
+CS00474,C01333,,11-02-2023,Internal,High,,GOOD,high,5,1,0,,31-12-2026,v2,
+CS00475,C01823,999,07-11-2020,Internal,Medium,  ,,,,3,many,5000,31-12-2026, v2 ,N
+CS00476,C01289,score unavailable,03-09-2020,Experian,,unknown,Poor,,ten,1,2,1000,31-12-2026,  ,Y
+CS00477,C01050,score unavailable,30-04-2025,CIBIL,Low,MISSING,,1.2, ten ,,-1,1000,,v1,
+CS00478,C01188,714,11-02-2020,  ,,,,-0.1,1,-1,,-100,bad_date,V1,Y
+CS00479,C01960,,11-05-2024,Internal,, MISSING ,Good,high,10,3,2,1000,,v2,
+CS00480,C01054,353,02-08-2020,,Medium,,GOOD,0.5,1,-1,2,,31-12-2026,v1,
+NULL,C00318,999,31-10-2020,Internal,,, Good ,0.5,,three, many ,-100,,,
+,C00952,999, 2022-11-24 ,,,,Poor,0.5,5,0,0,25000,31-12-2026, V1 ,TRUE
+CS00483,C00859,,24-10-2022,,High,,,0.1,-1,0,5,5000,bad_date,,
+,,score unavailable,26-09-2020,,High,,GOOD,0.5,,0,0,1000,,V1,Y
+CS00485,C01404,NULL,14-06-2021,,Medium, unknown ,,0.1,-1,3,2,-100,18-11-2027,,
+CS00486,C00455,score unavailable, 2023-02-15 ,CIBIL,High,MISSING,Excellent,high,,0,0,1000,,v2,Y
+CS00487,C00697,528,21-09-2025,Internal,High,,,1.2,,0,-1,-100,31-12-2026,V1,TRUE
+CS00488,C01789,421,30-01-2025,,Medium,,Poor,0.1,10,0,2,25000,bad_date,V1,N
+CS00489,C01394,999,19-09-2025,Internal,High,,,0.5,10,0,many,1000,18-11-2027,,Y
+,C00120,999,30-06-2020,,Low,unknown,Poor,0.1,5,0,many,-100,,v1, N 
+CS00491,C01295,,25-08-2021,,Low,unknown, Good ,,-1,1,,-100,bad_date, v1 ,TRUE
+CS00492, C00529 ,score unavailable,10-07-2025,NULL,,MISSING,GOOD,-0.1,,,0,, 2026/12/31 ,,TRUE
+CS00493,C01877,613,25-02-2020,Internal,High,MISSING,Excellent,0.1, ten ,0,5,debt_unknown,18-11-2027,, Y 
+CS00494,C01183,score unavailable,09-06-2020,CIBIL,Low, MISSING ,Excellent,0.5,,three,5,,18-11-2027,V1,Y
+CS00495,C01584,score unavailable,31-12-2022,Internal,,, Excellent ,0.5,-1,-1,many,debt_unknown,bad_date,,N
+CS00496,C01568,999,16-06-2023,,Low,,Good,-0.1,10,,0,,,,
+CS00497,C01541,724,20-10-2020,,Medium,,Excellent,0.1,1,,0,25000,18-11-2027,v2,
+CS00498,C01422,999,20-10-2026,,High, unknown ,Good,0.5,10,,0,-100,31-12-2026,v1,
+CS00499,C01512,851,11-01-2021,,High,MISSING,Poor,0.1, ten ,-1,,1000,,,Y
+CS00500,C01668,417,23-08-2023,,Medium,MISSING,,high,1,-1,-1,debt_unknown,,V1,TRUE
+CS00501,C00787,,02-11-2021,CIBIL,,unknown,,1.2,-1,three, many ,-100,31-12-2026,v1,TRUE
+CS00502,C01446,score unavailable,,,,  ,Excellent,0.1,ten,3,0,debt_unknown,bad_date, v2 ,
+CS00503,NULL,633,22-08-2022,CIBIL,Medium,MISSING,GOOD,1.2,,,,-100,,v1,
+CS00504,C00649,,09-10-2026,Experian,Medium,unknown,,-0.1,-1,three,0,1000,,, Y 
+CS00505,C00758,885,02-05-2023,CIBIL,Low,,,1.2,-1,0,,debt_unknown,31-12-2026,v1,N
+CS00506,C01528,693,05-05-2026,Internal,Low,,,,5,-1,,25000,31-12-2026,,
+CS00507,C01622,446,22-05-2022,CIBIL,,MISSING,Good,-0.1,-1,three,2,debt_unknown,31-12-2026,,Y
+CS00508,C00100,,16-01-2026,Experian,Medium,,Poor,1.2,5,0,2,5000,bad_date, v2 ,TRUE
+CS00509,C01247,,,Internal,Low,,  ,0.1,5,3,5,,,V1, N 
+CS00510,C00573,score unavailable,27-01-2021,Internal,Medium,unknown,Good,-0.1,10,0, many ,25000,,,
+CS00511,C01627,,18-02-2022,,NULL,,, high ,5,,,,31-12-2026,,
+CS00512,C00330,426,,, Low ,,GOOD,0.5,-1,3,2,,,v1,N
+CS00513,C00667,score unavailable,02-07-2026,Experian,,MISSING,  ,1.2,-1,3,many,5000,31-12-2026,,
+CS00514,C00781,,13-12-2024,Experian,High,MISSING,,1.2,,0,-1,debt_unknown,31-12-2026,v2,
+CS00515,C00476,999,07-09-2023,Internal,Medium,unknown,GOOD,1.2,-1,,0,,bad_date,v2,
+CS00516,C01288,,02-01-2021,Internal,Medium,,Excellent,,-1,three,0,-100,18-11-2027, v1 ,Y
+CS00517,C01057,score unavailable,,CIBIL,Medium, MISSING ,GOOD,high,ten,3,2,5000,,,
+CS00518,C01424,602, 2024-11-04 ,Internal,,MISSING,, high ,ten,3,2,,,V1,
+CS00519,C00387,846,08-09-2026,CIBIL,,,Excellent,high,ten,,2,25000,,,
+CS00520,C01043,999,11-10-2020,Internal,Medium,,Excellent,0.5,ten,0,many,,,,
+CS00521,C00405,,23-10-2026,,Low,,,high,5,,5,1000,18-11-2027,,N
+CS00522,C00923,,06-11-2023,CIBIL,,,Poor,0.5,10,0,5,25000,,v2,TRUE
+CS00523,C01899,score unavailable,18-01-2022,CIBIL,High,,,,ten,0,many,5000,31-12-2026,,Y
+CS00524,C00108,,07-10-2026,CIBIL,,,Excellent,0.5,10,3,many,25000,,,TRUE
+CS00525,C01707,612,08-05-2021,Internal,,,,-0.1,ten,three,2,1000,,,Y
+CS00526,C01887,,25-07-2024,,  ,MISSING,,0.5,,-1,,25000,,,N
+CS00527,C00558,score unavailable,01-06-2020,Experian,High,  ,,high,,1,5,,bad_date,,
+CS00528,C01604,999,16-12-2020,,,MISSING,Poor,0.5,1,3,,,18-11-2027,,
+CS00529,C01550,,29-11-2025,Experian,Medium,,,1.2,,three,5,,,v1,
+CS00530,C00955,score unavailable,13-07-2023,Experian,  ,MISSING,Poor,-0.1,-1,,,-100,,v1,Y
+CS00531,C00576,,26-02-2021,CIBIL,Low,unknown,Excellent,0.5,10,three,0,-100,bad_date,v1,TRUE
+CS00532,C01361,,13-11-2023,,,,,high,ten,three,,-100,,v2,N
+CS00533,C01591,999,14-05-2026,Experian,Low,MISSING,Good,-0.1,5,three,5,1000,bad_date,V1,TRUE
+CS00534,C00253,score unavailable,05-10-2026,Experian,NULL, MISSING ,,0.1,10,3,5,25000,bad_date,,TRUE
+CS00535,C00856,561,22-09-2021, Experian ,,,Poor,1.2,10,3,0,-100,31-12-2026,,Y
+CS00536,C01092,402,13-09-2021,,Low,unknown,Excellent,,,-1,,1000,,v1,TRUE
+CS00537,C01204,503,05-08-2020,CIBIL,,  ,Poor,0.5,5,1,many,1000,,V1,N
+CS00538,C00127,NULL,20-02-2024,Experian, Medium ,,,0.1,10, three ,0,5000,,v1,
+CS00539,C01582,score unavailable,12-08-2026,Experian,High,,,1.2,-1,1,-1,5000,31-12-2026,v2,TRUE
+CS00540,C00717,999,15-04-2021,NULL,,,Excellent,-0.1,-1,,many,-100,,v2,TRUE
+CS00541,C01951,999,20-02-2025, Experian ,,unknown,Poor,,ten,1,,5000,18-11-2027,,Y
+CS00542,C01091,999,25-02-2024,,Medium,MISSING,GOOD,high,5,1,-1,25000,  ,v2,TRUE
+CS00543,C00737,999,01-05-2026,Internal,, MISSING ,,1.2,-1,-1,,1000,31-12-2026,V1,
+CS00544,C00678,454,08-04-2026,Experian,,,,1.2,1,,,debt_unknown,31-12-2026,V1,
+CS00545,C01007,836,25-09-2026,Internal,,,Excellent,0.5,10,3,2,5000,,v1,Y
+CS00546,C00952,,07-04-2025,CIBIL,Low,  ,Good,high,,0,0,1000,31-12-2026,V1,
+CS00547,C00932,score unavailable,12-02-2026,Experian,High,unknown,Poor,,5,1,many,25000,,v2,
+CS00548,C01126,999,27-11-2025,CIBIL,,,,,1,1,0,-100,,V1, Y 
+CS00549,C00824,score unavailable,20-01-2023,,High,,Poor,0.1,,-1,many,1000,,v1,
+CS00550,C00891,739,17-05-2022,, High ,,Excellent,high,-1,0,5,-100, 2027-11-18 ,,
+CS00551,C01034,,26-02-2026,Experian,High,MISSING,,high,10,-1,2,25000,, v2 ,N
+CS00552,C01839,score unavailable,08-11-2021,Experian,,,Poor, high ,10,0,5,,bad_date,v1,Y
+CS00553,C00203,999,06-11-2023,Experian, Low ,unknown,Poor,0.5,10,0,5,debt_unknown,,, TRUE 
+CS00554,C00903,, 2021-07-11 ,CIBIL,,,Poor,high,,3,many,25000,31-12-2026,,N
+CS00555,C00598,999, 2024-09-12 ,Internal,Medium, MISSING ,,-0.1,ten,3,many,debt_unknown,, v1 ,
+CS00556,C01513,999,29-05-2020,CIBIL,High,unknown, GOOD ,high,5,1,5,, 2026/12/31 ,v1,
+CS00557, C01534 ,999,19-02-2023,,Medium,MISSING,GOOD,high, ten ,3,2,5000,, v2 ,N
+CS00558,C00797,999,31-01-2022,CIBIL,Low,,Good,-0.1,5,0,5,debt_unknown,bad_date,,N
+CS00559,C01517,547,23-06-2020,Experian,Medium,MISSING,,0.5,5,0,0,1000,31-12-2026,,TRUE
+CS00560,C00095,score unavailable,29-05-2021,,High,MISSING,Poor,,1,1,0,1000,,V1,TRUE
+CS00561,,999,27-12-2024,Experian,,,,high,10,1,,5000,18-11-2027,V1,
+CS00562,C00186,564,07-10-2024,,,,Poor,high,1,1,-1,25000,, V1 ,N
+CS00563,C00149,  ,,,Low,,,,10,0,2,5000,,v2,
+CS00564,C00835,,21-03-2023,CIBIL,Low,,Excellent,,5,-1,-1,,,V1,Y
+CS00565, C00106 ,999,23-12-2024,NULL,,unknown,,0.1,10,3,-1,5000,31-12-2026,v1,N
+ CS00566 ,C01201,,06-09-2023,,High,MISSING,,high,-1,three,,,18-11-2027,v1,Y
+CS00567,C00668,999,03-02-2021,,Medium,MISSING,Poor,high,10,0,2,,bad_date,,TRUE
+CS00568,C01155,552,13-09-2026,Experian,High,MISSING,,0.5,5,,5,25000,bad_date,v1,TRUE
+CS00569,C00187,  ,29-10-2025,Internal,Medium,,,-0.1,1,3,2,5000, 2026/12/31 ,v2,
+CS00570,C01671,,28-03-2020,,,unknown,Excellent,-0.1,,1,2,1000,bad_date,,Y
+CS00571,C01765,score unavailable,16-10-2026,Internal,,unknown,,1.2,,three,5,-100, 2026/12/31 ,v1,
+CS00572,C00418,score unavailable,01-07-2022,,High,unknown,,0.1,ten,3,5,25000,,v2,Y
+CS00573,C00240,999,03-07-2022,Internal,Low,MISSING, Poor ,high,1,-1,5,-100,,,N
+ CS00574 ,C01365,score unavailable,, CIBIL ,High,unknown,Good,-0.1,ten,three,2,1000,,,
+CS00575,C00517,332,29-01-2021,Internal, High ,unknown,Good,1.2,10,,2,1000,18-11-2027,,
+CS00576,C01539,score unavailable,13-09-2025,Internal,Medium,unknown,Good,0.5,1,3,,,31-12-2026,v1,
+CS00577,C00650,,30-04-2020,,Low,,GOOD,1.2,1,,2,debt_unknown,31-12-2026,,
+CS00578,NULL,999,13-10-2026,,Low,MISSING,Poor,,,,-1,25000,18-11-2027,v2,
+CS00579,C00865,537,02-01-2025,CIBIL,High,,,0.1,5,-1,,1000,18-11-2027,,TRUE
+CS00580,C00706,score unavailable, 2024-07-25 ,,Medium,,Excellent,,-1,three,5,-100,18-11-2027,V1,
+CS00581,C00899,999,17-08-2024,Internal,Medium,unknown,GOOD,0.5,ten,three,-1,5000,bad_date,V1,Y
+CS00582,C01186,score unavailable,03-04-2021,Internal,,,Excellent,0.5,ten,,2,-100,18-11-2027,,N
+CS00583,C01940,score unavailable,22-05-2023,Internal,Medium,MISSING,Excellent,1.2,-1,-1,2,1000,,v2,
+CS00584,C00661,999,31-07-2025,Experian,Medium,MISSING,Poor,high,1,1,,5000,,V1,N
+CS00585,C00083,999,,,High,unknown,Good,0.5,1,-1,2,5000,18-11-2027,  ,N
+CS00586, C01663 ,NULL,NULL,CIBIL,Low,,,1.2,,1,5,25000,,v2,
+CS00587,C01590,score unavailable,13-12-2025,CIBIL,Low,,,0.5,5,three,,debt_unknown,bad_date,V1,
+CS00588,NULL,score unavailable,16-11-2021,Internal,Medium,,,0.5,5,three,many,-100,bad_date,,TRUE
+CS00589,C00739,999,03-01-2021,Experian,Medium,MISSING, Excellent ,,-1,1,,5000,,,Y
+CS00590,C01420,999,14-02-2026,Experian,Medium,,,-0.1,5,,5,25000,,V1,
+CS00591,C01322,,02-07-2024,,Low,MISSING,Good,0.1,-1,0,,debt_unknown, 2027-11-18 ,,Y
+CS00592,C01352,999,26-07-2023,Experian,,,,-0.1,5,0,many,1000,,v2,TRUE
+CS00593,C00006,314,15-12-2023,CIBIL,  ,unknown,Poor,0.1,1,3,,-100,18-11-2027,V1,Y
+CS00594,C01775,score unavailable,01-12-2020,CIBIL,Medium,MISSING,Excellent,0.1,5,1,-1,5000,,v2,
+CS00595,C00270,score unavailable,11-09-2026,Internal,,,GOOD,1.2,-1,three,2,,  ,,TRUE
+ CS00596 ,C00382,score unavailable,,,High,,Good,,10,3,5,debt_unknown,,v1,N
+,C01374,,,CIBIL,High,,,high,5,three,0,1000,bad_date,v1,
+NULL,INVALID_UX93N,475,23-12-2022,CIBIL,Low,,Poor,0.5,ten,3,2,-100,,v1,
+CS00599,C00863,999,21-07-2026,,,,,-0.1,5,0,0,debt_unknown,,v2,Y
+CS00600,C01445,999,NULL,Internal,,unknown,Excellent,0.5,10,1,0,,,V1, TRUE 
+CS00601,C01569,999,07-06-2020,Internal,Medium,,Excellent,,ten,0,0,1000,,V1,
+CS00602,C01417,score unavailable,18-09-2024,Experian,,MISSING,Poor,0.5,10,three,2,1000,,V1,
+CS00603,C00518,421,26-01-2020,Internal,Low,,Excellent,0.5,5,1,5,-100,bad_date,v1,TRUE
+CS00604,C01826,354,20-11-2025,Experian,Medium,unknown,,0.1,-1,0,5,-100,bad_date,,N
+CS00605,C00683,score unavailable,26-01-2025,Experian,Medium,,,1.2,,,,25000,  ,v2,N
+CS00606,C00435,,NULL,Internal,Low,,Poor, high ,-1,0,many,-100,bad_date,V1, TRUE 
+CS00607,C01793,,28-02-2023,CIBIL,Low,,GOOD,, ten ,,,,,v2,
+CS00608,C01217,score unavailable,17-03-2024,,,,Good,,ten,0,2,5000,31-12-2026,v1,
+CS00609,C00695,999,25-08-2020,Experian,,unknown,,0.5,-1,1,5,5000,18-11-2027,v2,
+CS00610,C00218,score unavailable,NULL,Internal,Low,  ,,1.2,-1,1,0,5000,31-12-2026,V1, N 
+CS00611,C01636,score unavailable,,Experian,High,unknown,Excellent,0.5,,three,-1,debt_unknown,18-11-2027,V1,N
+CS00612,C00028,708,22-04-2025,Experian,Low,unknown,Good,-0.1,5,-1,-1,-100,,v1,
+CS00613,C01594,score unavailable,31-08-2023,Experian,,,,0.1,ten,-1,-1,debt_unknown,,,
+CS00614,C01858, score unavailable ,20-02-2022,,,unknown,Excellent,0.5,ten,3, many ,debt_unknown,,v1,
+CS00615,C00832,999,06-01-2020,,High,MISSING,,0.1,5,0,5,5000,bad_date, V1 ,
+CS00616,C01389,999,26-05-2025,,NULL,,GOOD,-0.1,ten,0,5,1000,,v2,N
+CS00617,C00382,999,11-08-2026,,Low,unknown,GOOD,0.5,5,0,,,bad_date,V1,Y
+CS00618,C00684,999,18-01-2020,Internal,Low,unknown,,high,ten,,,1000,,v1,
+CS00619,C00635,NULL,31-12-2022,Internal,Medium,,Excellent,,-1,3,,5000,,V1,Y
+CS00620,C01266,559,19-02-2026,,,unknown,Excellent,0.1,,1,0,5000,bad_date,,Y
+CS00621,C01942,,22-05-2022,CIBIL,,,,0.5,-1,1,,,  ,v2,TRUE
+CS00622,C01621,999,30-11-2021,Internal,Medium,MISSING,,0.1,-1,,many,,,v2,Y
+NULL,C01198,,26-01-2023, Internal ,Medium,MISSING, Good ,-0.1,1,1,-1,debt_unknown,18-11-2027,,
+CS00624,C01877,886,28-04-2025,,High, unknown ,Excellent,high,10,-1,5,,,V1,
+CS00625,NULL,,11-12-2024,Experian,,unknown,Poor,,5,three,many,1000,,V1,TRUE
+CS00626,C00236,,29-07-2026,CIBIL,Medium,  ,,1.2,-1,0,2,5000,,,
+CS00627,C01253,,08-01-2021,CIBIL,Low,unknown,Good,,1,three,0,-100,,V1, Y 
+CS00628, C01653 ,,06-11-2024,Internal,,unknown,Good,0.1,5,-1,0,25000,18-11-2027,,TRUE
+CS00629,C01509,score unavailable,21-02-2021,Experian, Low ,,,,1,,2,5000,bad_date,v2,  
+CS00630,C01941,,10-02-2021,,Low,,,0.1,ten,1,5,-100,,V1,TRUE
+CS00631,C00203,999,18-06-2025,,,,,1.2,10,3, many ,-100,bad_date,v2,
+CS00632,C01635,score unavailable,,CIBIL,High,unknown,Excellent,high,1,three,many,,bad_date,v2,TRUE
+CS00633,NULL,999,27-03-2026,Internal,Low,unknown,Poor,,ten,1,-1,5000,,,N
+CS00634,C01735,,22-06-2026,Internal,Low,MISSING,Excellent,0.5,1,0,-1,1000,,v1,N
+CS00635,C01680,,17-09-2020,Internal,High, MISSING ,GOOD,-0.1,-1,,0,5000,bad_date,,
+CS00636,NULL,  ,20-08-2023,CIBIL,,MISSING, Good ,0.5,-1,,many,debt_unknown,,v1,TRUE
+CS00637,C01916,,29-10-2025,Internal,High,, Excellent ,,-1,-1,-1,-100, 2026/12/31 ,v1,TRUE
+CS00638,C01475,  ,02-03-2026,Experian,Low,,Good,,10,0,-1,5000,,,
+CS00639,,NULL,15-03-2021, CIBIL ,Low,MISSING,Poor,-0.1,ten,0,0,debt_unknown,18-11-2027,,N
+CS00640,C00698,,12-09-2022,,Low,unknown,GOOD,high,5,-1,5,1000,18-11-2027,,
+CS00641,C01462,,31-07-2022,,Medium,,,high,1,0,-1,,18-11-2027,v2,N
+CS00642,C00799,score unavailable,30-08-2022,,Low,MISSING,,-0.1,5,three,,debt_unknown,  ,,TRUE
+CS00643,C00671,999,30-07-2026,Experian,High,,Good,-0.1,ten,-1,5,1000,bad_date,v1,
+CS00644,C00513,999,05-01-2021,CIBIL,,,Poor,0.5,5,three,,debt_unknown,,,N
+CS00645,C01313,,,Internal,Medium,unknown,Poor,,10,3,many,5000,18-11-2027,V1,Y
+CS00646, C01954 ,score unavailable,05-03-2021,CIBIL,Medium,,Good,-0.1,5,three,,debt_unknown,,,Y
+CS00647,C00571,,24-12-2020,Experian,,,,-0.1,ten,0,many,25000, bad_date ,,TRUE
+CS00648,C01475,score unavailable,16-05-2026,CIBIL,Medium,,GOOD,-0.1,ten,0,5,5000,18-11-2027,,
+CS00649,C01784,843,21-06-2021,CIBIL,High,,Excellent,0.1,-1,0,0,,31-12-2026,,TRUE
+CS00650,C00974, score unavailable ,11-11-2020,Internal,,,,0.5,ten,-1,2,25000,,,Y
+CS00651,C01002,349, 2021-07-19 ,Internal,,,Excellent,high,10,1,2,5000,bad_date, V1 ,N
+ CS00652 ,NULL,999, 2026-03-02 ,Internal,High,,,,-1,0,,25000,bad_date,,
+NULL,C01356,841,27-02-2020,CIBIL,Low,MISSING,,0.5,ten,3,-1,,18-11-2027,V1,
+CS00654,C01425,302,26-10-2023,,Low,unknown,Poor,,ten,,2,debt_unknown,bad_date,,TRUE
+CS00655,C00101,677,06-02-2022,Experian,,MISSING,Excellent,high,5,three,5, debt_unknown ,bad_date,v1,TRUE
+CS00656,C01805,659,07-11-2025,,Medium,,Excellent,-0.1,-1, three ,many,-100,18-11-2027,,
+CS00657,C00996,845,04-07-2022,,Low,,Excellent,-0.1,10,,2,1000,,,Y
+CS00658,C01113,, 2026-02-14 ,CIBIL,Low,unknown,Good,0.1,,3,0,-100,,V1,
+CS00659,C01528,,27-11-2021,CIBIL,Low,MISSING,Good,0.1,5,-1,-1,25000,,,Y
+CS00660,NULL,,11-07-2021,,High,,,,ten,-1,,25000,,,Y
+CS00661,C00851,567,08-07-2022,Experian,Low,,Excellent,0.1,ten,1,5, debt_unknown ,,,
+CS00662,C01639,999,24-08-2021,CIBIL,,  ,,1.2,-1,1,many,25000,,v2, Y 
+CS00663,C00801,999,19-07-2025,Internal,Low,unknown,Poor,0.1,,3,,5000,18-11-2027,v1,N
+CS00664,C00565,999,29-03-2025,CIBIL,Low,,,0.5,5,1,2,25000,bad_date,v2,Y
+CS00665,C01853,,12-07-2022,,Low,unknown,,high,-1,,2,debt_unknown,18-11-2027,V1,Y
+CS00666,C01888,score unavailable,19-12-2022,CIBIL,,,Poor,0.1,10,3,2,25000,,, Y 
+NULL,INVALID_72UZ2,,28-05-2020,Internal,High,unknown,GOOD,-0.1,-1,-1,5,1000,31-12-2026,v1,Y
+CS00668,C01075,999,16-01-2022,Internal,,  ,GOOD,0.5,5,0,0,25000,18-11-2027,v1, Y 
+CS00669,C00111,,27-01-2025,,,MISSING,GOOD,high,5,-1,5,-100,,  ,
+CS00670,C01869,999,16-01-2020,CIBIL,Medium,,,-0.1,10,,,25000,bad_date,V1,
+CS00671,C01574,395,05-12-2024,,, unknown ,Poor,,ten,1,0,debt_unknown,bad_date,,TRUE
+NULL,,999,19-02-2021,,High,MISSING, Good ,-0.1,-1,1,-1,5000,,,
+CS00673,,score unavailable,06-04-2020,Experian,NULL,,,high,ten,0,-1,-100,bad_date,v1,N
+CS00674,C00697,,07-05-2026,Experian,Low, MISSING ,,1.2,5,-1,2,,bad_date,v1,
+ CS00675 ,C00493,999,16-07-2021,Internal,Low,unknown,Excellent,high,,-1,5,,,,
+CS00676,C00917,696,10-06-2020,Experian,High,, Poor , high ,1,3,5,debt_unknown,,,Y
+CS00677,C00444,898,,,High,  ,GOOD,0.5,ten,-1,0,,31-12-2026,V1,
+CS00678,C00704,score unavailable,23-04-2021,,  ,,Poor,0.1,5,1,,5000,  ,,N
+CS00679,C01626,score unavailable,22-02-2026,CIBIL,,MISSING,Excellent,high,ten,3,0,1000,31-12-2026, V1 ,N
+CS00680,NULL,score unavailable,23-12-2020,Experian,Low,,Poor,1.2,ten,0,0,-100,31-12-2026,V1,N
+CS00681,C01432,score unavailable,15-02-2026,,  ,MISSING,,high,-1,3,,25000,31-12-2026,,N
+CS00682,C01776,,05-01-2025,CIBIL,Low,,GOOD,0.5,10,1,0,,,,N
+CS00683,,score unavailable,08-02-2026,Internal,High,unknown,Excellent,0.5,10,-1,-1,,,,Y
+ CS00684 ,C01773,,18-06-2026,,NULL,,Poor,,5,0,2,debt_unknown,31-12-2026,,N
+CS00685,C00581,,07-10-2023,,Medium,MISSING,,high,ten,-1,5,debt_unknown,,v2,
+CS00686,C00994,999,13-04-2021,CIBIL,Medium,,Poor,,5,three,many,-100,,v1,
+CS00687,C00574,861,28-08-2026,Experian,,,,high,5,1,-1,debt_unknown,bad_date,,Y
+CS00688,,999,22-05-2021,Experian,Medium,unknown,,,10,,,1000,18-11-2027,v1,
+CS00689,C01786,score unavailable,16-08-2025,,,MISSING,GOOD,-0.1,,3,0,1000,,,
+CS00690,C01913,999,19-11-2022,,Medium,  ,,1.2,10,,-1,-100,,,Y
+CS00691,C01800,999,13-04-2024,Experian,Medium,,Good,-0.1,ten,three,,5000,,,TRUE
+CS00692,C01615,520,26-07-2023,Internal,High,MISSING,,0.1,,,, debt_unknown , bad_date , V1 ,
+NULL,C01347,score unavailable,10-07-2022,Experian,Medium,,GOOD,-0.1,-1,1,-1,5000,31-12-2026, V1 ,
+CS00694,C00016,,19-08-2020,CIBIL,Low,unknown,Excellent,0.5,5,3,5,,31-12-2026,v2,TRUE
+NULL,C01378,score unavailable,16-07-2022,Experian,Low,MISSING,Good,,-1,,-1,debt_unknown,,V1,
+CS00696,C01745,score unavailable,02-09-2023,,High,,,high,ten,three,,5000,bad_date,,TRUE
+CS00697,C01660,score unavailable,06-05-2020,Internal,High,  ,  ,,,,,5000,,  ,Y
+ CS00698 ,C00861,,04-01-2021,,Low,,Good,high,-1,three,,-100,18-11-2027,V1,N
+CS00699,C01324,  ,20-08-2023,Experian,Medium,unknown,Good,0.1,10,1,many,,31-12-2026,v2,N
+CS00700,C00584,,15-10-2023,Internal,High,,,0.5,,,many,,,,
+CS00701,C01612,,17-01-2023,,High,,Poor,0.5,10,-1,2,debt_unknown,31-12-2026,V1,Y
+CS00702,C01069,score unavailable,27-02-2025,Experian,High,,Poor,0.1,10,0,,1000,31-12-2026,V1,
+ CS00703 ,C00637,,03-01-2026,Experian,Low,unknown,Good,-0.1,5,0,many,,,V1,
+CS00704,C01350,score unavailable,30-05-2024,,NULL,unknown,GOOD,0.5,5,3,2,,18-11-2027,,
+CS00705,C00329,, 2025-08-25 ,,,MISSING,GOOD,1.2,-1,-1,2,1000,  ,,Y
+CS00706,C00227,score unavailable,12-03-2021,Experian,Medium,MISSING,Good,1.2,10,,0,1000,,v2,
+CS00707,C00852,,29-09-2026,Experian,,,,high,-1,-1,5,,,v2,N
+CS00708,,717,20-11-2020,Experian,High,unknown,GOOD,-0.1,ten,-1,0,-100,18-11-2027,,
+CS00709,C00720, score unavailable ,07-03-2021,Experian,Medium,MISSING,,0.1,5,3,many,5000,bad_date,,N
+CS00710,C00160,577,29-01-2022,Experian,High,unknown,GOOD,-0.1,5,,2,1000, bad_date ,v1,
+CS00711,C01065,score unavailable,12-06-2020,Internal,Low, unknown ,,high,10,,2,-100,  ,,
+CS00712,C00752,314,14-01-2022,Internal,High,,GOOD,0.5,1,1,2,25000,,,
+, C01457 ,score unavailable,22-06-2022,CIBIL,High,,,0.5,10,,0,5000,,v1,
+CS00714,C01635,370,11-10-2021,,  ,,,0.5,5,0,,-100,,V1,Y
+CS00715,C01136,,16-08-2026,,Low,unknown,Excellent,0.5,ten,-1,5,,31-12-2026,V1,
+CS00716,C00968,score unavailable,30-06-2023,,Low,,,0.5,ten,1,0,25000,bad_date,,Y
+NULL,C00750,score unavailable,29-10-2020,Experian,Medium,MISSING,Excellent,high,10,0,,-100,,,
+CS00718,C00409,,25-10-2023,Experian,Medium,  ,GOOD,1.2,5,-1,2,debt_unknown,bad_date,v2,TRUE
+CS00719,C00672,363,16-10-2020,,High,,Excellent,1.2,1,-1,,-100,18-11-2027,V1,
+CS00720,C00980,618,11-10-2024,CIBIL,High,,,1.2,1,3,-1,25000,18-11-2027,,N
+CS00721,C01398,NULL,18-12-2023,,, MISSING ,Good,1.2,-1,1,5,,31-12-2026,v2,
+CS00722,C00431,433,04-08-2021,Experian,Low,,Excellent,-0.1,5,-1,5,25000,,,
+CS00723,C00830,,NULL,Internal,Medium,,,,-1,,many,25000, 2027-11-18 ,V1,Y
+CS00724,C01530,436,22-03-2021,CIBIL,Low,,Poor,-0.1,-1,-1,-1,5000,,V1,N
+CS00725,C00824,score unavailable,06-12-2025,CIBIL,Low,MISSING,,,10,three,0,1000,31-12-2026,v2,Y
+CS00726,C01691,999,10-11-2020,,High,MISSING,,high,1,0,0,1000,18-11-2027,V1, N 
+CS00727,C00547,,05-05-2022,Internal,Medium,MISSING,Good,1.2,ten,,,5000,18-11-2027, V1 ,Y
+CS00728,C00515,,17-08-2022,,Low,MISSING,Good,0.5,-1,0,5,25000,31-12-2026,  , Y 
+CS00729,C00928,367,22-08-2026,Internal,High,unknown,GOOD,1.2,5,three,5,debt_unknown,bad_date,V1,
+CS00730,C01219,score unavailable,30-11-2025,Experian,,unknown,GOOD,0.5,ten,-1,-1,, 2026/12/31 ,v2,TRUE
+CS00731,C00193,999,13-12-2024,Experian,Medium,unknown,,high,1,,0,debt_unknown,,v2,Y
+CS00732,C01589,,26-04-2022, Internal ,,,Poor,,ten,3,many,5000,18-11-2027,,TRUE
+CS00733,C00111,score unavailable,27-03-2020,Internal,Medium,,Poor,1.2,,0,5,1000,bad_date,v2,TRUE
+CS00734,C00507,,,CIBIL,High,,Good,-0.1,5,-1,-1,5000,bad_date,v2,N
+CS00735,C00678,  ,14-05-2021,Internal,Low, MISSING ,,high,1,1,-1,,18-11-2027,v2,
+ CS00736 ,C01394,score unavailable,25-06-2026,CIBIL,Medium,unknown,,-0.1,-1,0,0,25000,31-12-2026,,
+CS00737,C01732,999,23-06-2024,,Low,,,0.1,5,1,0,-100,31-12-2026,,
+CS00738,NULL,,08-07-2022,Experian,Low,,Excellent,high,-1,,,-100,, v1 ,
+CS00739, C00432 ,999,,Experian,Low,,Poor,1.2,5,3,many,25000,18-11-2027,V1,TRUE
+NULL,C00925,999,06-06-2026,CIBIL,Medium,MISSING,Good,,,1,many,1000,,V1,
+CS00741,C01720,score unavailable,08-01-2026,,Low,, GOOD ,,-1,3,,debt_unknown,31-12-2026,v1,
+CS00742, C00178 ,999,06-11-2020,,High,unknown,Poor,0.1,1,0,0,5000,31-12-2026, V1 ,N
+CS00743,C01664,score unavailable,22-01-2026,  ,Medium,MISSING,Poor,0.1,,,,1000,31-12-2026,v1,N
+CS00744,C01958,NULL,16-05-2022,,High,MISSING,,,1,-1,5,debt_unknown,31-12-2026,v1,N
+CS00745,C01127,, 2020-07-22 , Internal ,High,unknown,, high ,1,3,many,,,,N
+CS00746,C01847,score unavailable, 2023-08-11 ,Internal,Low,,Excellent,,ten,,0,5000,bad_date,,
+CS00747,C01694,,28-07-2021,CIBIL,,,,0.1,ten,,2,,bad_date,,N
+CS00748,C00960,682,15-05-2023,NULL,Low,,Good,,-1,3,,,18-11-2027,v2,N
+CS00749,C00406,,07-05-2025,,Medium,unknown,Excellent,-0.1,,,0,,bad_date,v2,TRUE
+ CS00750 ,C01242,999,17-11-2020,Experian,High,,Excellent,0.5, ten ,three,-1,-100,31-12-2026,,N
+CS00751,C00133,score unavailable,NULL,CIBIL,,MISSING,GOOD,0.1,5,1,,25000,18-11-2027,v2,
+CS00752,C01719,999,23-01-2024,  ,Low,MISSING,,-0.1,5,0,5, debt_unknown ,bad_date,,
+CS00753,NULL,score unavailable,01-01-2020,Internal,,unknown,Good,,10,0,0,25000,,,TRUE
+CS00754,C01990,760,29-10-2022,Internal,High,,Excellent,high,ten,1,2,25000,, v2 ,
+CS00755,C00034,,09-09-2020,Experian,,unknown,GOOD,0.1,,,0,,18-11-2027,,
+CS00756,C00341,,07-03-2020,CIBIL,Low,MISSING,,1.2,10,-1,2,-100,18-11-2027,,N
+CS00757,C01302,,02-05-2025,,Low,MISSING,,1.2,5,3,-1,debt_unknown,31-12-2026,v1,Y
+CS00758,C01218,,02-08-2021,,High,,Good,-0.1,5,,2,-100,,V1,Y
+CS00759,C01640,999,26-08-2025,,Low,MISSING,,-0.1,5,three,0,5000,,v1,
+CS00760,C00625,,29-11-2023,,,unknown,,0.1,1,0,many,5000,,,Y
+CS00761,C01622,,17-07-2020,NULL,, unknown ,,0.1,,,-1,25000,31-12-2026,,N
+CS00762,C00140,,04-06-2023, Internal ,High,,Good,0.1,5,-1,many,1000,,v2,TRUE
+CS00763,C00768,,03-11-2024,Experian,Medium,unknown,,,-1,three,0,-100,,v2,Y
+CS00764,C00938,999,31-01-2024, Experian ,High,,Good,0.5,,3,many,1000,,,N
+CS00765,,402,16-10-2021,,High,,,1.2,-1,,,25000,18-11-2027,,TRUE
+CS00766,C01905,672,19-12-2024,Experian,Medium,,Poor,0.1,1,three,0,5000, 2026/12/31 ,v2,
+CS00767,C01426,score unavailable,04-09-2022,CIBIL,Low,,GOOD,0.5,1,three,,1000,,v2,Y
+CS00768,C00852,score unavailable,09-01-2023,CIBIL,High,,,0.1,,0,many,,18-11-2027,,
+CS00769,C00607,999,14-02-2026,,High,,Poor,0.1,10,3, many ,,31-12-2026,v1,  
+CS00770,C00400,XYZ999,11-02-2023,CIBIL,High,unknown,Poor,1.2,5,1,0,-100,31-12-2026,V1,Y
+CS00771,C01487,745,18-04-2021,,Low,,,high,1, three ,2,,,v1,TRUE
+CS00772,C01818,,01-03-2023,CIBIL,Medium,,,1.2,10,-1,-1,25000,,V1,Y
+CS00773,C01393,score unavailable,05-05-2025,Internal,  ,  ,,0.5,-1,0,5,debt_unknown,bad_date,v1,
+CS00774, C00188 ,score unavailable,19-12-2020,Internal,High,unknown,Good,high,10,1,,,31-12-2026,V1,
+CS00775,C00013,,05-01-2024,,High,MISSING,GOOD,0.5,10,3,,25000,31-12-2026,,N
+CS00776,C01883,467, 2024-08-12 ,,Medium,  ,Excellent,0.5,-1,-1,0,,18-11-2027,v2,
+NULL,,999, 2024-10-02 ,,High,,Good,1.2,10,1,,1000,31-12-2026,,TRUE
+CS00778,C00516,score unavailable,31-05-2025,Experian,, unknown , Good ,-0.1,10,three,-1,5000,bad_date,,TRUE
+CS00779,C00963,732,23-02-2021,,High,,Good,high,1,1,0,1000,18-11-2027,,Y
+CS00780,,NULL,26-04-2025,Experian,Medium,,,-0.1,, three ,5,25000,,v2,
+CS00781,C00420,score unavailable,21-06-2022,,,MISSING,GOOD,-0.1,5,three,-1,25000,,v2,N
+CS00782,C00309,713, 2020-06-29 ,Internal,,MISSING,Poor, high ,,3,5,-100,bad_date,,N
+CS00783,C00249,,12-05-2023,CIBIL,Medium,unknown,Poor,,,1,-1,1000,,,
+CS00784,C01349,,29-05-2021,Experian,Medium,,Excellent,high,,-1,5,-100, bad_date ,,
+CS00785,C00788,score unavailable,,,Medium,,,0.5,-1,0,many,25000,18-11-2027,,Y
+CS00786,C00111,999,27-09-2025,Experian,Medium, MISSING ,Good,,,three,5,-100,31-12-2026,v1,N
+CS00787,C00635,999,09-06-2022,,Low,,Good,,5,0,-1,-100,,, N 
+CS00788,C00509,811,04-04-2026,,High,,Good,-0.1,ten,,0,,bad_date,,N
+CS00789,C00367,999,19-09-2026,Internal,Medium,,Excellent,0.5,,three,many,25000,18-11-2027, v1 ,N
+CS00790,C00103,,24-05-2023,Experian,Low,  ,GOOD,0.1,1,-1,-1,,bad_date,v2,TRUE
+CS00791,C00290,XYZ598,NULL,Internal,  ,unknown,GOOD,0.1,1,-1,many,1000,bad_date,v1,TRUE
+CS00792,INVALID_8K4D5,score unavailable,24-08-2022,Internal,Low,,Excellent,0.1,-1,1,,-100,18-11-2027,v1,
+CS00793,C01166,,21-09-2024,Experian,High,,GOOD,,ten,0,0,,18-11-2027,v2,TRUE
+CS00794,C01556,score unavailable,12-09-2023,,,  ,Good,-0.1,10,3,5,debt_unknown,,v2,N
+CS00795, C01894 ,308,21-09-2020,Internal,Medium,,,,10,-1,0,1000,,V1,
+CS00796,,999,10-05-2020,CIBIL,,,Good,high,10,,-1,debt_unknown,,,
+CS00797,C01965,score unavailable,,,High,  ,GOOD,0.1,5,1,-1,5000,31-12-2026,,Y
+CS00798,C00704,557,31-03-2025,,High,,Good,high,5,3,2,,,v2,Y
+ CS00799 ,C01378,,,Internal, Medium , MISSING ,Good,-0.1,ten,three,,25000,18-11-2027,V1,
+CS00800,,,06-02-2020, Internal ,Low,MISSING,,high, ten ,3,2,25000,bad_date,v1,  
+CS00801,C00677,999,06-06-2024,,NULL,unknown,Excellent,1.2,1,3,0,5000,  ,,
+CS00802,C01147,,09-09-2022,Experian,Low,unknown,Excellent,,5,-1,2,25000,,v1,  
+CS00803,C01580,score unavailable,10-03-2024,Internal,,MISSING,, high ,10,,many,-100,bad_date, V1 ,Y
+CS00804,C01487,score unavailable,14-08-2021,, Low ,  ,Poor,0.5,-1,0,2,-100,,,
+NULL,C00047,569,06-04-2025,,,,GOOD,0.1,-1,three,many,debt_unknown,18-11-2027,,TRUE
+CS00806,C00766,999,16-04-2021,Internal,Low,unknown,,1.2,10,three,5,25000,,V1,Y
+CS00807,C00379,XYZ696,29-06-2021,CIBIL,,MISSING,,0.5,-1,1,0,-100,,,Y
+CS00808,C00672,,13-08-2021,Internal,Medium,,Good,0.1,5,,5,, bad_date ,,Y
+CS00809,C01410,473,30-07-2022,NULL,Low,unknown,Excellent,0.1,1,-1,5,1000, 2027-11-18 ,,Y
+CS00810,C00994,,12-06-2020,NULL,High,unknown,,0.5,1,3,5,5000,18-11-2027,,
+ CS00811 ,C00119,582,17-05-2023,Internal,High,MISSING,Good,0.1,1,0,2,debt_unknown,31-12-2026,,
+CS00812,C00778,545,22-07-2024,CIBIL,Medium,unknown,,0.5,,3,,debt_unknown, 2027-11-18 ,v2,TRUE
+CS00813,C00754,,31-10-2025,Internal,Low,  ,,0.5,1,0,0, debt_unknown ,18-11-2027,V1,N
+CS00814,C01336,,27-07-2026,Internal,,MISSING,GOOD,1.2,ten,3,0,1000,bad_date,v1,N
+CS00815,C01783,999,13-12-2022,CIBIL,Low,unknown,,high,,-1,,1000,18-11-2027,,
+CS00816,C00159,score unavailable,30-11-2023,,,,,1.2,ten,-1,,debt_unknown,bad_date,, N 
+CS00817,C00777,571, 2026-05-01 ,Internal,,,  ,0.1,5,,2,debt_unknown,,,
+CS00818,C01026,score unavailable,31-10-2026,NULL,High,  ,Good,high,-1,3,0,1000,,v1,N
+ CS00819 ,C01162,,06-03-2025,,Medium,, Good ,high,1,1,-1,debt_unknown,18-11-2027,v1,Y
+CS00820,C01391,999,02-04-2021,CIBIL,,,  ,-0.1,1,3,5,,31-12-2026,v1,Y
+CS00821,C01634,score unavailable,27-09-2021,Experian,Medium,,GOOD,high,1,0,-1,-100,31-12-2026,,
+CS00822,C01779,999,28-12-2025,CIBIL,Low,unknown,,0.5,10,three,,1000,bad_date,,N
+CS00823,C00573,,04-06-2020,Experian,Low,MISSING,Excellent,0.1,,three,-1,1000,,v2,N
+CS00824,C01808,710,23-04-2022,Experian,NULL,,Good,0.5,5,1,5,, 2027-11-18 ,V1,
+CS00825,NULL,664,05-01-2026,Internal,Medium,,Good,0.5,ten,,,,,V1,
+CS00826,C00574,score unavailable,07-06-2021,Experian,Low,,Poor,high,5,3,5,,,,
+CS00827,C01269,score unavailable,15-01-2023,CIBIL,High, unknown ,Poor,,-1,1,2,1000,31-12-2026,,Y
+ CS00828 ,C01590,score unavailable,12-08-2024,Internal,,MISSING,,high,,1,-1,,31-12-2026,,Y
+CS00829,C00575,,31-01-2025,Experian,,  ,Excellent,,5,,5,1000,,v2,TRUE
+CS00830,INVALID_P4YIT,,06-06-2026,Experian,Medium,unknown,Good,0.1,10,,0,,,v1,  
+CS00831,NULL,,27-05-2022,Experian,Low,MISSING,Good,high,10,three,2,-100, 2026/12/31 ,v2,TRUE
+NULL,C00432,NULL,07-09-2025,,Low,MISSING,,0.1,,1,-1,-100,,v2,
+CS00833,,,NULL,Internal,Medium,,,0.1,,1,-1,5000,, v1 ,
+CS00834, C00344 ,999,01-10-2022,CIBIL,Medium,unknown,,,5,1,many,25000,18-11-2027,,
+CS00835,C00316,645,08-01-2022,Internal, High ,,GOOD,0.1,10,three,0,5000,18-11-2027,V1,Y
+CS00836,C00300,score unavailable,03-08-2020,Experian,Medium,,Poor,-0.1,ten,-1,5,debt_unknown,bad_date,v2,N
+,C00691,999,18-01-2025,Internal,Low,unknown,,1.2,ten,3,0,25000,18-11-2027,,  
+CS00838,C01629,score unavailable,07-03-2023,Experian,,,,1.2,ten,0,0,5000,,v2,TRUE
+CS00839,C00975,,06-04-2022,Internal,,MISSING,Good,high,10,1,many,5000, bad_date ,v1,Y
+CS00840,C00609,999,26-01-2024,,Low,unknown,Poor,-0.1,-1,1,many,,31-12-2026,,Y
+CS00841, C00363 ,999,NULL,,High,MISSING,Good,,-1,three,-1,1000,,,
+CS00842,C01518,601,09-02-2020,,Low,,,-0.1,10,-1,0,-100, 2026/12/31 ,V1,TRUE
+CS00843,C00695,score unavailable,02-11-2024,,High,,GOOD,0.1,,1,0,debt_unknown,31-12-2026,,Y
+CS00844,,,NULL,Experian,High,unknown,GOOD,0.5,5,1,2,1000,,V1,
+CS00845,C01956,,23-05-2025,Experian,Low,MISSING, Good ,0.5, ten ,0,0,-100,,,
+ CS00846 ,C01319,300,04-02-2025,Internal,Low,MISSING,Good,0.1,,,5,25000,bad_date,,
+CS00847,C00370,,12-02-2020,,Medium,,,0.1,,three,-1,1000,,v1,
+CS00848,C00293,568,27-05-2021,Internal,,,Excellent,0.5,5,,0,-100,bad_date,v2,
+CS00849,C00399,,19-11-2023,,High,MISSING,,high,,1,0,,31-12-2026,,TRUE
+CS00850,,999,03-01-2025,NULL,Low,unknown,GOOD,-0.1,,three,5,,18-11-2027,V1,TRUE
+CS00851,C01999,,18-04-2021,CIBIL,Low,MISSING,Good,-0.1,-1,,2,,bad_date,,Y
+CS00852,C00797,score unavailable,29-03-2024,Experian,,,Good,0.5,1,1,-1,-100,,V1,N
+CS00853,C00210,999,06-01-2023,CIBIL,Low,, GOOD ,-0.1,1,,-1,1000,,v1,
+CS00854,C00446,,02-03-2026,Internal,Medium,MISSING,,0.5, ten ,three,5,,31-12-2026,v1,TRUE
+ CS00855 , C00105 ,,NULL,Internal,Medium,unknown,,high,1,three,0,-100,31-12-2026,, Y 
+CS00856,C00425,score unavailable,,CIBIL,,,Poor,high,1,,2,,  ,,
+CS00857,C00624,999,03-03-2022,  ,Medium,unknown,,1.2,5,3,5,1000,  ,,TRUE
+CS00858,C01069,,15-10-2024,,Low,,GOOD,0.1,5,-1,,debt_unknown,,V1,
+CS00859,C00607,999,16-04-2024,,High,MISSING,Good,-0.1,10,1,,-100,,v2,
+CS00860, C00277 ,775,13-09-2024,,Low,MISSING,Good,-0.1, ten ,0,5,5000,, V1 ,TRUE
+CS00861, C00331 ,score unavailable,06-04-2021,Experian, Low ,,,high,5,three,-1,1000,31-12-2026,,
+CS00862,C00055,score unavailable,,Internal,,MISSING,Excellent,high,,0,0,,31-12-2026,v1,Y
+CS00863,C01080,,18-12-2025,, Medium ,unknown,,1.2,-1,-1,5,debt_unknown,bad_date,v1,Y
+CS00864,C00955,999,27-04-2023,Experian,Medium,MISSING,Good,0.5,,-1,,1000,,V1,TRUE
+CS00865,C00748,score unavailable,28-07-2022,,,,Poor,1.2,ten,1,-1,1000,,v1,Y
+CS00866,C01641,,28-09-2025,Internal,,unknown,Good,0.5,1,-1,5,1000,,v2,
+CS00867,C01292,,31-01-2024, Internal , Low ,,Good,0.1,-1,0,many,,18-11-2027,v1,Y
+CS00868,C00458,score unavailable,27-02-2025,CIBIL,,unknown,Good,0.5,10,0,2,debt_unknown,31-12-2026,V1,Y
+CS00869,C01297,999,03-11-2023,Internal,,,Good,-0.1,ten,-1,,-100,18-11-2027,,
+CS00870,,score unavailable,26-04-2021,,High,MISSING,Good,high,1,0,5,-100,18-11-2027,v1,Y
+CS00871,C00494,401,06-05-2023,CIBIL,High,,,0.1,5,1,,1000,,V1,
+CS00872,C01210,999,27-06-2023,Experian,High,MISSING,Poor,1.2,-1,,2,debt_unknown,31-12-2026,,Y
+CS00873,C00823,NULL,12-01-2025,Experian,NULL,,GOOD,-0.1,,,5,-100,  ,,
+CS00874,C01382,score unavailable,02-07-2020,Experian,High,MISSING,,-0.1,-1,-1,2,debt_unknown,,,TRUE
+CS00875,C01237,811,27-12-2020,Experian,Medium,,Excellent,0.5,,,2,-100,,v2,
+CS00876,C00021,618,06-10-2021,Experian,Medium,,,-0.1,5,three,many,,31-12-2026,,Y
+NULL,C01601,score unavailable,07-12-2023,Internal,Medium,MISSING,GOOD,0.1,5,-1,many,1000,,V1,Y
+CS00878,,999,20-02-2026,Internal,Low,,,0.5,10,-1, many ,debt_unknown,18-11-2027,, N 
+CS00879,C00965,751,05-06-2026,Internal, High ,,,,,1,5,-100,18-11-2027,V1,Y
+CS00880,C01822,473,13-03-2024,Experian,,,GOOD,,10,1,2,,bad_date,V1,  
+,C01505, score unavailable ,25-04-2024,Experian,Low,,Good,-0.1,ten,1,-1,25000,,V1,
+CS00882,C01550,999,31-08-2024,Internal,Low,MISSING,  ,1.2,-1,1,5,-100,,v2,Y
+CS00883,C00488,,20-05-2020,CIBIL,Medium,MISSING,,0.5,10,3,many,debt_unknown,,v1,Y
+CS00884,C01436,999,21-09-2021,Internal,,MISSING,Excellent,-0.1,5,three,many,1000,bad_date,v2,Y
+CS00885,C01973,999,09-02-2025,CIBIL,Medium,,GOOD,-0.1,10,0,-1,debt_unknown,31-12-2026,v2,Y
+CS00886,C00024,score unavailable, 2022-09-18 ,Internal,Low,,Good,0.1,-1,1,5,,,,TRUE
+CS00887,C01974,999,20-10-2023,,High,MISSING,GOOD,,-1,,2,-100,,v2,Y
+CS00888,C00153,999,02-10-2021,CIBIL,Medium,, Good ,1.2,5,-1,-1,1000,31-12-2026,,Y
+CS00889,C01415,310,28-05-2020,Experian, Medium ,,Poor,0.1,,,many,25000,,V1,
+CS00890,C00460,999,26-08-2022,CIBIL,High,,Excellent,high,10,three,2,-100,31-12-2026,,Y
+CS00891,C01080,score unavailable,31-05-2020,Experian,,MISSING,,0.5,5,,-1,5000,18-11-2027,,  
+CS00892,C00692,764,01-11-2022,Experian,Low,MISSING,GOOD,-0.1,1,0,,-100,bad_date,V1,
+CS00893,C00354,score unavailable, 2026-05-10 ,CIBIL,,MISSING,Good,high,5,,many,5000,,,
+CS00894,C00298,662,19-01-2025,Internal,High, unknown ,,1.2,,3,2,1000,bad_date,v1,N
+CS00895,C01375,score unavailable,23-10-2024,,,unknown,,high,10,,,,,,Y
+CS00896,C01842,score unavailable,18-05-2026,Experian,,MISSING, GOOD ,-0.1,10,-1,many,1000,31-12-2026,,
+CS00897,C00078,,07-07-2025,Experian,NULL,,Good,-0.1,5,1,,,18-11-2027,V1,
+CS00898,C00659,score unavailable,13-06-2022,Experian,,,Good,1.2,10,3,5,-100,31-12-2026,,
+CS00899, C01107 ,,01-04-2022,,Low,MISSING,,0.1,-1,-1,,5000,bad_date,v1,
+CS00900,C01099,score unavailable,11-09-2022,Experian,Medium,unknown,GOOD,,10,1,-1,25000,,,N
+CS00901,C01488,,01-09-2024,Internal,,MISSING,Excellent,-0.1,ten,,,-100,,V1,TRUE
+ CS00902 ,,,06-09-2025,CIBIL,Medium,  ,Poor,-0.1,ten,,many, debt_unknown ,bad_date,, TRUE 
+CS00903,C01098,score unavailable,21-03-2021,Experian,Low,MISSING,GOOD,0.5,,,2,5000,31-12-2026,v2,
+CS00904,C00119,score unavailable,13-02-2025,Internal,,MISSING,,0.5,-1,three,0,,  ,v2, TRUE 
+CS00905,C00525,,12-08-2026,Experian,Medium,,GOOD,1.2,,three,0,1000,bad_date,,Y
+CS00906,C00590,621,13-09-2023,Internal,NULL, unknown ,Poor,1.2,-1,3,0,25000,,v2,N
+CS00907,C00513,,12-08-2023,,Medium,,Excellent,,1,3,-1,,,,Y
+CS00908,C00224,score unavailable,13-07-2024,,,,GOOD,-0.1,-1,0,2,,,v1,N
+CS00909,C00124,999,18-11-2022,Internal,High,,Excellent,0.1,10,three,2,-100,,,N
+CS00910,C01400,,13-04-2026,Internal,Low,MISSING,Good,0.5,10,-1,2,1000,bad_date,v1,Y
+CS00911,C01054,score unavailable,14-03-2022,  ,Low,,,,1,1,2,25000,,v1,
+CS00912,,,13-04-2021,Internal,High,,Excellent,,,0,,-100,  , V1 ,N
+CS00913,C01087,,28-08-2023, Internal ,High,,Excellent,-0.1,1,,-1,debt_unknown,,,N
+CS00914,C00921,score unavailable,27-06-2025,,Medium,,Excellent,0.1,-1,three,2,25000,18-11-2027,v1, N 
+CS00915,C00210,,31-01-2026,CIBIL,High,,Poor,,ten,,many,debt_unknown,31-12-2026,v2,
+CS00916,C00225,696,23-03-2023,CIBIL,Low,, GOOD ,0.1,5,1,0,5000,,V1, TRUE 
+CS00917,C00531,score unavailable,06-11-2024,CIBIL,Low,MISSING,,0.1,-1,-1,many,debt_unknown,31-12-2026,,N
+CS00918,C01256,,NULL,Experian,Low, unknown ,Excellent,0.5,10,three,-1,debt_unknown,18-11-2027,v2,
+CS00919,C00297,,22-10-2025,CIBIL,High,,GOOD,,-1,three,,-100,31-12-2026,,
+CS00920,INVALID_1T7MU,581,07-06-2025,CIBIL,High,,Excellent,0.1,-1,3,0,5000,,v2,
+CS00921,C01820,313,01-08-2021,CIBIL,,unknown,GOOD,1.2,5,-1,,-100,bad_date,,TRUE
+CS00922,C01875,999,13-08-2020,Internal,High,,,high,,1,2,-100,18-11-2027,,TRUE
+CS00923,C00849,, 2023-12-07 ,CIBIL,Low,unknown, Excellent ,1.2,ten,,many,,,v1,N
+CS00924,C00053,999,08-03-2020,Experian,Medium,,Excellent,0.1,-1,3,-1,1000,,v1,N
+CS00925,C01775,999,11-09-2024,Experian,High,unknown,,,,0,0,, bad_date ,v1,N
+CS00926,C01628,,10-08-2022,,,unknown,Excellent,-0.1,10,,-1,debt_unknown,  ,V1,TRUE
+CS00927,C00392,score unavailable,27-02-2020,CIBIL,High,,Poor,0.5,-1,3,0,25000,31-12-2026,v2, Y 
+CS00928,C00071,,15-06-2023,,Medium,  ,Poor,-0.1,ten,1,-1,debt_unknown,bad_date,, Y 
+CS00929,INVALID_TJ1BF,999,17-09-2020,,Low,,Good,0.1,,-1,,25000,,,
+CS00930,C00192,999,NULL,,Medium,MISSING,Poor,0.1,-1,-1,5,-100,31-12-2026,v2,
+CS00931,C00949,999,10-04-2021,CIBIL,Low,,Poor,high,,,-1,1000,,,N
+CS00932,INVALID_NRCNN,999,28-02-2025,CIBIL,Low,, Excellent ,0.5,-1,-1,0,25000,31-12-2026,v1,
+CS00933,C00109,541,NULL,Internal, Low ,,Excellent,0.1,-1,three,5,debt_unknown,,,
+CS00934,C01324,999,20-06-2020,Internal,Low, unknown ,Poor,-0.1,5,0,many,1000,18-11-2027,v1,Y
+CS00935,C00788,score unavailable,27-11-2021,Internal,NULL,,Excellent,1.2,10,-1,5,25000, 2026/12/31 ,,N
+CS00936,C01749,,10-06-2026,Experian,High,  ,Excellent,1.2,1,3,,5000, 2026/12/31 ,v2,N
+CS00937, C00964 ,537,19-06-2025,Experian,Medium,,Good,high,1,,5,-100,18-11-2027,  ,
+CS00938,C00291,score unavailable,01-05-2023,,Low,MISSING,,high,,1,-1,-100,18-11-2027,,TRUE
+CS00939,C00732,878,22-11-2020,CIBIL,High,unknown,Poor,0.5,1,three,0,25000,,,Y
+CS00940,C00845,999,07-08-2022,,Low,,,0.1,ten,0,many,debt_unknown,,,N
+CS00941,C00798,NULL,,CIBIL,Low,unknown,Good,1.2,ten,0,5,debt_unknown,,,N
+CS00942,C00298,score unavailable,29-06-2026, Experian ,Medium,,Poor,high,,3,many,25000,bad_date,v2,
+CS00943,C01418,,30-12-2020,CIBIL,,,Excellent,1.2,-1,,2,debt_unknown,bad_date,v2,
+CS00944,C00436,score unavailable,27-04-2022,CIBIL,,unknown,,,10,,-1,5000,18-11-2027,V1,N
+ CS00945 ,C01399,score unavailable,08-11-2020,Experian,Low,,Good,0.1,1,0,5,1000,31-12-2026,v2,Y
+CS00946,C01229,999,07-10-2022,Internal,Medium,,Good,high,1,3,0,,,,
+CS00947,C00677,999,12-02-2020,CIBIL,High,,,0.1,1,3,2,debt_unknown,bad_date,V1,N
+CS00948,C01440,, 2020-08-25 ,Internal,Medium,,Poor,-0.1,5,3,2,25000,,,
+CS00949,C00480,,26-03-2020,Internal,Low,,Poor,0.5,10,1,2,,31-12-2026,,
+CS00950,C00474,351,06-11-2025,Experian, Medium ,,Excellent,0.5,10,0,0,debt_unknown,,,
+CS00951,C01082,,08-02-2025,Internal,High,MISSING,,0.1,10,3,0,5000,,v2,N
+CS00952,C00272,,27-08-2026,CIBIL,Low,unknown,Excellent,0.1,ten,three,-1,,bad_date,,Y
+CS00953, C00177 ,301,28-08-2025,, High ,unknown,,0.5,1,3,5,, bad_date ,, N 
+CS00954,C00542,999,13-09-2024,,Medium,MISSING,  ,-0.1,1,,many,,18-11-2027,V1,
+CS00955,C00474,,24-06-2021,CIBIL,,,Good,0.1,,three,-1,-100, 2027-11-18 ,, Y 
+CS00956,C01770,999,18-01-2022,Experian,NULL,,,high,1,1,5,debt_unknown,18-11-2027,,
+CS00957,C00116,448,08-04-2025,Internal,Low,unknown,Good,high,1,3,5,25000,bad_date,v1,N
+CS00958,C00632,,21-07-2021,Internal,,,Excellent,-0.1,1,,many,-100,,,
+CS00959,C00057,999,10-03-2021,  ,Medium,unknown,,0.1,-1,-1,5,25000,18-11-2027,,
+CS00960,,999,12-01-2023,CIBIL,High,,,0.5, ten ,three,2,5000,31-12-2026,, TRUE 
+,C01232,score unavailable,09-09-2022,,Low,,Poor,0.5,1,three,-1,25000,,V1,N
+CS00962,C00998,380,20-02-2020,CIBIL,Medium,,Excellent,1.2,10,,2,5000,bad_date,,
+CS00963,C01673,999,14-12-2021,Internal,Low,,,1.2,ten,,0,-100,,V1,
+CS00964,C01853,560,NULL,CIBIL,High,unknown,,-0.1,1,three,,,,v1,
+CS00965,C00561,score unavailable,06-04-2021,CIBIL,Low,,,high,,,many,-100,  ,v2,TRUE
+CS00966,C01366,784,30-03-2026,Experian,Medium,,,high,10,3,2,-100,, V1 ,TRUE
+CS00967,C01802,  ,07-04-2023,NULL,High, MISSING ,Good,,10,3,2,1000,31-12-2026,,
+CS00968,NULL,,21-11-2024,Internal,Medium,,Excellent,-0.1,1,3,-1,-100,bad_date, v1 ,N
+CS00969,,562,,,Medium,,,0.5,-1,,many,1000,18-11-2027,,
+CS00970,C00437,489,25-09-2022,,High,,,1.2,-1,1,-1,1000,,v2, Y 
+CS00971,C01651,746,18-09-2020,Experian,NULL,,Excellent,high,10,3,-1,,,,Y
+CS00972,C01551,,21-02-2025,Experian,Medium,, Excellent ,,10,0,5,1000,,,N
+CS00973,C00339,score unavailable,22-12-2021,CIBIL,Low,MISSING,Poor,-0.1,-1,,0,25000,31-12-2026,,  
+CS00974,C00787,999, 2023-01-07 ,Experian,High,unknown,,-0.1,1,three,many,5000,bad_date,, TRUE 
+,C00040,999,03-06-2023,CIBIL,NULL,MISSING,Poor,0.5,5,0,many,,  ,,N
+CS00976,C00574,,23-02-2025, Experian ,Low,,Excellent,0.1,ten,1,,-100,bad_date,V1,
+CS00977,C00470,,04-03-2020,Internal,NULL,,Good,,1,,2,25000,bad_date,v1,Y
+CS00978,C01922,score unavailable,03-04-2024,CIBIL,Medium,  ,GOOD,0.1,-1,,5,5000,,v2,N
+CS00979,,,NULL,,High,unknown,GOOD,high,,3,-1,5000,, v1 ,Y
+CS00980,C01597,999,20-02-2021,Internal,Medium,unknown,,0.5,5,three,,5000,18-11-2027,v2,
+CS00981,C01127,,19-01-2022,Experian,,,Poor,,,,5,1000,18-11-2027,v2,N
+CS00982,C01194,score unavailable,03-05-2024,Internal,Low,,Excellent,high,5,three,,5000, bad_date ,V1,N
+CS00983,C01096,,,Internal,High,MISSING,,0.1,1,0,2,25000,bad_date,v1,
+CS00984,C01929,,25-08-2021,,Low,,,,10,0, many ,,,V1,TRUE
+CS00985,NULL,846,17-03-2025,CIBIL,Low,MISSING,Excellent,high,,3,0,5000,,,N
+CS00986,C01481,,28-02-2026,,High,,,-0.1,10,3,,1000,31-12-2026, v1 ,
+CS00987,C01427,999,20-10-2020,Internal,Low,,,,,3,many,-100,,,
+CS00988,C01559,score unavailable,11-08-2022,CIBIL, Low ,MISSING,,,,3,2,-100,bad_date, v1 ,
+CS00989,C00933,,25-04-2025,,Medium,unknown,Poor,high,,1,0,1000,,v2,
+CS00990,C00108,999,05-10-2025,Experian,Medium,unknown,GOOD,,ten,-1,-1, debt_unknown ,,,Y
+CS00991,C00098,999,25-05-2026,CIBIL,High,MISSING,,-0.1,10,3,5,1000,,v1,Y
+CS00992,C01748,513,27-10-2024,Internal,,MISSING,Excellent,,10,3,0,debt_unknown, 2027-11-18 , v2 ,
+CS00993,C01624,score unavailable,30-12-2022,,,,GOOD,0.5,-1, three ,many,1000,31-12-2026,V1,  
+CS00994,C01512,score unavailable,20-09-2023,CIBIL,Low,unknown,,high,1,1,2,-100,bad_date,v2, N 
+CS00995,C00531,score unavailable,30-05-2026,,Medium,MISSING,Excellent,high,10,1,5,,bad_date, v1 ,
+CS00996,C00831,503,06-08-2023,,NULL,,,0.1,10,three,5,,,,
+ CS00997 ,C01558,score unavailable,06-01-2021,Internal,Low,unknown,Poor,0.5,1,0,many,debt_unknown,31-12-2026,,TRUE
+CS00998,C00100,score unavailable,27-08-2020,,Low,,Excellent,-0.1,10,three,5,debt_unknown,bad_date, v2 ,Y
+CS00999,C00301,,23-08-2020,Internal,,MISSING,Poor,high,,1,-1,25000,18-11-2027,v1,
+CS01000,C01647,,17-05-2026,NULL,,unknown,,,,three,,,,v1,
+CS01001,,999,21-10-2026,Internal,Low,,Poor,,10,,5,5000,18-11-2027,,
+CS01002,C00256,score unavailable,25-04-2020,Experian,Medium,unknown,Poor,1.2,,0,0,1000, bad_date ,  ,Y
+CS01003,C00188,999,13-03-2021,CIBIL,Medium,MISSING,Good,,ten,3,0,,bad_date,v1,
+CS01004,C01208,,30-01-2022,CIBIL,High, MISSING ,,1.2,1,three,many,-100,18-11-2027,, Y 
+CS01005,C01079,999,19-05-2022,,High, unknown ,Good,0.5,ten,0,,-100,bad_date,v2,
+CS01006,C00405,,25-12-2020,,Low,,,0.5,-1,three,0,debt_unknown,,, Y 
+CS01007,C00325,887,26-01-2026,Internal,,,Excellent,0.5,5,3,many,debt_unknown,bad_date,,Y
+CS01008,C01370,999,01-04-2025,,Medium,,,-0.1,ten,three,-1,debt_unknown, 2027-11-18 ,,Y
+CS01009,C01001,,07-05-2024,Internal,Low,unknown,,,5,1,many,,bad_date,V1,
+ CS01010 ,C00662,,16-01-2024,CIBIL,,unknown,  ,, ten ,3,-1,debt_unknown,bad_date,,Y
+CS01011,C00298,999,21-04-2023,,,unknown,,1.2,10,-1,,,31-12-2026,v2,
+CS01012,C00907,999,11-04-2022,CIBIL,High,,GOOD,-0.1, ten ,1,,debt_unknown,,,
+CS01013,C01817,score unavailable,23-04-2026,Experian,Medium,,GOOD,high,,0,5,debt_unknown,31-12-2026,v1,
+CS01014,C01610,,13-03-2021,Experian,High,,GOOD,0.1,-1,,-1,debt_unknown,bad_date,v1,Y
+CS01015,C01872,NULL,21-09-2022,CIBIL,,unknown,Good,high,,1,0,, bad_date ,v2,
+CS01016,NULL,score unavailable,06-03-2020,Internal,High,,,1.2,1,1,2,5000,18-11-2027,v1,N
+CS01017,C00721,310,28-10-2021,CIBIL,,,Excellent,,10,-1,0,25000,, v2 ,
+CS01018,C00202,score unavailable,03-09-2024,Experian,Medium,,,,10,three,5,,18-11-2027,,
+CS01019,C01195,,14-04-2022,Internal,Medium,  ,,high,10,1,5,25000,18-11-2027,V1,N
+CS01020,C00168,515,01-10-2023,CIBIL,High,MISSING,,0.5,ten,1,-1,1000,31-12-2026,,N
+CS01021,C01076,455,27-11-2023, Internal ,Low,MISSING,GOOD,0.1,10,0,,,bad_date,,
+CS01022,C00232,999,,CIBIL,,,Poor,-0.1,1,1,-1,1000,18-11-2027, v2 ,N
+CS01023,C01816,score unavailable,29-08-2022,CIBIL,Low,unknown,Poor,,ten,three,2,1000,31-12-2026,v1,
+CS01024,C01135,,01-10-2021,Internal,High,,Excellent,0.1,10,,2,,  ,v2,N
+CS01025,C01420,score unavailable,29-05-2026,,,, Poor , high ,,,,5000,,,
+CS01026,C01533,442,,CIBIL,,,Excellent,0.5,5,3,-1,-100,bad_date,v2, Y 
+CS01027,C01761,999,21-02-2022,Experian,,unknown,Poor,,,-1,,5000,bad_date,V1,
+CS01028,C01843,379,16-08-2024,CIBIL,High,,,,10,0,0,debt_unknown,18-11-2027, V1 ,N
+CS01029,C00842,999,04-03-2022,,Low,,GOOD,0.5,10,0,many,25000,bad_date,,
+CS01030,C00289,score unavailable,23-12-2025,CIBIL,Medium,unknown,,0.5,-1,-1, many ,25000,31-12-2026,v2,
+CS01031,C01791,999,17-04-2021,,High,unknown,,high,-1,-1,2,,bad_date,,
+CS01032,,,10-12-2020,Internal,NULL,MISSING,GOOD,0.1,10,1,,-100,31-12-2026,v1,N
+CS01033,C01864,999,04-05-2021,,Medium,unknown,GOOD, high ,10,0,-1,,18-11-2027,v1,Y
+CS01034,C00413,999,05-11-2024,NULL,,unknown,Good,0.5,,3,0,,,v2,Y
+CS01035,C00682,999,11-09-2021,CIBIL,Medium,MISSING,Good,high,1,0,many,1000,,v1,
+CS01036,C01395,, 2025-10-30 ,Experian,,MISSING,,high,1,,0,debt_unknown,18-11-2027,,TRUE
+CS01037, C00004 ,score unavailable, 2026-10-09 ,Internal, Medium ,, Excellent ,1.2,-1,0,5,-100,bad_date,,N
+CS01038,C01477,815,12-05-2020,Internal,High,,GOOD,1.2,ten,,2,25000, 2026/12/31 ,v2, N 
+ CS01039 ,C00463,999,19-07-2026,Experian,,MISSING,Good,0.5,ten,three,2,debt_unknown,bad_date,,Y
+CS01040,C00613,score unavailable,27-10-2023,CIBIL,Low,,Poor,0.1,5,3,,5000,,,N
+CS01041,C00082,999,29-07-2023,,High,unknown,Good,1.2,ten,1,-1,25000,bad_date,v1,
+CS01042,C01702,,08-11-2025,,High,,,0.1, ten ,1,5,,31-12-2026,v2,Y
+ CS01043 ,C00461,999,30-07-2026,Internal,,,,,5,1,,-100,31-12-2026,,TRUE
+CS01044,C00529,,03-04-2025,Internal,,,,,-1,three,2,5000,,,N
+CS01045,C01796,,03-03-2022,Internal,,unknown, GOOD ,0.1,5,three,-1,5000,bad_date,v1, Y 
+CS01046,C01687,806,24-04-2025,CIBIL,Medium,unknown,GOOD,,5,0,,,,,Y
+CS01047,C01080,score unavailable,14-07-2026,CIBIL,Low,,Poor,0.1,,3,,,31-12-2026,v2,N
+CS01048,C00301,306,11-03-2023,CIBIL,Low,,Poor,high,10,3,,25000,18-11-2027,V1,Y
+ CS01049 ,C01205,,20-08-2023,Internal,,,,0.1,ten, three ,0,debt_unknown,18-11-2027, v2 ,Y
+CS01050, C01713 ,score unavailable, 2025-06-01 ,,Medium,,,1.2,,1,,debt_unknown,  ,,
+CS01051,INVALID_5LNX0,374,27-08-2026,CIBIL,Low,  ,,0.5,, three ,0,1000,18-11-2027,v2,N
+CS01052,C01657,389,12-06-2025,,,,Poor,,ten,0,0,5000,18-11-2027,v1,Y
+CS01053,C01450,score unavailable,10-09-2022,Experian,Medium,,Excellent,high,ten,,many,,bad_date,,Y
+CS01054,C01998,,10-02-2023,Experian,,MISSING,Poor,high, ten ,3,,25000,,,Y
+,C00856,,20-02-2024,Experian,Medium,,Good,high,5,-1,2,25000,,v2,
+CS01056,C01228,score unavailable,06-11-2025,CIBIL,,,Poor,0.1,5,1,many,-100,31-12-2026,v2, Y 
+ CS01057 ,C01257,score unavailable,05-02-2020,CIBIL,Medium, MISSING ,GOOD, high ,,1,,-100,,v1,
+CS01058,C01455,684,30-10-2024,,Medium,, Good ,0.5,,-1,5,,bad_date,v2,TRUE
+CS01059,C01119,999,12-10-2022,Internal,Low,unknown, Poor ,0.5,1,three,-1,1000,31-12-2026,v2,
+,C01411,,05-07-2026,CIBIL,Low,,,1.2,10,-1,5,5000,31-12-2026,v1, N 
+CS01061,C01609,,03-09-2026,,Medium,unknown,,high,1,,0,debt_unknown,bad_date,v1,TRUE
+CS01062,C01027,,02-06-2023,  ,Low,unknown,GOOD,-0.1,10,0,2,1000,,,
+,C00913,score unavailable,05-03-2021,Experian,High,,,,5,,many,-100, 2026/12/31 ,v2,N
+CS01064,C01818,score unavailable,11-06-2023,Internal,,,GOOD, high ,10,-1,5,,,v2,
+CS01065,C01238,,15-06-2021,,Low,MISSING,Excellent,0.5,5,-1,,-100,18-11-2027,, TRUE 
+NULL,C00585,872,24-12-2022,Internal,High,MISSING,,,ten,3,,debt_unknown,31-12-2026,V1,N
+CS01067,C01240,NULL,12-03-2025,,Low,,Good,high,-1,1,0,debt_unknown,18-11-2027,,TRUE
+CS01068,C00012,score unavailable,15-06-2022,Internal,Medium,,,high,10,3,5,1000,31-12-2026,v2,N
+CS01069,C00485,,01-11-2020,Experian,Medium,,Poor,high,1,-1,-1,1000, 2026/12/31 ,,
+ CS01070 ,INVALID_N4Q3L,999,08-10-2023,CIBIL,Low,  ,,0.1,-1,3,2,-100,31-12-2026,V1,Y
+CS01071,C01106,score unavailable,07-12-2024,Internal,Low,,,-0.1,5,,2,-100,bad_date, v1 ,
+CS01072,C01248,score unavailable,25-12-2020,CIBIL, High ,unknown,Excellent,0.5,1,0,,,31-12-2026,,N
+CS01073, C01166 ,score unavailable,22-12-2021,Internal,,, Good ,high,,0,2,5000,31-12-2026,,Y
+CS01074,C00532,,18-03-2022,CIBIL,High,  ,GOOD,0.5,5,,2,,18-11-2027,,Y
+CS01075,C01817,,09-01-2023,,Medium,,Excellent,0.5,1,1,,,bad_date,,
+CS01076,,,22-10-2023,CIBIL,Low,,Excellent,0.1,1,0,2,,bad_date, V1 ,N
+CS01077,C00616,,24-01-2025,Experian,High,MISSING,,0.1, ten ,0,,25000,bad_date,V1,TRUE
+CS01078,C00609,999,NULL,Internal,, MISSING ,,0.1,,0,-1,-100,18-11-2027,V1,Y
+CS01079,C01214,,27-03-2024,Internal,Medium,MISSING,Poor,0.5,1,0,-1,-100,,v2,Y
+CS01080,C00851,999,09-08-2026,Internal,High,,GOOD,1.2,,3,,debt_unknown,,, Y 
+CS01081,C01129,NULL,02-06-2026, Experian ,,MISSING,Excellent,-0.1,5,3,many,25000,31-12-2026,,  
+CS01082,C01080,790,15-04-2026, Experian ,Low,MISSING,,0.1,ten,0,2,,,  ,
+NULL,C01821,,05-08-2022,Internal,High,,,-0.1,10,3,2,1000,,v2,
+CS01084,C00808,454,17-09-2022,Experian,Low,MISSING,Good,0.1,1,0,2,debt_unknown,bad_date,V1,  
+CS01085,C01493,316,15-11-2023,Internal, Low , MISSING ,GOOD,1.2,10,0,5,5000,,,
+CS01086,C00720,999,28-02-2023,CIBIL,High,,GOOD,0.1,-1,0,5,1000,31-12-2026,v2,TRUE
+CS01087,C00763,999,15-04-2026,CIBIL,  ,,,,ten,-1,many,1000,bad_date,v1,
+CS01088,C01998,,28-07-2023,Internal,,,,,5,,5,1000,,,
+CS01089,C01255,465,15-09-2025,CIBIL,Medium,,Excellent,0.1,5,1,0,debt_unknown,31-12-2026,,N
+CS01090,C00824,,07-11-2021,Experian,Medium,MISSING,,-0.1,,1,0,25000,18-11-2027,v1,TRUE
+CS01091,,,18-03-2022,Experian,Low,MISSING,Poor,1.2,ten,,many,-100,31-12-2026, v2 ,TRUE
+NULL,C01684,,12-07-2021,Experian,,MISSING,Good,0.1,1,three,0,,,,
+CS01093,C00171,,06-08-2024,Experian,High,,Good,high,10,three,0,debt_unknown,,v2,  
+CS01094,C01126,999,24-01-2022,,Low,,Good,0.5,-1,three,2,-100,,V1,Y
+CS01095,C01192,score unavailable,17-01-2026,Experian,High,unknown,GOOD,1.2,,0,,5000,bad_date,,
+CS01096,C00457,score unavailable,28-01-2020,CIBIL,,MISSING,,-0.1,-1,three,many,5000,,v2,Y
+CS01097,C00928,461,21-09-2020,CIBIL,Medium,,Good,1.2,,1,5,,,  ,TRUE
+CS01098,C00147,score unavailable,18-06-2024,  ,Low,, Excellent ,-0.1,5,-1,many,1000,,V1,N
+CS01099,C00464,999,07-07-2025,CIBIL,NULL,,,0.5,10,1,,5000,18-11-2027,,TRUE
+CS01100,C00086,score unavailable,29-03-2022,CIBIL,,MISSING,,0.5,1,-1,many,5000,, v2 ,
+CS01101,C00221,,10-07-2025,Internal,Low,MISSING,GOOD,0.1,1,0,-1,-100,,V1,N
+CS01102,C00325,324,15-09-2025,Experian,High,,,1.2,ten,3,many,,18-11-2027,v1,TRUE
+CS01103,C01734,  ,27-06-2023,,High,,GOOD,-0.1,10,1,many,,,,N
+CS01104,C01878,828,02-01-2021,,Low,,Poor,-0.1,5,-1,2,,,,Y
+NULL,C00901,999,10-04-2023,Experian,Low,unknown,Poor,-0.1,-1,3,-1,-100,31-12-2026,,TRUE
+CS01106,C00178,,11-09-2026,CIBIL,,,Poor,-0.1,10,,2,25000,,  ,N
+,C01234,score unavailable,15-01-2022,Experian,Medium,,Excellent,,ten,-1,0, debt_unknown , bad_date ,v1, N 
+CS01108,C00248,999, 2026-06-18 ,Internal,,  ,Excellent,-0.1,1,1,-1,debt_unknown,,,TRUE
+CS01109,C00677,702,07-10-2025,,Medium,unknown,Good,,,,5,,,v2,
+CS01110,C01304,999,11-06-2021,Experian,High,,Poor,,10,-1,many,25000,,,N
+,C01416,score unavailable,25-03-2025,Experian,High,,,,10,,2,5000,bad_date,v2,
+NULL,C01835,530,14-06-2025,Experian,Low,,,,ten,3,0,, 2026/12/31 ,,Y
+CS01113,C01314,,21-07-2022,Experian,, MISSING ,Excellent,,10,0,-1,1000,31-12-2026,v1,N
+CS01114,C00173,, 2025-01-01 ,Internal,Low,,Poor,0.5,ten,1,-1,5000,31-12-2026,v2,
+CS01115,C00013,,07-11-2023,Experian,Low,MISSING,Excellent,0.1,,0,many,-100,18-11-2027,v2,
+CS01116,C01637,score unavailable,25-06-2021,,Low,,,high,5,0,0,5000,,v1,TRUE
+CS01117,C00539,413,23-01-2024,Experian,Medium,unknown, GOOD ,-0.1,,0,0,-100, 2026/12/31 ,v1,N
+NULL,C00099,,22-02-2026,Experian,Medium,unknown,,-0.1,ten,three,0,debt_unknown,bad_date,v1,
+NULL,C01715,395,22-04-2020,,Medium,,Poor,1.2,-1, three ,0,debt_unknown,18-11-2027,,
+CS01120,C01581,,04-02-2022,,Medium,MISSING,,,10,0,0,25000,bad_date,,N
+NULL,C01634,,22-12-2020,,  ,unknown,Poor,high,ten,,-1,5000,18-11-2027,,
+CS01122,C01625,,13-01-2022,Internal,Low,MISSING,Excellent,0.1,,-1,2,1000,31-12-2026,  ,
+CS01123,C00190,315,06-01-2020,Internal,High,,,-0.1,-1,1,many,1000,,v1,N
+CS01124,C00594,999,24-02-2020,,High, unknown ,GOOD,,,1,,-100,,V1,Y
+CS01125,, score unavailable ,14-03-2024,CIBIL,Medium,, Good ,0.5,5,,0,1000,18-11-2027,v2,
+CS01126,C00248,score unavailable,24-11-2021,,High,MISSING,Poor,high,1,,,5000,bad_date,v2,
+CS01127,C00395,,20-10-2022,CIBIL,High,,Poor,,1,three,2,25000,bad_date,,
+ CS01128 ,C01242,,17-02-2024,CIBIL,,,GOOD,1.2,,-1,0,25000,31-12-2026,v1,Y
+,C00439,332,,Experian,Medium, unknown ,Poor,-0.1,1,0,5,1000,,v2,N
+CS01130,C00860,,29-06-2021,CIBIL,High,,,0.1,ten,1,0,25000,,V1,TRUE
+ CS01131 ,C00911,610,02-02-2026,CIBIL,Low,,GOOD,,5,-1,,1000,,v1,TRUE
+CS01132,C01019,,13-06-2024, Experian ,Low,unknown,Good,high,5,3,-1,,18-11-2027,  ,
+CS01133,C00684,score unavailable,21-01-2024,Experian,,unknown,,0.5,ten,three,2,5000,31-12-2026,,N
+CS01134, C01274 ,999,03-01-2023,Internal,,,Poor,0.5,-1,three,-1,5000,,v1,Y
+CS01135,INVALID_0QK0K,999,05-09-2023,NULL,Medium,,Excellent,0.5,5,1,,,,v2,Y
+ CS01136 ,C00999,,01-08-2023,Internal,Low,,Good,-0.1,, three ,0,5000,18-11-2027,v2, Y 
+CS01137,C00360,,25-08-2020,CIBIL,Low,,,0.1,,0,0,25000,,V1, N 
+CS01138,C01108,,19-12-2023,Internal,Medium,unknown,  ,-0.1,5,1,-1,,31-12-2026,V1,N
+CS01139,C00268,999,07-07-2023,,High,,,,10,,many,,18-11-2027,  ,TRUE
+CS01140,C00480,,22-07-2024,Internal,Low,,GOOD,0.1,,,-1,25000,,,TRUE
+CS01141,C01813,  ,04-02-2021,NULL,Medium,,,-0.1,10,0,2,,,V1,TRUE
+CS01142,C01743,999,13-08-2024,CIBIL,Medium,,Excellent,-0.1,ten,-1,0, debt_unknown ,bad_date,,
+CS01143,C01182,999,31-07-2021,CIBIL,Low,,,,10,1,-1,5000,,V1,N
+CS01144,NULL,,30-12-2024,Experian,,,Excellent,,ten,1,0,5000,bad_date,v1,
+CS01145,C01880,score unavailable,20-10-2026,Internal,Medium,,Poor,1.2,ten,0,0,5000,31-12-2026,,Y
+CS01146,C01295,999,30-06-2026,Internal,Medium,,,high,ten,3,many,25000,31-12-2026,v1,TRUE
+CS01147,,,01-05-2024,Internal,Low,unknown,Good,1.2,-1,1,5,25000,18-11-2027,V1,TRUE
+CS01148,C00140,, 2020-07-16 ,CIBIL,High,MISSING,Poor,high,ten,,,,bad_date,,  
+CS01149,INVALID_CW5ZH,,11-12-2024,,Medium,MISSING,,-0.1,1,0,5,25000,,v2, Y 
+CS01150,C01502,NULL,07-03-2023,, Medium ,unknown,Good,1.2,5,3,2,1000,,v2,  
+CS01151,C01918,,12-03-2020,Experian,High,,Excellent,high,-1,1,5,debt_unknown,31-12-2026,,
+CS01152,INVALID_00I1C,  ,02-08-2026,Internal,Low,,Good,high,1,-1,-1,-100,18-11-2027,,TRUE
+NULL,C00351,456,,NULL, Low ,,Excellent,high,1,0,5,, 2026/12/31 , v1 ,
+CS01154,C00633,,15-06-2026,Experian,Low, MISSING ,,0.1,-1,1,0,, 2026/12/31 ,,N
+NULL,C00106,,12-10-2026,Experian,Low,MISSING, Excellent ,,10,,,-100,18-11-2027,v2,TRUE
+NULL,C00108,615,08-03-2026,CIBIL,High,MISSING,Poor,1.2,5,0,2,,,,N
+CS01157,C00730,score unavailable,29-12-2024,Internal, High ,MISSING,Excellent,0.5,,3,-1,debt_unknown,18-11-2027,,TRUE
+CS01158,C00143,score unavailable,03-08-2025,Internal,Low,unknown,GOOD,0.1,10,three,-1,debt_unknown,,v1,N
+CS01159,C01826,,10-12-2021, Internal ,High,MISSING,Excellent,,ten,three,-1,-100,31-12-2026,v2,TRUE
+CS01160,C00118,NULL,25-12-2021,CIBIL,Low,unknown,Excellent,-0.1,5,-1,many,debt_unknown,,v2,
+CS01161,C01222,,20-02-2021,Experian,,MISSING,GOOD,1.2,ten,-1,5,1000,31-12-2026,V1,
+,C00358,,29-11-2025,,Medium,,GOOD,,-1,three, many ,,bad_date,,  
+CS01163,C01811,,23-04-2024,Internal,Medium,MISSING,Excellent,0.1,-1,1,0,-100,bad_date,V1,
+CS01164,C00615,score unavailable,04-09-2022,Internal,,,,1.2,1,,many,-100,,v2,Y
+NULL,C01193,score unavailable, 2023-12-02 ,CIBIL,High,MISSING,Good,high,ten,three,many,1000, 2026/12/31 ,,TRUE
+,C00175,score unavailable, 2025-01-17 ,NULL,Low,MISSING,Good,1.2,5,3,5,5000,  ,,N
+,,484,11-10-2026,Internal,,,Excellent,,ten,3,many,debt_unknown,,v2,
+CS01168,C01645,999,25-11-2025,Internal,,,Excellent,-0.1,1,1,0,debt_unknown,18-11-2027,V1,N
+CS01169,C01929,,17-05-2020,Experian,High, unknown ,Poor,,1,,2,1000,18-11-2027,v1,N
+CS01170,C00530,score unavailable,11-06-2026,Experian,Low,unknown,,high,,1,,5000,,v1,TRUE
+CS01171,C01699,,27-01-2023,CIBIL,Low,MISSING,GOOD,0.1,10,,,,,v2,
+ CS01172 ,C01247,648,10-03-2020,Internal,Medium,MISSING,Poor, high ,10,0,0,5000,  ,V1,N
+CS01173,C00957,  ,06-11-2025,,Low,unknown, Excellent ,1.2, ten ,3,5,,31-12-2026,v1, N 
+CS01174,C01518,999,19-10-2025,,,unknown,Excellent,0.1,10,0,2,5000,,, Y 
+CS01175,C00637,424,13-06-2020,Internal,High,,,0.5,5,3,2,-100,bad_date,v1,
+CS01176,C00479,,26-09-2020,,Medium,,,0.5,1,0,-1,debt_unknown,18-11-2027,,Y
+CS01177,C01203,score unavailable,26-06-2025,NULL, High ,,,0.5,ten,1,5,debt_unknown,18-11-2027,v2,Y
+CS01178,C01236,428,19-07-2022,Experian,,unknown,Excellent,1.2,10,3,,25000,bad_date,v1,Y
+CS01179,C00869,,23-07-2023,Experian,,unknown,Excellent,0.1,1,0,2,debt_unknown,bad_date,v2, TRUE 
+CS01180,C00819,324,03-04-2023,  ,High,MISSING,,high,1,three,2,,31-12-2026,v2,
+CS01181,C01773, score unavailable ,24-09-2020,Internal,High,unknown,Good,high,10,three,many,1000,bad_date,V1,Y
+CS01182,C01350,669,31-10-2026,CIBIL,Low,, Excellent ,high,1,-1,5,,18-11-2027,,
+,C01616,score unavailable,20-11-2024,Internal,Low,,  ,-0.1,,-1,,5000,,v2,Y
+CS01184,NULL,999,20-04-2022,CIBIL,Medium,,  ,0.5,,-1,many,25000,,v1,N
+CS01185,C01278,466,27-08-2023,Internal,High,unknown,,0.1,ten,,5,25000,31-12-2026,,TRUE
+CS01186,C00611,999,27-01-2024,Experian,Medium,unknown,Good,high,1,,5,-100,bad_date,,
+ CS01187 ,C00623,score unavailable,,Experian,,,Poor,0.5,,0,2,-100,bad_date,,TRUE
+CS01188,NULL,844,19-03-2021,Experian,Low,,,-0.1,-1,3,0,1000,  ,V1,TRUE
+CS01189,C00113,999,01-10-2020,CIBIL,Medium,,Poor,0.5,10,1,5,25000,18-11-2027,V1,
+CS01190,C00495,,15-11-2021,Internal,High,MISSING,Excellent,high, ten ,3,5,1000,, v2 ,
+CS01191,C00544,score unavailable,25-04-2021,Experian,Medium,,Excellent,-0.1,-1,0,2,25000,bad_date,,TRUE
+CS01192,C00958,825,,Internal,,,Excellent,-0.1,1,,,5000,bad_date,  ,
+,C00195,,12-07-2023,,Low,,,0.5,1,,-1,25000,,V1,Y
+CS01194,C01500,score unavailable,13-05-2020,,Low,,Poor,-0.1,5,1,,5000,,v2,TRUE
+CS01195,C00034,,14-08-2021,NULL,High,,Poor,high,1,3,0,debt_unknown,18-11-2027,v2,TRUE
+CS01196,C01411,999,,,Low,,,0.1,10,1,2,5000,bad_date,,N
+CS01197,C01789,,03-07-2024,Experian,,MISSING,Poor,-0.1,10,3,-1,debt_unknown,31-12-2026,v1,
+CS01198,C00878,  ,11-02-2026,Internal,High,unknown,,1.2,,3,many,-100, bad_date ,,
+CS01199,C01540,,13-05-2025,,Low,,,,1,1,0,, 2026/12/31 ,, N 
+CS01200,C01452,380,21-05-2025,CIBIL,Low,,Poor,,1,-1,many,1000,18-11-2027,v2,
+CS01201,,NULL, 2026-09-18 ,Internal,,,Good,1.2,ten,0,0,,,,TRUE
+CS01202,C00561,score unavailable,02-04-2022,CIBIL,, unknown ,Poor, high ,10,3,-1,,18-11-2027,,  
+CS01203,C00146,999,06-10-2024,Experian,High,,Excellent,high,,,0,debt_unknown,,v1,TRUE
+CS01204,C01011,NULL,20-12-2025,,,,Poor,,-1, three ,,1000,,v2,TRUE
+ CS01205 ,C00880,score unavailable,02-06-2022,,Medium,,Excellent,0.5,5,1,,-100,31-12-2026,v1,TRUE
+CS01206,C01366,score unavailable,22-03-2022,,Low,MISSING,,,10,1,2,-100,bad_date,, N 
+CS01207,C01079,score unavailable, 2026-06-24 ,CIBIL,,unknown, Good ,1.2,1,1,many,1000,bad_date,  ,N
+CS01208,C01815,,01-08-2020,Experian,High,,GOOD,,5,1,-1,25000,,V1, Y 
+,C00499,score unavailable,22-12-2023, CIBIL ,High,,GOOD,0.1,10,0,-1,5000,18-11-2027,v2,TRUE
+CS01210,C01617,350,13-09-2023,Internal,Low,unknown,GOOD,0.5,5,1,-1,1000,,,
+CS01211,C00962,798,01-12-2022,Experian,Medium,, GOOD , high ,-1,0,many,-100,,V1,Y
+NULL,C01764,575,10-12-2023,Internal,,MISSING, Poor ,high,,0,0,debt_unknown,bad_date,,
+CS01213,C01810,563, 2023-12-08 ,Internal,High,unknown,Good,0.1,10,1,-1,debt_unknown, 2027-11-18 ,,
+CS01214,C00898,score unavailable,09-12-2023,Internal,Low,,GOOD,0.1,10,3,many,-100,31-12-2026,,
+CS01215,C01628,score unavailable,,,,MISSING,Poor, high ,,1, many ,debt_unknown,31-12-2026,v1,
+CS01216,C01806,,21-02-2022,Internal,Medium,unknown, Good ,,,0,5,-100,31-12-2026,v2,N
+CS01217,C01148,,18-08-2025,Experian,Low,MISSING,Good, high ,ten,-1,-1,25000,18-11-2027,,
+CS01218, C01123 ,score unavailable,03-05-2021,Experian,Medium,,Poor,0.5,-1,1, many ,-100, 2027-11-18 ,,N
+CS01219,C00392,,06-02-2025,CIBIL,Low,,GOOD,0.5,1,1,,,,v2,Y
+,C00244,999,NULL,Internal,,unknown,Good,0.5,1,three,many,1000,bad_date,,
+CS01221,C00390,999,15-06-2021,Experian,Low,unknown,,0.1,,3,2,5000,31-12-2026,v1,TRUE
+CS01222,C01060,,18-01-2020,NULL,High,unknown, GOOD ,,5,,,5000,31-12-2026,v2,N
+CS01223,C00631,848,19-01-2020,Internal,Medium,MISSING,,-0.1,ten,1,5, debt_unknown ,,V1,
+CS01224,C01738,612,01-09-2020,,Low,,GOOD,1.2,,0,5,-100,,, N 
+CS01225,C00771,score unavailable,09-04-2025,CIBIL,High,,Excellent,0.1,,-1,,debt_unknown,,V1,TRUE
+NULL,C00942,,18-11-2020,,,,Excellent,0.5,5,3,0,debt_unknown,,,
+CS01227,C00170,,02-05-2020,Experian,Low,,Good,0.1,5,three,0,25000,31-12-2026,v1,N
+CS01228,C01577,,04-06-2020,,Medium,,,,5,0,,debt_unknown,bad_date,v2,Y
+CS01229,C01103,score unavailable, 2021-08-27 ,CIBIL,Low,unknown,Poor,0.5,1,three,0,1000,,v1, TRUE 
+CS01230,C01428,,30-12-2023,Internal,Low,unknown, Excellent ,0.1,1,,-1, debt_unknown ,18-11-2027,,
+CS01231,C00710,score unavailable,16-06-2020,Internal,Medium,MISSING, Poor ,0.5,,,-1,1000,,v1,
+CS01232,C00614,352,05-05-2024,Experian,Medium,,Excellent,1.2,10,1,-1,5000,18-11-2027,,
+CS01233,C01911,, 2023-09-26 ,Internal,,unknown,Poor,-0.1,ten,three,2,5000,18-11-2027,v2,Y
+CS01234,C01221,999,29-12-2025,Internal,,unknown,,high,5,1,many,5000,18-11-2027,V1,
+CS01235,C01091,411,02-02-2024,Internal, High ,MISSING,Excellent,high,5, three ,,debt_unknown,bad_date,  ,
+CS01236,C00084,,15-08-2023,Experian,High,  ,Poor,,1,1,2,-100,18-11-2027,v1,N
+CS01237,C01380,,10-07-2021,,High,MISSING,Excellent, high ,ten,0,,1000,,v2,
+CS01238,C01461,387,13-02-2024,Experian,Low,,GOOD,,10,three,,5000,,,
+CS01239,C01201,571,17-08-2021,Internal,Low, MISSING ,GOOD,-0.1,1,,2,debt_unknown,,v1,TRUE
+CS01240,C00239,,24-07-2024,Internal,,,,,5,0,0,-100,,V1, N 
+CS01241,C01650,,28-06-2022,CIBIL,,unknown,Excellent,-0.1,1,,0,5000,,,
+CS01242,C00647,999,18-02-2021,,Medium,unknown,,,-1,-1,5,,31-12-2026,v2,Y
+CS01243,NULL,,08-07-2023,Internal,,, Poor ,0.1,-1,,0,1000,18-11-2027,v1,N
+CS01244,C00148,533,30-07-2021,Internal,,MISSING,GOOD,,10,,5,,bad_date,V1,
+CS01245,NULL,NULL,27-10-2025,Experian,High,,GOOD,,5,3,0,25000,18-11-2027,v2,TRUE
+CS01246,C00551,999,16-06-2025,,Medium,unknown,Poor,high,-1,3,many,,,V1,N
+CS01247,C00850,389,NULL,CIBIL,High,unknown,,-0.1,-1,,-1,5000,18-11-2027,v1, N 
+CS01248,C01689,,27-10-2025,,,,Poor,-0.1,1,three,0,-100,,v2,Y
+CS01249,C01415,XYZ999,11-03-2021,Experian,Low,MISSING,Good,-0.1,1,-1,many,1000,18-11-2027,v2,Y
+CS01250,C00840,999,04-10-2022,,High,,Good,high,1,0,0,1000,,V1,N
+CS01251,,999,09-11-2025,,,unknown,Excellent,,10,3,5,-100,,,
+ CS01252 ,C01801,,04-01-2022,Internal,Medium,unknown,Good,-0.1,1,,,5000,,,Y
+NULL,C01464,,12-07-2025,NULL,,,Excellent,-0.1,-1,three,-1,5000,bad_date,, TRUE 
+CS01254,C01541,483,17-09-2022,Internal,  ,MISSING,,1.2,10,1,2,5000,18-11-2027,,Y
+CS01255,C01457,,17-10-2024,Internal,High,,Excellent,0.5,-1,three,-1,debt_unknown,bad_date,v2,Y
+CS01256,C01518,616,19-07-2021,NULL,High,unknown,Excellent,high,5,1,5,,31-12-2026,v1,N
+CS01257, C00650 ,621,17-06-2025,Experian,High,,GOOD,,-1,0,2,5000,31-12-2026,v1,Y
+CS01258,C01873,999,14-12-2025,, Medium ,,Good,0.1,-1,3,5,1000, 2026/12/31 ,v2,TRUE
+CS01259,C00078,,30-05-2021,Experian,Medium,,Excellent,high,,1,0,-100,18-11-2027,v1,
+CS01260,C00905,999,30-04-2022,NULL,Low,,,,1,1,many,,,V1,TRUE
+CS01261,C01562,score unavailable,05-11-2022,CIBIL,Low,MISSING,GOOD,1.2,,three,,-100,,,
+CS01262,,999,25-01-2024,NULL,High,, Good ,,ten,three,2,debt_unknown,31-12-2026,,Y
+CS01263,C01882,score unavailable,01-01-2024,Experian,Low,,,,10,three,2,25000,31-12-2026,v2,Y
+CS01264,C00653,999,17-12-2025,CIBIL,High,MISSING,,1.2,5,,,debt_unknown,bad_date,v1,Y
+CS01265,C01950,,04-05-2024, Experian ,Low, unknown ,Good,1.2,10,3,2,1000,bad_date,v2,
+CS01266,C00151,score unavailable,18-12-2024,Experian,,,Excellent,1.2,ten,1,-1,,18-11-2027,v1,
+CS01267,,664,13-04-2021,,Medium,,Good,0.5,-1,1,5,debt_unknown,,v1,
+CS01268, C01867 ,score unavailable,13-07-2025,,Low,unknown,Excellent,,1,0,2,1000,bad_date,V1,
+CS01269,C01812,score unavailable,11-11-2023,,Low,,Poor,-0.1,,0,many,debt_unknown,, v2 ,
+CS01270,C01744,999,15-05-2026,Experian,Low, MISSING ,GOOD,high,10,-1,2,,,,
+CS01271,C01863,score unavailable,12-05-2023,Experian,High,,Poor,0.1,1,3,2,,18-11-2027,v1,
+CS01272,C00891,999,25-03-2020,Experian,,MISSING,,1.2,-1,-1,2,debt_unknown,,v2,TRUE
+CS01273,C00674,569,25-04-2023,Internal,Low,,Excellent, high ,10,3,5,,31-12-2026,,
+CS01274,C01923,999,23-06-2022,,,,Excellent,0.5,10,1,-1,5000,,,Y
+CS01275,C01826,,19-04-2022,Internal,NULL,,,0.5,10,1,5,25000,18-11-2027,,Y
+ CS01276 ,C01303,score unavailable,18-04-2021,,,unknown, Excellent ,-0.1,5,0,5,,bad_date, v2 ,Y
+CS01277,C00990,513,12-11-2025,Experian,Medium,MISSING,,0.1,10,,-1,debt_unknown,,,
+CS01278,C01988,score unavailable,20-10-2026,CIBIL,,,,,-1,0,0,1000,,v1,TRUE
+CS01279,C00762,score unavailable,02-06-2024,Experian,,,Poor,0.5,5,1,5,25000,,V1,N
+CS01280,C00049,999,31-12-2024,CIBIL,Medium,,Good,high,1,1,,,,v1,TRUE
+CS01281,C01781,349,19-11-2020,Internal,High, MISSING ,Poor,0.1,5,3,many,debt_unknown,31-12-2026,,Y
+ CS01282 ,C01944,718,19-09-2025,CIBIL,Low,,Good,1.2,10,1,,,31-12-2026,v2,
+CS01283,C00530,score unavailable,15-03-2020,,Low,,,0.1,1,3,many,debt_unknown,  ,v2,TRUE
+, C00400 ,637,24-12-2023,Internal,Low,,,0.1,-1,0,,debt_unknown, 2026/12/31 ,,TRUE
+CS01285,C00721,873,12-02-2026,Experian,Low,,,0.5,1,1,many,5000,31-12-2026,,
+CS01286,C00775,621,27-06-2020,Experian,Low,,Good,,ten,0,2,25000, bad_date ,,Y
+CS01287,C00686,score unavailable,11-10-2026,Internal,Low,unknown,Good,high,-1, three ,2,,31-12-2026,v2,  
+CS01288,C00418,999,23-02-2026,Internal,,,,0.1,10,0,2,25000,,, TRUE 
+CS01289,C00573,883,06-08-2025,Experian, High ,MISSING,,0.5,ten,-1,-1,,bad_date,,
+CS01290,C00032,score unavailable,14-09-2025,Internal,Medium,,Excellent,1.2,10,three,0, debt_unknown , bad_date ,V1, N 
+CS01291,C01043,,01-09-2022,Experian,High,,,0.5,,0,2,-100, 2027-11-18 ,v1,
+CS01292,C01886,822,18-02-2024,Experian,Medium,unknown,Poor,0.5,,three,many,,,,Y
+CS01293,C01559,999,16-06-2020,,High,unknown,,-0.1,,3,2,5000,18-11-2027,,
+CS01294,C00765,519,11-06-2026,Internal,Medium,MISSING,Excellent,,10,three, many ,25000,bad_date,v2,N
+NULL,,382,,Internal,Low,, Poor ,,,,0,-100, bad_date ,v2, Y 
+NULL,C01190,506,30-06-2023,Experian,Medium,MISSING,,0.5,ten,,-1,-100,31-12-2026,v2,TRUE
+CS01297,C01559,score unavailable,11-04-2023,Internal,High,unknown,Good,0.1,ten, three ,2,25000,18-11-2027,V1,Y
+CS01298,C00197,999,07-12-2024,,Low,,Poor,,10,,5,1000,18-11-2027,V1,
+CS01299,C01817,351,27-01-2021,Experian,High, unknown ,,1.2,5,three,0,,31-12-2026,, TRUE 
+CS01300,C01175,score unavailable,NULL,Internal,Low,unknown,Excellent,1.2,-1,0,,25000,bad_date,v2,
+CS01301,,640,, Experian ,,,Excellent,-0.1,,three,,debt_unknown,,,
+CS01302,C00520,999,15-02-2026,  ,,unknown,Good,-0.1,ten,3,5,25000,,v2,
+CS01303, C00779 ,677,13-05-2021,NULL,High,,,high,ten,0,-1,1000,18-11-2027,,TRUE
+NULL,C01268,999,24-04-2024,,Medium,MISSING,Good,,ten,-1,many,25000,18-11-2027,v1,Y
+CS01305,C00813,777,14-05-2025,CIBIL,Medium,unknown,,1.2,ten,1,5,5000,bad_date,v2,TRUE
+CS01306,C01833,,25-01-2024,CIBIL,Low,MISSING,Excellent,0.1,1,,-1,25000,,,N
+CS01307,C00322,,24-03-2021,Internal,,,Excellent,0.5,1,1,5,5000,bad_date,,
+CS01308,C01641,,20-07-2020,CIBIL,Medium,MISSING,Poor,0.1,1,3,,debt_unknown,,V1,Y
+CS01309,C00299,,23-09-2020,Internal,,,GOOD,-0.1,5,3,0,debt_unknown,bad_date,V1,
+,C00309,751,28-11-2022,CIBIL,High,, Good ,,5,3,5,5000,31-12-2026,,N
+CS01311,INVALID_1XXIM,,,Experian,High,,Good,high,5,-1,5,-100,,V1,TRUE
+NULL,C01339,,02-08-2020,,High,,Excellent,1.2,10,,many,-100,bad_date,,
+CS01313,C01429,,24-09-2021,CIBIL,,,GOOD,0.5,1,0,0,5000,,,N
+NULL,,score unavailable,17-10-2024,CIBIL,High,MISSING,Good,-0.1,,,-1,,,v2,TRUE
+CS01315,C00146,score unavailable,21-09-2025,,,,Poor,,10,0,0,5000,,,N
+CS01316,C01427,999,20-11-2021,,NULL,unknown,Excellent,0.5,10,3,,,18-11-2027,,
+CS01317, C00126 ,999,19-10-2024,Experian,,,Poor,1.2,ten,-1,many,25000,bad_date,,
+CS01318,C01139,NULL,01-03-2022,CIBIL,,unknown,,-0.1,-1,0,-1,25000,,V1,
+ CS01319 ,C00475,999,07-07-2022,Experian,Low, unknown ,GOOD,0.5,,,0,-100, 2026/12/31 ,,TRUE
+CS01320,C00876,,09-11-2024,CIBIL,Low,MISSING,Excellent,-0.1,-1,0,5,debt_unknown, bad_date ,v2,
+CS01321,C01319,score unavailable,02-10-2022,Experian,,,,high,-1,1,,debt_unknown,31-12-2026,,
+CS01322,C00206,999,20-10-2025,CIBIL,High,MISSING,GOOD,,,0,many,5000,,V1,TRUE
+CS01323,C01815,,03-05-2024,Experian,High,,,high,1,0,5,,,v1,
+NULL, C00942 ,999,01-11-2021,NULL,Low,,Good,,1,0,,-100, 2026/12/31 , v2 ,TRUE
+CS01325,C00883,,,CIBIL,Medium,,Good,-0.1,ten,-1,2,1000,18-11-2027,,TRUE
+CS01326, C00731 , score unavailable ,06-09-2021,Experian,High,  ,,high,1,0,0,-100,18-11-2027,v2,TRUE
+ CS01327 ,C01482,score unavailable,12-03-2024,Internal,Medium,unknown,Excellent,0.5,-1,three,,debt_unknown,bad_date,v1,
+CS01328,C00468,700,09-03-2021,,,,  ,1.2,5,1,2,5000,31-12-2026,,N
+CS01329,C01086,,01-07-2024,NULL,Low,,Good,0.5,10,1,5,1000,,V1,TRUE
+CS01330,C01074,999,09-12-2021,Internal, Medium ,unknown,GOOD,0.5,5,1,many,1000,18-11-2027,v1,TRUE
+CS01331,C00464,999,02-09-2023,,,unknown,,-0.1,5,1,0,5000,,v1,TRUE
+CS01332,C00997,,29-03-2024,Internal,High,  , Excellent ,,5,3, many ,-100,18-11-2027,v1,Y
+CS01333,C00829,,25-05-2026,,High,, GOOD ,1.2, ten ,0,2,1000,18-11-2027,v1,
+CS01334,C00079,,31-12-2023,Experian,Low,MISSING,GOOD,-0.1,ten,,5,25000,bad_date,V1,Y
+CS01335,C01369,XYZ636,24-11-2024,Experian,, MISSING ,,high,10,,0,-100,31-12-2026,,
+CS01336,NULL,999,18-04-2020,Internal, High ,,Good,,ten,,-1,-100, 2027-11-18 ,v2,  
+CS01337,,999,16-07-2020,CIBIL,High,,,0.1,10,three,0,-100,18-11-2027, V1 ,Y
+CS01338,C01893,score unavailable,07-12-2025,Internal,,,,0.5,5,,-1,debt_unknown,bad_date,V1,
+CS01339,C00344,,25-07-2026,,Medium,,Poor,0.1,ten,3,,-100,31-12-2026,V1,TRUE
+CS01340,C01004,999,31-07-2025,CIBIL,Low,unknown,GOOD,,ten,0,5,25000,18-11-2027,,TRUE
+,C01552,,01-05-2023,CIBIL,High,unknown,Poor,0.5,ten,0,-1,,18-11-2027,V1,TRUE
+CS01342,C01569,NULL,24-09-2021,,Medium,,GOOD,0.5,,1,-1,5000,bad_date,v1,TRUE
+CS01343,C01281,,11-09-2025,Internal,High, MISSING , Good ,high,,1,,-100,,V1,N
+NULL,NULL,,26-04-2024,Internal,,,  ,0.5, ten ,,many,1000,18-11-2027,V1,N
+CS01345,C01475,score unavailable,08-09-2024,Experian,Medium,unknown,,,1,0,2,25000,,v1, TRUE 
+ CS01346 ,C01338,467,13-12-2024,CIBIL,Low,,,0.1,10,1,0,debt_unknown,,V1,
+,C01791,999,31-05-2022,CIBIL,,,Good,,5,1,many,5000,,v2,
+CS01348,C00725, score unavailable ,30-04-2025,Internal,Medium,unknown,Poor,1.2,10,1,,1000,,v2,
+CS01349,C00191,score unavailable,25-12-2025,Experian,High,MISSING,,0.1,1,,-1,debt_unknown,,V1,
+CS01350, C01451 ,score unavailable,29-08-2020,CIBIL,High,MISSING,,1.2,1,three,2,25000,31-12-2026,,
+CS01351,C01173,score unavailable,04-04-2024,CIBIL,, MISSING , GOOD ,high,ten,-1,-1,,bad_date,v2,N
+CS01352,C01762,558,23-05-2025,Experian,Low,,GOOD,-0.1,5,three,-1,1000, bad_date ,,
+CS01353, C01042 ,,01-12-2021,CIBIL, Medium ,,GOOD,0.5,,-1,2,,bad_date,,
+CS01354,C00125,score unavailable,,Experian,,,Excellent,,1,3,2, debt_unknown ,,,
+CS01355,C01254,793,14-03-2020,CIBIL, High , unknown ,Excellent,1.2,5,0,-1,,31-12-2026,,
+CS01356,C00517,,20-10-2026,Experian,Low,  ,,0.1,-1,1,2,25000,bad_date,,Y
+CS01357,C01651,,09-08-2025,CIBIL,Low,MISSING,Good,1.2,-1,three,2,25000,,V1,Y
+CS01358,C01695,839,13-08-2022,NULL,Low,  ,Excellent,0.1,,three,many,debt_unknown,bad_date, v2 , TRUE 
+CS01359,C00238,364,12-01-2021,,Low,,,1.2,10,0,,,,V1,Y
+CS01360,C00601,,04-01-2023,Internal,Medium,,,high,-1,0,many,25000,18-11-2027,,N
+CS01361,C00409,,13-10-2020,,High,unknown,GOOD,,1,0,5,, bad_date ,,
+CS01362,C00731,score unavailable,02-06-2026,Internal,High,,,0.5,-1,1,5,1000,, V1 ,
+CS01363,C00990,score unavailable,,,High,,  ,0.1,ten,3,0,25000,31-12-2026,,Y
+CS01364, C00369 ,999,25-07-2022,,High,unknown,,,ten,1,0,-100,bad_date, v1 ,
+CS01365, C00694 ,999,05-07-2020,Experian,,,,0.5,,,2,25000,,,
+CS01366,C01973,,23-09-2026,Experian,High,, Good ,0.1,10,,2,,,v1,Y
+CS01367,C01323,999,25-05-2025,Experian,Low,MISSING,GOOD,0.1,,,2,,18-11-2027, V1 ,Y
+CS01368,C01503,,10-07-2026,Experian,High, MISSING ,,-0.1,ten,-1,many,,18-11-2027,v2,
+CS01369, C00675 ,999,NULL,,Low,unknown,,1.2,5,0,0,25000,,v1,TRUE
+CS01370,C00276,999,20-08-2026,Experian,,,Good,high,ten,-1,5,debt_unknown,bad_date,V1, N 
+CS01371,C01581,score unavailable,02-06-2026,,Medium,,Good,-0.1,10,-1,,,,v2,TRUE
+CS01372,C01813,score unavailable,20-02-2021,Experian,,unknown,Poor,0.1,10,3,,1000,,V1,TRUE
+CS01373,C00108,,23-01-2026,CIBIL,Medium,,,0.5,10,-1,2, debt_unknown ,bad_date,v1,
+CS01374,C01004,,16-09-2020,,,unknown,,1.2,5,-1,,25000,,v1,TRUE
+CS01375,C00168,425,22-11-2022,,,, Poor ,high,-1,1,many,,,V1,Y
+CS01376,C00534,,11-03-2025,Internal,High,MISSING,GOOD,0.1,,3,5,1000,31-12-2026,v1,TRUE
+CS01377,NULL,866,24-05-2021,CIBIL,High, MISSING ,GOOD,0.1,-1,1,5,-100,,V1,N
+ CS01378 ,C00271,score unavailable,10-06-2021,,Low,unknown,,0.5,-1,0,,25000,,V1,Y
+CS01379,C00294,999,21-11-2024,Experian,Low,,Poor,high,1,1,many, debt_unknown ,,,
+CS01380, C01022 ,999,12-04-2021,Internal,High,,,1.2,ten,3,-1,5000,,v2,Y
+CS01381,C00730,823,01-02-2021,Experian,,MISSING,,1.2,,0,,5000,31-12-2026,V1,
+CS01382,C00648,644,25-01-2020,Experian,Low,,,0.5,ten,1,0,5000,bad_date,,TRUE
+NULL,C01939,score unavailable,20-05-2026,CIBIL,Low,unknown,Good, high ,5,1,0,,,v1,
+CS01384,C00223,999,17-03-2022,CIBIL,Low,MISSING,,0.1,10,,0,-100,,v1, N 
+NULL,C01606,  ,28-11-2022,,,,GOOD,,-1,three,2,debt_unknown,bad_date,,  
+CS01386,C00469,score unavailable,28-09-2020,Experian, High ,,,,10,1,0,,18-11-2027,  ,Y
+CS01387,C01248,999,19-09-2025,,,unknown,GOOD,,-1,-1,many,1000,18-11-2027,v1,Y
+CS01388,C01440,XYZ999,27-08-2021,Internal,Medium,,GOOD,,5, three ,5,5000,18-11-2027,V1,
+CS01389,C00525,376,18-08-2025,,Low,unknown,Good,-0.1,10,3,many,25000,18-11-2027,v1,Y
+NULL,C01893,999,07-12-2021,Experian,Medium,MISSING,GOOD,1.2,10,0,0,,,v2,
+CS01391,C01843,475,09-06-2021,Internal,High,MISSING,Poor,high,,1,5,debt_unknown,bad_date,V1,
+CS01392,C00879,999,09-06-2026, Experian ,Low,MISSING,,0.5,-1,,many,5000,bad_date,v1,
+CS01393,C01621,999,17-03-2023,CIBIL,, MISSING ,,0.1,-1,3,-1,1000,18-11-2027,,Y
+CS01394,C00108,999,27-01-2023,Internal,Low,,,0.1,,,5,5000,18-11-2027,v2,Y
+CS01395,C00673,589,20-12-2022,Internal,,, Excellent ,high,10,,0,,18-11-2027,v2,  
+CS01396,C01723,654,10-10-2025,Internal,,,GOOD,,-1,3,,5000,18-11-2027,v2,N
+CS01397,C00018,NULL,22-06-2020,Internal,Low,,Excellent,,,1,2,25000,18-11-2027,V1,
+CS01398,C00461,,06-06-2021,CIBIL,Low,unknown,,0.1,1,3,5,5000,18-11-2027,v1,
+CS01399, C00438 ,score unavailable,18-10-2022,Internal,Medium,unknown,Excellent,0.1,,,0,1000,,,N
+CS01400,C00041,score unavailable,19-11-2020,CIBIL,,unknown,,-0.1,-1,three,,25000,  ,v1,
+CS01401,C01730,999,21-02-2020,,High,,,0.5,-1,,0,debt_unknown,18-11-2027,,N
+CS01402,C01926,823,02-12-2025,CIBIL,High,,Excellent,1.2,,0,,-100,,v1, Y 
+CS01403,C01172,999,28-04-2020,Internal,Low,unknown,,0.1,,0,many,5000,bad_date,,N
+CS01404,C00658,999,18-12-2023,,Low,,,-0.1,,-1,2,5000,bad_date,,N
+CS01405,C01087,score unavailable,15-10-2020,Internal,Low,,Excellent,0.1,ten,-1,-1,5000,,V1,
+,C00074,690,01-12-2024,,,,Good,0.1,,3,-1,-100,18-11-2027,,TRUE
+CS01407,C01865,657,01-02-2024,CIBIL,High,,,high,10,1,2,-100,18-11-2027,v1,N
+CS01408,C00092,score unavailable, 2020-12-09 ,,High,MISSING,GOOD,-0.1,ten,,,debt_unknown,18-11-2027,v1,Y
+NULL,C00460,NULL,27-11-2020,,Low,unknown,GOOD,high,5,3,0,5000,,v1,TRUE
+,C01255,score unavailable,16-01-2020,Internal,Medium,,Good,high,-1,three,many,-100,,v2,TRUE
+CS01411,C00328,score unavailable,24-03-2024,Internal,Low,unknown,,1.2,5,three,0,1000,,V1,N
+CS01412,C01962,,06-10-2020,CIBIL,Medium,,,0.5,10,1,2,,18-11-2027,v1,
+CS01413,C00242,score unavailable,04-03-2024,CIBIL,,,Excellent,,,3,-1,,31-12-2026,v1, Y 
+CS01414,C01514,343,27-02-2026,Internal,Medium,unknown,Poor,1.2,ten,0,5,25000,18-11-2027,v2,N
+ CS01415 ,C01914,999,18-07-2023,Experian,High,MISSING,,high,,-1,5,debt_unknown,31-12-2026,v1,Y
+ CS01416 ,,999,NULL,,Medium,unknown,,-0.1,1,1,0,25000,18-11-2027,,
+CS01417,C01241,571,22-04-2020,,Medium,,Good,high,5,1,5,-100,bad_date,v2, Y 
+CS01418,C00072,999,07-01-2021,,,MISSING,Excellent,-0.1,-1,,0,25000,18-11-2027,,
+CS01419,C00473,,22-08-2024,Internal,Medium,MISSING,,0.1,ten,,0,5000,18-11-2027,V1,N
+CS01420,C00869,681,11-09-2021,Experian,,MISSING,Good,,10,0,,,,,Y
+CS01421,C01803,999,22-02-2021,Internal,Low,MISSING,,1.2,10,0,5,debt_unknown,18-11-2027,v2,N
+,C00234,999,06-12-2024,,Low,,,1.2,5,0,many,1000,,,Y
+CS01423,C00911,,NULL,,,,,-0.1,-1,3,-1,,31-12-2026,V1,TRUE
+CS01424,C01288,831,25-09-2024,Internal,Low,,,1.2,1,three,5,1000,bad_date,V1,N
+CS01425,C00157,,11-04-2025,Internal,Medium,,GOOD,high,-1,3,0,25000,,v1, N 
+CS01426,C01290,,NULL,Experian,,MISSING,,1.2,-1,3,,25000,,,TRUE
+CS01427,C01773,831,23-01-2022, Experian ,,,,high,5,three,many,,31-12-2026,v1,Y
+NULL,C00261,745,22-09-2026,Experian,,,  ,0.5,1,1,-1,debt_unknown,31-12-2026,,TRUE
+CS01429,C00852,,13-01-2020,Experian,NULL,,,high,1,three,many,5000,,,
+NULL,C00727,score unavailable,12-06-2021,Experian,High,,  ,0.5,10,3,0,5000,bad_date,,N
+CS01431,C01938,999,16-09-2025,,,unknown,Poor,0.1,-1,3,many, debt_unknown ,bad_date,v2,N
+CS01432,C01978,,17-08-2024,,Medium,,Excellent,0.1,10,,5,1000,  ,v1,
+CS01433,C01997,776,31-07-2024,Internal,High,MISSING,Good,0.1,5,-1,-1,5000,,,N
+CS01434,C00044,599,11-08-2020,Internal,Low,unknown,Excellent,1.2,,1,2,1000,18-11-2027,v1,
+CS01435,C00310,999,15-12-2023,Experian,High,,Poor,0.1,10,1,2,,,v2,Y
+ CS01436 ,C00904,816,25-12-2022,Experian,,,Poor,1.2,5,1,0,,, V1 ,Y
+CS01437,C00924,, 2021-03-30 ,,Medium,,Good,1.2, ten ,-1,many,,,,
+CS01438,C01708,834,16-12-2023,CIBIL,Medium,,,-0.1,5,3,many,1000,,v1,Y
+CS01439,C01954,,22-04-2023,,Low,,Good,1.2,-1,three,5,25000,31-12-2026,V1,Y
+CS01440,C00469,score unavailable,08-08-2020,Experian,,,,1.2,ten,3,,1000,bad_date,V1,
+CS01441, C01627 ,score unavailable,17-01-2020,Experian,High,unknown,,-0.1,ten,three,2,-100,  , v2 ,N
+NULL,C00636,999,12-08-2021,Experian,High,,,-0.1,1,1,5,-100,bad_date,V1,N
+CS01443,C00411,,14-12-2021,CIBIL,NULL,,Excellent,-0.1,ten,0, many ,25000,31-12-2026,v2,Y
+ CS01444 ,C00931,score unavailable,12-01-2026,Experian,Low,,,,1,1,,1000,,,Y
+CS01445,C00904,score unavailable,16-05-2023,Internal,High,,GOOD,0.5,1,three,5,,18-11-2027,v1,TRUE
+CS01446,C01031,,,CIBIL,Low,unknown,GOOD,,5,1,0,debt_unknown,18-11-2027,v2,N
+CS01447,C01653,,07-10-2026,Internal,High,,Good,0.1,-1,0,2,5000,,V1,TRUE
+CS01448,C01945,,01-03-2025,Internal,,unknown,Excellent,0.1,5,3,,,31-12-2026,v2,
+CS01449,C01747,999,28-10-2020,,Medium,,Poor,,ten,0,5,debt_unknown,,V1,Y
+CS01450,C01370,,NULL,Experian,,,,-0.1,,3,-1,5000,bad_date,V1,
+CS01451,C00459,999,11-06-2025,Internal,,,Poor,0.5,1,three,5,25000,,V1,TRUE
+CS01452,,849,26-07-2021,,High,,,,5,three,many,5000,31-12-2026,V1,TRUE
+CS01453,C01428,413,27-11-2020,CIBIL,Low,,GOOD,,10,three,-1,,31-12-2026,v2,
+CS01454,C00951,999,29-02-2020,Experian,High,unknown,Good,-0.1,ten,-1,0,25000,18-11-2027,, TRUE 
+CS01455,C01509,999,07-05-2026,Experian,Medium,MISSING,Poor,high,-1,3,5, debt_unknown ,,,
+CS01456,C01558,score unavailable,21-04-2026,Internal,,MISSING, Good ,0.5,-1,-1,many,1000,, V1 ,TRUE
+CS01457,C00637,,19-05-2025,Internal,Low,unknown,,high,5,0,5,-100,  ,V1, TRUE 
+CS01458,C01041,,10-03-2024,Experian,Low,unknown,,1.2,10,-1,2,,,V1,
+NULL,C01579,score unavailable,17-06-2022,CIBIL,Medium,MISSING,GOOD,0.5,10,1,, debt_unknown ,,,TRUE
+CS01460,C00493,score unavailable,28-01-2025,CIBIL,Medium, MISSING , Poor ,high,-1,-1,0,debt_unknown,bad_date,v2,
+ CS01461 ,C01795,999,22-01-2022,Internal,Medium,unknown,GOOD,1.2,1,3,5, debt_unknown ,31-12-2026,V1,Y
+CS01462,C01227,,16-05-2021,CIBIL,Low,,,0.1,1,3,5,1000,bad_date,,
+CS01463,C01717,999,04-04-2021,Internal,Medium,unknown,Excellent,high,10,1,5,1000,31-12-2026,v2,
+CS01464,C00605,999, 2024-09-07 ,CIBIL,Medium, MISSING ,GOOD,high,1,1,many,25000, 2026/12/31 ,V1,Y
+ CS01465 ,C01123,score unavailable,22-04-2022,NULL,Low,MISSING,Excellent,0.5,5,3,5,5000, 2026/12/31 ,,TRUE
+CS01466,C01842,score unavailable,14-02-2023,,,,Excellent,0.1,1,0,2,5000,,v2,Y
+,C01400,,11-10-2024,,, MISSING ,Good,-0.1,10,3,5,,18-11-2027,v1,
+CS01468,C00631,808,02-04-2025,CIBIL,Medium,,GOOD,0.1,-1,,5,1000,,,
+CS01469,C00880,,NULL,Internal,, MISSING ,,0.5,10,3,many,25000,,V1,TRUE
+CS01470,C01779,438,17-05-2026,Experian,,, Good ,0.1,1,-1,-1,debt_unknown,,,Y
+CS01471,C01391,999,06-11-2021,,High,unknown,Excellent,0.5,ten,-1,-1,1000,bad_date,v2,
+ CS01472 ,C00186,999,14-09-2022,Experian,High,MISSING,Excellent,,10,-1,-1,25000,31-12-2026,,
+CS01473,C00349,999,27-06-2026, Experian ,Low,,,0.5,10,0,0,5000,bad_date,V1,Y
+CS01474,C01331,505,28-11-2021,CIBIL,High,unknown,,0.5,10,3,-1,1000,,,TRUE
+CS01475,C01714,,28-04-2021,Internal,Low,,,1.2,1,,,25000,bad_date,V1,
+CS01476,C00964,999,23-06-2026,,Medium,,,0.5,ten,-1,5,,31-12-2026,V1,N
+CS01477,C01772,999,21-06-2024,Experian,High,unknown,,0.1,ten,,many,1000,bad_date,V1,
+CS01478,C01675,999,19-05-2025,Experian,High,unknown,Excellent,0.5,5,-1,2,-100,bad_date,,
+,NULL,score unavailable,12-09-2024,CIBIL,High, unknown ,Poor,0.5, ten ,three,0,,,,TRUE
+CS01480,C01318,,12-01-2026,Internal,High,unknown,Poor,0.1,1,3,,5000,,,TRUE
+CS01481,C01635,,24-10-2023,,,MISSING,Excellent,0.5,5,3,2,-100,18-11-2027,v2,TRUE
+CS01482,C01296,325,03-09-2025,Experian,Low,,GOOD,0.1,1,,2,1000, bad_date ,V1,Y
+CS01483,C00211,,21-04-2021,,,,Excellent,0.1,5,,0,1000,,,Y
+CS01484,C01760,,16-03-2025, CIBIL ,High,,GOOD,-0.1,10,three,2,25000,,v2,
+CS01485,,625,,Experian,High, MISSING ,Poor,-0.1,1,0,2,,,V1,
+CS01486, C01654 ,score unavailable,27-10-2023,,Medium,,Good,0.5,1,3,many,debt_unknown,,,
+CS01487,C01919,999,02-01-2026,Internal,Low,,Good,high,ten,three,2,debt_unknown,,V1,Y
+NULL,C01963,372,14-02-2022,,Medium,,Excellent,-0.1,-1,0,2,-100,bad_date, V1 ,
+CS01489,C01848,score unavailable,02-02-2022,CIBIL,Medium,,Excellent,-0.1,-1,, many ,1000,bad_date,,Y
+CS01490,C01579,,04-01-2023,,High,unknown,,-0.1,,3,,1000,,V1,
+CS01491,C00309,score unavailable,NULL,CIBIL,NULL,, GOOD ,high,-1,0,,1000,18-11-2027,V1,TRUE
+CS01492,C00627,score unavailable,,NULL,High,,Excellent,-0.1,10,-1,,5000,18-11-2027,v2,Y
+CS01493,C00181, score unavailable ,29-06-2024,Internal,,  ,,-0.1,-1,-1,many,debt_unknown,,V1,Y
+CS01494,C00078,score unavailable,03-11-2020,Experian,Medium,,,0.5,1,-1,many, debt_unknown ,,,
+CS01495,C01153,999,04-08-2020,,High,,Poor,0.5,1,3,5,-100,18-11-2027,v2,
+CS01496,C00887,,12-09-2021,Internal,, unknown ,Good,high,,three,2,25000,31-12-2026,V1,Y
+CS01497,C01242,890,04-12-2025,Experian,Low,,Good,high,10,1,2,debt_unknown,,,Y
+CS01498,C00360,score unavailable,08-02-2021,NULL,Low,unknown, GOOD ,0.5,ten,,5,25000,,,N
+,C01269,999,01-03-2024, Experian ,High,MISSING,,-0.1,-1,-1,many,-100,18-11-2027,,
+CS01500,C01169,999,21-11-2022,,,, Poor ,-0.1,-1,three,many,debt_unknown,18-11-2027,v1,TRUE
+CS01501,C00858,999,13-05-2020,Internal,High, unknown ,GOOD,-0.1,10,three,5,-100,,v1,Y
+CS01502,C00078,450, 2026-02-09 ,,High,,Good,,,three,-1,25000,bad_date,v2,TRUE
+CS01503,C00840,999,12-01-2022,Experian,Low,unknown, GOOD ,0.5,1,three,0,1000,18-11-2027,v1, TRUE 
+CS01504,C00161,504,20-04-2026,CIBIL,High,MISSING, Poor ,1.2,,0,,-100,,v2,
+CS01505,C01576,999,12-08-2026,,Low,,GOOD,high,10, three ,0,debt_unknown,,,Y
+CS01506,C01649,999,03-03-2024,Internal,High,unknown,Good,0.1,,,,25000,bad_date,,
+CS01507,C00733,515,08-04-2021,,,unknown,Good,-0.1,ten,1,0,debt_unknown,bad_date,,
+CS01508,C00665,,13-04-2024,,Low,,,-0.1,5,1, many ,-100,  ,,
+CS01509,C00325,336,,CIBIL,Low,,GOOD,,ten,,5,debt_unknown,,v2,
+CS01510,C00426,score unavailable,19-09-2024,,High,,Excellent,,5,0,,-100,,v1,
+CS01511,C00635,score unavailable,01-04-2024,Experian,,,,-0.1,-1,-1,0,5000,,  ,N
+CS01512,C00489,,24-12-2024,,Medium,MISSING,Poor,0.5,,three,2,-100,bad_date,v2,
+CS01513,C01853,,31-05-2023,Experian,Low,unknown,Good,,1,three,0,-100,,,  
+CS01514,,score unavailable,02-02-2020,Internal,Medium,,,1.2,-1,three,-1,5000,31-12-2026,,Y
+CS01515,C00268,,19-09-2021,,Medium,MISSING, GOOD ,,10,0,0,25000,,,N
+CS01516,C01524,score unavailable,08-11-2022,,,  ,,high,,3,2,,31-12-2026,  ,Y
+CS01517,C01900, score unavailable ,23-03-2024,Internal,Medium,,GOOD,1.2,-1,1,many,5000,18-11-2027,,TRUE
+CS01518,C01248,score unavailable,25-07-2020,CIBIL,Low,unknown,,0.5,1,,-1,25000,,v2,Y
+CS01519,C01598,XYZ621,22-05-2020,Experian,Low,MISSING,Poor,-0.1,,three,2,1000,31-12-2026,  ,
+CS01520,C01216,,24-04-2020,  , High ,,Excellent,,10,-1,-1,,,v1,N
+CS01521,C00381,999,27-06-2021,CIBIL,Low,,Poor,-0.1,5,0,0, debt_unknown ,,v1,Y
+CS01522,C00816,score unavailable,04-02-2022,Internal,High, unknown ,,0.1,1,,,25000,,v1,N
+CS01523,C01578,811,06-03-2025,Internal,Medium,MISSING,Poor,0.5,1,0,0,5000,bad_date,  ,Y
+CS01524,C00714,,04-08-2021,CIBIL,Low,unknown,GOOD, high ,1,1,0,debt_unknown,, v1 ,Y
+CS01525,C01593,999,04-03-2024,Internal,High,,Poor,,ten,0, many ,debt_unknown,31-12-2026,v2,
+CS01526,C00191,score unavailable,22-08-2023,CIBIL,Medium,MISSING, Excellent ,, ten ,0,5,,18-11-2027,  ,N
+CS01527,C00887,score unavailable,06-07-2021,CIBIL,Medium,,,,,3,-1,5000,18-11-2027,,Y
+CS01528,C00145,,23-06-2021,CIBIL,High,,Poor,0.1,5,-1,2,-100,31-12-2026,V1,Y
+CS01529,C00184,999,18-11-2025,Experian,Medium,MISSING,,1.2,ten,3,,5000,,v1,
+CS01530,C00053,score unavailable,16-04-2022,CIBIL,,,Excellent,0.5,,1,,25000,bad_date,,Y
+CS01531,C00962,score unavailable,09-02-2026,,High,unknown,Excellent,-0.1,1,three,2,-100,31-12-2026,,
+CS01532,C01016,999,23-10-2020,Experian,High,,Poor,0.5,10,1,0,25000,31-12-2026,,
+CS01533,C00155,score unavailable,17-09-2022,CIBIL,Medium,MISSING,,,5,three,5,,bad_date,V1,N
+CS01534,C01212,,08-09-2021,Experian,Low,MISSING,Poor,high,10,1,0,25000,,,
+CS01535,C01470,score unavailable,03-01-2024,,NULL,unknown,,0.5,,0,0,-100,18-11-2027,v1,Y
+CS01536,C01494,404,26-09-2026,Internal, Low ,,,,10,1, many ,25000,,v1,Y
+CS01537,C00800,999,06-01-2022,CIBIL,,MISSING,Excellent,,5,,2,1000,,v2,Y
+CS01538,C01284,999,15-08-2025,,,unknown,,0.5,-1,,2,25000,,,N
+CS01539, C00452 ,score unavailable,28-06-2024,CIBIL,High,,Excellent,,5,3,0,5000,bad_date,v2,TRUE
+CS01540,C00631,score unavailable,15-04-2025,CIBIL,,MISSING,,1.2,ten,,0,5000,  ,v2,N
+CS01541,C00202,,11-10-2026,Experian,High,  ,,high,ten,1,-1,25000,,,Y
+CS01542,C00345,score unavailable,26-02-2026,Internal,,,Excellent,1.2,1,three,5,25000,,,
+CS01543,C01819,score unavailable,29-07-2026,CIBIL, Low ,,GOOD,1.2,10,-1,2,-100,18-11-2027,v1,N
+CS01544,C00369,999,06-08-2022,,,,Poor,-0.1,,,2,,  ,,TRUE
+CS01545,C00103,520,22-02-2026,Internal,,,Excellent,1.2,,0,-1,-100,,,Y
+CS01546,C01705,,05-06-2020,  ,High,,Poor,1.2,10,1,2,debt_unknown,bad_date,,
+CS01547,,821,10-02-2021,CIBIL,Medium,MISSING,,high,,0,2,5000, bad_date ,v2,Y
+NULL,C00267,score unavailable,13-11-2022,, Medium ,, Excellent ,1.2,5,1,,,18-11-2027,,
+CS01549,INVALID_36E1L,score unavailable,20-05-2020,Internal,Low,,Excellent,-0.1,ten,3,,5000,bad_date,,TRUE
+CS01550,C00475,886, 2024-12-03 ,Experian,  ,,,-0.1,-1,-1,-1,-100,18-11-2027,,
+CS01551,C00226,,01-02-2020,Experian,High,,Excellent,0.5,-1,3,-1,-100,,v2,N
+,C00613,,05-01-2020,CIBIL,Medium,,GOOD,0.1,,,many,,bad_date,v1,TRUE
+CS01553, C01402 ,999,16-11-2025,CIBIL,High,,Good,1.2,ten,three,-1,,18-11-2027,V1,
+CS01554,C01288,999,26-10-2021,Internal,Low,unknown,Poor,0.1,5,1,,, 2026/12/31 ,v1,
+CS01555, C00161 ,,12-03-2020,Experian,Medium, MISSING ,GOOD,-0.1,1,0,-1,debt_unknown,18-11-2027,,
+CS01556,NULL,645,03-01-2021,CIBIL,Medium,unknown, Poor ,-0.1,ten,3,many,25000,,,
+CS01557,,score unavailable,24-11-2020,Experian,High,MISSING,GOOD,-0.1,10,1,,5000,bad_date,v2,Y
+ CS01558 ,C00008,,11-03-2022,Internal,,,,0.5,-1,1,many,debt_unknown,,V1,
+CS01559,C00199,999,29-08-2023,Internal,NULL,,Poor,0.5,-1,three,many,debt_unknown,,,N
+CS01560,C00491,score unavailable,11-11-2022,Internal,Low,unknown,,high,-1,3,2,-100,,v1,Y
+CS01561,C00427,  ,28-02-2020,CIBIL,,unknown,Good,-0.1,10,-1,many,25000,,V1,
+CS01562,INVALID_78SEF,999,04-06-2020,Internal,High,,Excellent,,5,1,0,-100,,V1,
+CS01563,C00220,,01-01-2024,Internal,Medium,,,0.5,-1,,2,25000,31-12-2026,V1,N
+CS01564,C01092,879,29-12-2025,Experian,Medium,MISSING,Good,0.5,,,-1,5000,,,
+CS01565,C00249,score unavailable,30-07-2021,Internal,High,unknown,,0.1,10,3,0,1000,bad_date,,Y
+CS01566,C00636,score unavailable,15-07-2025,CIBIL,Low,,,,10,3,,5000,31-12-2026,v1,Y
+CS01567,C00239,,26-02-2026,Internal,High,MISSING,,-0.1,1,0,5,,31-12-2026,v2,TRUE
+CS01568,C00721,XYZ829,12-11-2020,Internal,Medium,,Excellent,0.5,5,3,-1,-100,,v2,
+CS01569,C01786,375,,,Medium,unknown, Excellent , high ,5,1,many, debt_unknown ,bad_date,V1,TRUE
+CS01570,C00638,591,NULL,,Low,  ,Excellent,-0.1,-1,1,,-100,18-11-2027,V1, N 
+CS01571,C00200,300,24-05-2023,Experian,Medium,MISSING,Good,0.5,5,0,-1,1000,31-12-2026,V1,TRUE
+CS01572,C01008,999,29-06-2024,Experian,,,,0.5,,-1,,-100,31-12-2026,,N
+CS01573,C01690,607,25-06-2022,,High,,,-0.1,10,0,,5000,,,
+CS01574,,score unavailable,17-07-2024,Internal,,,Poor,0.5,5,3,0,25000,bad_date,, N 
+CS01575,C00477,,24-10-2023,,,unknown,,-0.1,5,3,many,1000,bad_date,,N
+CS01576,C00876,score unavailable,02-09-2026,Internal,Low,,GOOD,-0.1,10,3,5,debt_unknown,,,
+CS01577,C00518,score unavailable,NULL,Experian,Low,,,high,1,1,5,25000,bad_date,v1,
+CS01578,C01636,725,06-01-2023,CIBIL,Medium,MISSING,GOOD,,10,three,2,25000, 2026/12/31 ,  ,Y
+CS01579,C01602,,04-01-2022,Experian,Low,MISSING,GOOD,high, ten ,,-1,debt_unknown,18-11-2027,,Y
+CS01580,C01724,score unavailable,26-02-2022,,High,MISSING,Poor,0.5, ten ,-1,2,5000,,V1,  
+CS01581,C01056,score unavailable,02-04-2025,Internal,High,,GOOD,high,5,-1,2,5000,31-12-2026,v2, N 
+CS01582,C00110,999,20-06-2022,  ,High,,,1.2,5,-1,5,, 2026/12/31 ,,
+CS01583,C00697,score unavailable,08-03-2023,Internal,Low,,Good,,,three,0,debt_unknown,,,
+CS01584,C01607,score unavailable,24-06-2025,Internal,High,MISSING,Good,0.5,10,three,,25000,18-11-2027,, N 
+CS01585,C00742,score unavailable,24-04-2021,Internal,,unknown,GOOD,high,ten,0,2,-100,31-12-2026,V1, TRUE 
+CS01586,,score unavailable,16-04-2020,Experian,Low,unknown,Poor,1.2,5,1,5,5000,18-11-2027,V1,
+CS01587,C01463,999,07-01-2022,,Medium,,Excellent,0.5,10,-1,0,-100,,,Y
+CS01588,C01326,score unavailable,18-09-2020,,Low,,Excellent,0.1,5,,many,-100,18-11-2027,V1,
+NULL,C01249,,27-11-2020,Internal,High,MISSING,GOOD,0.5,10,,,25000,,v1,  
+CS01590,C01036,708,25-01-2023,CIBIL,Low,MISSING,Good,,10,,5,-100,,V1,Y
+CS01591,C00270,999,09-02-2021,CIBIL,Low,,GOOD,,5,three,5,debt_unknown,, v2 ,Y
+CS01592,C00396,score unavailable,,Experian,High,,GOOD,0.1,10,1,-1,debt_unknown,31-12-2026,v1,
+CS01593,C00643,999,28-10-2026,Experian,Medium,,GOOD,,1,0,many,1000,,,Y
+CS01594,C01383,791,02-09-2021,Internal, Low ,MISSING,Good,0.5,ten,-1,,5000, bad_date ,v1,N
+CS01595,C00748,,14-03-2026,,,unknown,Good,,5,-1,0,-100,,,Y
+CS01596,C01623,NULL,09-03-2022,,Low,, Poor ,1.2,1,three,5,-100,,V1,
+CS01597,C01948,,08-10-2020,,High,,GOOD,-0.1,1,three,-1,5000,18-11-2027,,
+CS01598,C00426,,10-06-2026,,Low,,,,10,1,many,-100,31-12-2026,v2,TRUE
+CS01599,C01360,score unavailable,05-10-2021,Internal,Medium,unknown,GOOD,1.2,ten,three,0,-100,bad_date,v1,
+, C00345 ,529,27-07-2023,,Low,,,-0.1,5,three,0,1000,  ,v2,N
+CS01601,C00450,score unavailable,22-09-2024,CIBIL,,,Poor,0.5,1,0, many ,1000,,,
+CS01602,C01972,score unavailable,23-11-2022,Experian,High,unknown, Good ,-0.1,1,1,many,,31-12-2026,V1,
+CS01603,C01293,,16-12-2021,Experian,High,unknown,,0.1,5,0,5,1000,31-12-2026,v2, Y 
+CS01604,C01031,,28-11-2020,,Low,,GOOD,1.2,ten,-1,,5000,31-12-2026,v2,TRUE
+CS01605,C00464,XYZ999,12-01-2022,Experian,High,,,-0.1,ten,0,2,debt_unknown,bad_date,,N
+CS01606,,467,05-03-2022,,,, Poor ,0.5,5,-1,2,5000,bad_date,V1,N
+CS01607,C00310,999,17-08-2022,Experian,Medium,unknown,Excellent,0.1,,1,5,25000,bad_date,v2,TRUE
+CS01608,C00333,999,10-05-2021,Internal,,,Excellent,high,1,3,5,-100,,v1,
+CS01609,C01785,,04-09-2025,CIBIL,High,,Poor,0.1,-1,-1,5,-100,,v2,Y
+CS01610,C00930,score unavailable,12-09-2025,,Low,unknown,,high,ten,0,-1,25000,31-12-2026,v1,
+CS01611,C01331,,16-08-2020,Experian,Medium,,Excellent,0.5,10,0,many,25000,bad_date,  ,TRUE
+CS01612,C00045,,18-10-2024,Internal,High, unknown ,Excellent,0.5,1,3,many,-100,,  ,TRUE
+CS01613,C01377,697,25-08-2021,Experian,, unknown ,Good,0.5,ten,3,,1000,,v2,TRUE
+CS01614,INVALID_T1K6N,999, 2025-01-03 ,Internal,High,MISSING,Poor,1.2,1,,-1,debt_unknown,bad_date,,TRUE
+CS01615,C01252,999,05-06-2020,,,MISSING,Excellent,0.5,-1,0,5,5000,,v1,TRUE
+CS01616,C01031,,12-02-2025,,,,GOOD,high,5,0,5,1000,bad_date,v2,
+CS01617,C00326,999,09-06-2020,Experian,,MISSING,Poor,0.1,10,0,5,-100,18-11-2027,,TRUE
+CS01618,C00554,,,CIBIL,High, unknown ,GOOD,0.1,10,1,5,1000,  ,,
+CS01619,NULL,999,29-11-2023,Experian,Medium,,,high,5,,5,25000,31-12-2026,v2,TRUE
+CS01620,C01707,,19-10-2025,Internal,Medium,,Good,,5,0,5,-100,, v1 ,N
+ CS01621 ,C00553,370,02-07-2022, CIBIL ,,,,-0.1,,0,0,1000,18-11-2027,v2,N
+CS01622,C01715,,01-12-2020,Internal,High,MISSING,GOOD,0.1,5,1,-1,1000,18-11-2027, v1 , TRUE 
+CS01623,C01589,NULL,18-06-2025,Internal,High,,,0.1,ten,-1,-1,5000,,,Y
+CS01624,C01911,601,24-03-2024,,Medium,,Good,1.2,5,0,many,1000,31-12-2026,,
+CS01625,NULL,999,09-08-2024,CIBIL,Medium,unknown,,1.2,ten,-1,many,5000,18-11-2027,,
+CS01626,C01304,999,14-10-2023,Experian,Low,MISSING,Excellent,high,,,5,,,v1,
+CS01627,C01004,,11-01-2026,,Medium,,,0.1,5,0,,,31-12-2026,v2,TRUE
+CS01628,C00420,,31-10-2024,Internal,High,MISSING,GOOD,0.5,-1,,5,debt_unknown,,,
+CS01629,INVALID_TGND0,570,22-05-2020,Experian,High,MISSING,Excellent,1.2,-1,three,,,18-11-2027,  ,N
+CS01630, C01121 ,score unavailable,25-01-2022,Experian,Medium,unknown,,,5,,-1,5000,,,TRUE
+CS01631,C00978,score unavailable,26-10-2023,,High,MISSING,Excellent,-0.1,ten,1,5,,18-11-2027,V1,Y
+CS01632,C00692,score unavailable,10-05-2026,CIBIL,,,Excellent,,5,-1,5,1000,,V1,N
+NULL,C01201,NULL,29-06-2024,Internal,,,Poor,0.1,10,,0,1000,,V1,Y
+,C01228,999,05-04-2021,Internal,,unknown,,high,10,three,many,5000,18-11-2027,V1,
+ CS01635 ,NULL,893,29-04-2021,Internal,,MISSING,,1.2,5,1,2,1000,18-11-2027,, Y 
+CS01636,C01150,599,11-08-2022,,Low,, GOOD ,0.5,-1,0,-1,,,V1,
+CS01637,C01417,999,18-04-2024,Internal,,  ,,high,1,three,2,-100,bad_date, v2 ,N
+CS01638,C00611,,10-10-2026,Experian,  ,MISSING,,1.2,,three,5,1000,18-11-2027,v1,Y
+CS01639,INVALID_WR9RP,999,19-10-2020,Experian,,,Poor,,-1,0,0,,18-11-2027,,
+CS01640,C00201,999,01-11-2022,CIBIL,Low,,GOOD,,,3,many,,18-11-2027,V1,
+NULL,C01811,, 2025-11-18 ,CIBIL,,,,0.1,1,,,-100,18-11-2027,  ,Y
+CS01642,C00991,score unavailable,19-03-2022,Internal,,MISSING,Poor,0.5,ten,-1,0,25000,31-12-2026,v2,
+CS01643,C00915,999, 2022-09-02 ,CIBIL,High,unknown,Poor,0.1,10,three,5,,31-12-2026, V1 ,TRUE
+CS01644,C00461,NULL,20-04-2025,CIBIL,High,MISSING,, high ,10,,many,1000,,v2,N
+,C01763,,13-05-2025,,Low,MISSING,Excellent,,5,0,,-100,31-12-2026,  ,  
+CS01646,C00413,,16-11-2024,,High,,Poor,high,1,-1,,1000,bad_date,V1,
+CS01647,C01886,772,19-09-2020,CIBIL,High,unknown,,,ten,1,-1,-100,bad_date,V1,
+CS01648,C01211,score unavailable, 2020-01-23 ,CIBIL,Low,,GOOD,high,10,,2,,,,N
+CS01649,C01902,score unavailable,01-10-2020,CIBIL,NULL,,,,,1,2,1000,,,
+CS01650,C00244,999,19-09-2026,,Low,unknown,, high ,5,0,5,5000, 2027-11-18 ,v1,N
+CS01651,,,13-11-2020,,,,Poor,1.2,ten,0,-1,25000,,v2,TRUE
+,C00457,score unavailable,28-09-2026,CIBIL,Medium,,Excellent,-0.1,-1,,0,5000,,v1,
+CS01653,C01733,999,25-10-2025,Experian,Low,unknown,Good,high,-1,1,many,,18-11-2027,v2,TRUE
+CS01654,C00139,,NULL,Internal,High,unknown,Excellent,0.1,-1,-1,,debt_unknown,  ,,
+CS01655,C00382,999,31-10-2021,Internal,,unknown,GOOD,high,-1,1,-1,,bad_date,V1,TRUE
+CS01656,C00431,999,11-06-2026,Internal,,MISSING,,0.1,5,0,,25000,bad_date,V1,Y
+CS01657,,NULL,05-05-2023,CIBIL,High,,Poor,0.1,1,0,2,5000,bad_date,v1,Y
+CS01658,C00581,796,01-07-2025,CIBIL,High,MISSING,Excellent,0.5,5,three,-1,25000,,,N
+CS01659,C01820,419,25-08-2026,,Medium,unknown,Excellent,-0.1,1,1,0,debt_unknown,31-12-2026,, Y 
+CS01660,C00109,999,19-06-2025,Experian,Medium,,,-0.1,5,0,,5000,18-11-2027,,TRUE
+CS01661,C00342,885,13-07-2026,CIBIL,High,,,0.1,1,-1,2,,,,N
+CS01662,C01698,999,16-01-2022,Internal, High ,unknown,Good,0.5,-1,1,2,1000, 2027-11-18 ,v1,Y
+,C00880,999,,,Medium,,Excellent,-0.1,5,three,many,-100,31-12-2026,,TRUE
+CS01664,C00701,999,01-11-2026,,Medium,unknown,Poor,0.5,10,-1,,debt_unknown,18-11-2027,,Y
+CS01665,C01619,,10-08-2024,Experian,Medium,,GOOD,-0.1,5,three,,1000,31-12-2026,v1,
+CS01666,C01974,999,26-09-2026,,Low,MISSING,,1.2,10,,2,debt_unknown,18-11-2027,,N
+NULL,C01526,528,26-05-2025,CIBIL,High,,GOOD,high,-1,3,0,5000,31-12-2026,v2,  
+CS01668,C01911,score unavailable,23-04-2026,,Low,,Poor,high,,0,0,25000,,v1,
+CS01669,C00365,999,,Experian,Medium,unknown,Poor,1.2,1,1,-1,debt_unknown,31-12-2026,V1,
+CS01670,C00145,  ,20-07-2024,Internal, Medium ,unknown,Excellent,0.5,,, many ,-100,,v1,TRUE
+CS01671,C00773,,29-08-2024,Internal,Low,MISSING,Poor,1.2, ten ,three,many,5000,18-11-2027,v2,TRUE
+CS01672,C01832,score unavailable,19-02-2025,  ,High,,Good,0.1,5,3,5,,31-12-2026,,
+CS01673,C00290,,08-07-2021,Experian,Medium,,,0.5,5,three,0,-100,,V1,  
+CS01674,C00152,780,06-06-2026,,, unknown ,Excellent,high,1,3,2,25000,,V1,Y
+CS01675,C01410,score unavailable,13-05-2025,Internal,,,Poor,,5,three,-1,25000, 2026/12/31 ,v2,Y
+CS01676,C01687,score unavailable,31-12-2025,Internal,Low,MISSING,Good,0.5,ten,-1,-1,,,V1,
+CS01677,C00707,,09-12-2024,Experian,,,,-0.1,ten,-1,5,-100,31-12-2026,,
+,C01924,,,CIBIL,,,Excellent,0.5,,-1,,,31-12-2026, v1 ,
+CS01679,C00531,score unavailable,26-08-2021,,High,,GOOD,0.5,5,3,-1,1000,bad_date,v1,
+CS01680,C01218,475,02-03-2024,,Low,,Good,1.2,5,0,0,debt_unknown,bad_date,,TRUE
+CS01681,C00897,  ,05-08-2022,CIBIL,High,unknown,Excellent,1.2,1,1,many,-100,,v1,N
+CS01682,C00897,,11-04-2021,Experian,Low,,, high ,5,three,-1,-100,,v1,N
+CS01683,C00685,682,03-09-2024,Experian,,MISSING,Excellent,high,1,,many,debt_unknown,31-12-2026,,N
+CS01684,C01157,,14-11-2025,,Low,MISSING,Poor,high,ten,,2,debt_unknown,18-11-2027,,
+, C01867 ,,19-02-2024,Internal,Medium,unknown,Good,0.1,ten,0,-1,5000,bad_date,v2,TRUE
+CS01686,C01135,999,,NULL,High,unknown,GOOD,1.2,-1,three,many,debt_unknown,bad_date,V1,N
+CS01687,C01745,999,24-08-2022,,Low,MISSING,Good,0.1,ten,three,0,-100,,v2,N
+CS01688,C01171,546,02-04-2020,Internal,,MISSING,,-0.1,10,three,2,5000,18-11-2027,v1,N
+CS01689,C00735,,12-01-2025,Internal,,,Excellent,high,10,1,-1,25000,18-11-2027,,Y
+CS01690,C01007,,12-01-2022,Internal,Medium,,,-0.1,5,3,-1,debt_unknown,,V1,TRUE
+CS01691,C01752,,22-04-2026,Internal,Low,unknown,Excellent,1.2,1,three,-1,-100,,v2,TRUE
+CS01692,C01206,686,10-04-2023,Experian,High,,  ,high,,1,-1,debt_unknown,,V1,N
+CS01693,C00930,,17-04-2022,CIBIL,,MISSING,,,5,0,2,1000,18-11-2027,,TRUE
+CS01694,C01842,,19-02-2022,Internal,,MISSING,Good,0.1,ten,3,-1,-100,18-11-2027,v1,TRUE
+CS01695, C01879 ,999,31-07-2023,Experian,,,Excellent,-0.1,5,1,5,debt_unknown,18-11-2027,,N
+CS01696,C01670,,22-02-2024,Experian,High,MISSING,Poor,,1,0,0,,, v1 ,TRUE
+CS01697,C01701,XYZ602,26-09-2025,,High,,,0.5,-1,3,,1000,,,Y
+CS01698,C00489,score unavailable,20-02-2025,,,unknown,,0.5,,three,5,debt_unknown,,,
+ CS01699 ,C01015,410,25-05-2023,Experian,,MISSING,Good,high,10,,0,,,,Y
+CS01700,C00726,999,04-01-2026,,Low,,Excellent,-0.1,ten,0,2,25000,31-12-2026,,
+CS01701,C01195,999,31-12-2021,CIBIL,,unknown,Poor,1.2,5,three,many,5000,18-11-2027,V1,
+CS01702,C00078,score unavailable,28-06-2021,,High,MISSING,,0.5,1,,,,31-12-2026,, TRUE 
+CS01703,C00091,score unavailable,26-09-2025,Internal,High,MISSING,,0.1,1,three,0,5000,,,
+CS01704,C01281,score unavailable,27-11-2022,Internal,,MISSING,Good,1.2,10,3,2,-100,31-12-2026,,
+CS01705,C00979,,30-11-2020,CIBIL,Medium,MISSING,Good,high,ten,three,0,5000,18-11-2027,v1,Y
+CS01706,C01464,XYZ999,10-02-2024,,High,,,,5,,5,25000,,,TRUE
+NULL,C00338,score unavailable,04-01-2024,Experian,Medium,unknown,GOOD,-0.1,5,3,5,1000,bad_date,v1,
+CS01708,C00743,,12-05-2021,Internal,,,,0.5,1,3,5,-100,,v1,Y
+,C01250,,03-08-2026,Internal, Low ,unknown,Poor,,5,three,,debt_unknown,31-12-2026,,
+CS01710,C00751,519,27-07-2023,Internal,,,Poor,0.1,ten,,5,5000,31-12-2026,V1,  
+CS01711,C01780,862,06-10-2025,Experian,,,GOOD,1.2,-1,-1,-1,,bad_date,,Y
+CS01712,,,28-10-2026,Internal,NULL,unknown,Poor,0.1,5,,-1,25000,,,N
+CS01713,INVALID_R08SQ,999,19-06-2024,,Medium, MISSING ,,,1,three,,5000,31-12-2026,v1,N
+CS01714,C01268,,15-07-2020,,High,MISSING,,0.5,1,3, many ,-100,31-12-2026,v2,
+CS01715,C00291,,,Internal,High,  ,Poor,-0.1,10,1,5,,,,
+CS01716,C01807, score unavailable ,03-06-2022,Experian,  ,,GOOD,0.5,,,-1,1000,18-11-2027,v1,
+CS01717,C00402,score unavailable,,,Low,,Good,-0.1, ten ,0,2,5000,bad_date,V1,Y
+CS01718,C01665,999,12-04-2025,CIBIL,, unknown ,Poor,high,ten,0,many,debt_unknown, 2026/12/31 ,v2,TRUE
+CS01719,C00492,612,27-09-2023,Internal,,unknown,Good,,1, three ,,debt_unknown,,v2,
+CS01720,C01824,999,28-08-2022,CIBIL,Low,unknown,,0.1,5,3,-1,1000,bad_date,v2,Y
+CS01721,C01184,999,03-01-2025,,Medium,unknown,Good,,,three,0,,18-11-2027,  ,Y
+CS01722,C00640,,18-03-2022,CIBIL,Medium,  ,,1.2,ten,-1,many,,18-11-2027,v2,
+CS01723,C01951,score unavailable,27-03-2022,Internal,High,unknown,  ,,1,,2,1000,18-11-2027,,
+CS01724,,397, 2022-02-11 ,CIBIL, Low ,,GOOD,high,5,,2,debt_unknown,bad_date,v1,
+CS01725,C00976,score unavailable,23-07-2023,CIBIL,High,,,high,-1,1,-1,5000,18-11-2027,v1,Y
+CS01726,C00047,score unavailable, 2025-04-18 ,CIBIL,Medium,,,high,,0,5,-100,31-12-2026,,
+CS01727,C00296,score unavailable,,,Low,,,high,1,1,,,,v1,Y
+CS01728, C01242 ,score unavailable,14-02-2022,NULL,NULL,,,0.5,1,3,,5000,bad_date,,Y
+CS01729,C00463,999,,CIBIL,,unknown,,high,-1,three,2,25000,31-12-2026,v1,N
+ CS01730 ,C00920,710,16-06-2023,Experian,High,unknown,Good,0.1,5,three,,,,V1, TRUE 
+CS01731,C00099,805,06-09-2021,Experian,Low,unknown,Excellent,-0.1,, three ,5,1000,18-11-2027,,
+CS01732,C01328,,06-05-2024,Internal,High,,Poor,high,1,three,5,5000,, v1 ,
+CS01733,C00092,score unavailable,07-12-2022,,,,Excellent,1.2,,-1,,-100,,v2,Y
+CS01734,C00013,,16-02-2020,Internal,,MISSING,,,,-1,5,25000,31-12-2026,, N 
+CS01735,C00477,566,25-08-2022,Internal,Low,,GOOD,1.2,1,0,-1,1000,,,TRUE
+CS01736, C01279 ,,05-02-2023,Internal,NULL,MISSING,,,ten,1,0,5000,18-11-2027,v2,Y
+CS01737,C01514,  ,24-11-2023,Experian,Medium,MISSING,,-0.1,5,,-1,debt_unknown,,v2,
+CS01738,C01766,465,22-04-2023,,Medium,MISSING,Poor,0.1,5,0,0,1000,,V1,
+CS01739,C01031,XYZ341,27-06-2026,Internal,Medium,MISSING,GOOD,0.5,5,0,2, debt_unknown , 2027-11-18 ,,Y
+CS01740,C01927,,22-10-2020,,,,Excellent,,ten,-1,-1,-100,,,Y
+CS01741,C00760,707, 2024-05-08 ,,,  ,Good,high, ten ,three,0,5000,31-12-2026,v1,
+CS01742,C00027,score unavailable,08-09-2024,Internal,Low,, GOOD ,,-1,1,,-100,18-11-2027,,TRUE
+CS01743,C01422,score unavailable,, CIBIL ,Low,MISSING,,0.1,5,,0,25000,,V1,
+CS01744,C01889,999,12-07-2023,,,MISSING,,0.5,ten,three,,debt_unknown,bad_date,,
+CS01745,C01603,999, 2020-11-14 ,Experian,,,,1.2,,three,,25000,bad_date,v2,
+CS01746,C00824,999,16-11-2023,,,,Excellent,,ten,0,-1,5000,18-11-2027,v1,N
+CS01747,C00433,504,02-03-2026,Experian,Low,,Good,0.1,10,3,0,25000,18-11-2027,,Y
+CS01748,C01878,score unavailable, 2021-01-15 ,Experian,Low,unknown,Good,0.1,ten,-1,-1,,,v1,Y
+CS01749,C01409,999,06-12-2023,Internal,,,GOOD,high,-1,1,2,25000,18-11-2027,v2,N
+CS01750,C01115,999,11-05-2026,CIBIL, Medium ,unknown,,1.2,ten,0,many,1000,,v1,
+CS01751,C00866, score unavailable ,27-07-2025,Internal,Medium,,,,ten,-1,many,25000,,,
+CS01752,C00217,score unavailable,06-08-2020,Experian,,unknown,Poor,high,ten,-1,0,,18-11-2027,v2,
+CS01753,C00875,,31-03-2023,CIBIL,,  ,Excellent,high,ten,1,,5000,,v1,N
+CS01754,C01838,score unavailable,14-04-2021,Internal,Medium,,Excellent,high,5,-1,5,25000,,,Y
+CS01755,C01238,999,,Internal,Low,unknown,Excellent,1.2,5,three,-1,25000,bad_date,v1,N
+CS01756,C00829,371,11-12-2023,CIBIL, Medium ,,,0.1,-1,1, many ,debt_unknown, bad_date ,V1,TRUE
+CS01757,C00929,,08-10-2024,,High,,,0.1,1,,many,25000,18-11-2027,,
+CS01758,C00510,595,21-03-2021,,Low,MISSING,,-0.1,-1,3,,5000,,,
+CS01759,C00921,505,12-08-2024,Internal, Medium ,MISSING,Good,1.2,-1,0,many,-100,bad_date, v1 ,
+CS01760,C01664,999, 2023-11-02 ,Experian,Low,MISSING,Poor,,10,-1,-1,debt_unknown,,,
+CS01761,C00899,529,NULL,Experian,High,,,-0.1,1,3,5,5000,,v1,N
+CS01762,C00358,537,22-03-2024,,Low,unknown,,high,10,0,0,,, v2 ,N
+CS01763,C01618,999,04-01-2022,Internal,Medium,unknown,,0.1,5,-1,many,debt_unknown,31-12-2026,,
+NULL,C01844,,03-11-2024,Experian,High,MISSING,GOOD,1.2,5,1,many,5000,31-12-2026, v1 ,N
+CS01765,C00561,999,18-06-2026,Internal,,,,-0.1,,three,-1,-100,18-11-2027, v1 ,Y
+CS01766,C01692,,21-10-2026,,,,Good,high,1,,2,,bad_date,,Y
+CS01767,C01728,,13-09-2021,Internal,High,MISSING,Good,,5,three,,-100,18-11-2027,,Y
+CS01768,C01645,999,31-03-2025,Internal,High,,GOOD,0.5,,,0,1000,bad_date,,
+CS01769,NULL,,17-04-2020,CIBIL,,MISSING,,,5,3,-1,-100,bad_date,,
+CS01770,C01375,,23-02-2024,,High,,Good,high,5,3,,1000,31-12-2026,v2,
+CS01771,,score unavailable,04-12-2023,Internal,Medium,,Excellent,0.1,5,,-1,5000,31-12-2026,v1,TRUE
+CS01772,C01650,,11-11-2020,Internal,High,,Excellent,high,5,-1,2,-100,,V1,TRUE
+CS01773,C01061,376,26-06-2020,CIBIL,Low,,,0.1,1,-1,-1,debt_unknown,bad_date,,TRUE
+CS01774, C01026 ,999,21-03-2023,,High,MISSING,GOOD,,1,3,2,1000,,v1,
+CS01775,C01733,,05-04-2026,,Low,unknown,,0.1,10,,2,1000,31-12-2026,v2,Y
+CS01776,C00274,665,18-10-2026,Internal,Low,,Excellent,-0.1,5,three,0,1000,31-12-2026,v1,Y
+NULL,C00381,455,14-07-2022,CIBIL,,,Poor,1.2,1,-1,2,-100,,v2,N
+NULL,C01443,799,28-03-2026,NULL,Medium,,Good,1.2,10,1,-1,-100,31-12-2026,v1,
+CS01779,,score unavailable,23-11-2025,Internal,Medium,MISSING,Good,,ten,,5, debt_unknown ,,v2, Y 
+CS01780,C01789,785,27-01-2023,CIBIL, High ,,GOOD,-0.1,,three,,,,v1,
+CS01781,C00103,999,29-11-2021,Experian,High,,Good,,,0,0,25000,31-12-2026,,N
+CS01782,C01430,637,01-10-2026,Experian,Low,unknown,Poor, high ,10,3,2,1000,  ,v1,
+CS01783,C01255,999,01-08-2021,CIBIL,,,,-0.1,1,,2,-100,,v1,
+CS01784,C01774,score unavailable,21-08-2021,Internal,Low,,Excellent,-0.1,-1,1,,debt_unknown,,, TRUE 
+CS01785,NULL,615,08-12-2023,,,,GOOD,,,-1,0,1000,bad_date,,Y
+CS01786,C00735,score unavailable,11-10-2024,CIBIL,Low,,GOOD,1.2,1,,many,,31-12-2026,,
+CS01787,,999,,Internal,,,Poor,0.1,10,1,5,1000,,,N
+CS01788,C00546,,06-09-2022,CIBIL,Medium,unknown,,-0.1,,three,-1,25000,bad_date,  ,N
+CS01789, C01508 ,464,28-05-2021,Experian,,MISSING,Excellent,0.1,10,1,2,1000,31-12-2026,v1,
+CS01790,C00764,score unavailable,18-05-2024,,Low,MISSING,Good,0.1,-1,three,,25000,bad_date,,
+CS01791,C01792,999,NULL,CIBIL,Medium,MISSING,Poor,,ten,3,,5000,18-11-2027,v2,
+CS01792,C01274,score unavailable,28-07-2026,CIBIL,,,GOOD,,ten,three,0,debt_unknown,18-11-2027,v1,TRUE
+CS01793,C01391,999,13-03-2023,Internal,Low,unknown,GOOD,,,1,5,debt_unknown,31-12-2026,, N 
+CS01794,C01878,score unavailable, 2020-10-23 ,,,unknown,Good,0.5,10,1,,,bad_date,,TRUE
+ CS01795 ,C00426,867,04-01-2021,CIBIL,,,Good,,1,3,,,bad_date,v1,TRUE
+CS01796,C01626,score unavailable,05-07-2021,CIBIL,High,,GOOD,0.1,,three,2,-100,18-11-2027, V1 ,N
+CS01797,C00915,,26-11-2021,Experian,Low,MISSING,,high,1,1,-1,,,v1,
+ CS01798 ,C01818,660,27-03-2026,,Low,,,high,1,3,-1,-100,18-11-2027,V1,Y
+CS01799,C00158,,08-04-2025,,Medium,unknown,,high,5,-1,5,debt_unknown,, V1 ,
+CS01800,C01388,score unavailable,22-10-2021,Experian,Low,,,0.1,1,1,,debt_unknown,,v2,
+CS01801,C00324,score unavailable,16-11-2024,Experian,, unknown ,Poor,0.5,1,,2,25000,,,N
+CS01802,C00988,999,30-11-2023,Experian,High,unknown, Good ,-0.1,10,-1,5,,  ,v2,TRUE
+CS01803,C00822,,09-05-2026,Experian,High,MISSING,,1.2,5,0,0,25000,18-11-2027, V1 ,
+CS01804,C00367,,27-07-2026,Internal,Medium,  ,Excellent,0.5,5,-1,5,-100, 2027-11-18 ,v2,Y
+CS01805,C00293,,15-06-2022,Internal,High,  ,Good,0.5,1,three,,,,,Y
+CS01806,C00947,720,15-08-2020,Internal,,MISSING,Poor,,ten,,2,debt_unknown,,,
+CS01807,C00573,999,09-07-2026, Experian ,  ,MISSING,GOOD,0.1,1,three,2,1000,,v1,N
+CS01808, C00499 ,,05-02-2023,Internal,Medium,unknown,Excellent,0.1,5,3,,-100,,,
+CS01809,C00483,999,01-10-2020,, High ,unknown,,high,10,1,many,25000,31-12-2026,v1,
+CS01810, C01773 ,398,05-10-2025,Internal,High,unknown,Good,0.5,10, three ,2,1000,18-11-2027,,N
+CS01811,C01098,999,12-01-2020,,,,GOOD,1.2,-1,,2,-100,,v2,TRUE
+CS01812,C01308,707,NULL,CIBIL,High,,,0.5,5,,-1,debt_unknown,31-12-2026,,
+CS01813,C01731,669,,Experian,High,,Poor,0.1, ten ,,0,debt_unknown,18-11-2027,v2,  
+CS01814,C01120,999,18-02-2020,,Medium,,,0.5,,,0,25000,,v1,
+CS01815,C00417,XYZ999,15-06-2026,Experian,Low,,Excellent,0.5,5,-1,2,1000,31-12-2026,v2,TRUE
+CS01816,C01528,,10-04-2026,Internal,Medium,,Excellent,,-1,-1,,,,v1,
+CS01817,INVALID_JA05J,999,21-07-2022,,High,, Poor ,high,, three ,many,debt_unknown,18-11-2027,,Y
+CS01818,C01602,999,22-07-2024,Internal,Low,unknown,,0.5,1,three,5,25000,,, Y 
+CS01819,C00824,,11-08-2020,,High,,Poor,,ten,0,-1,,31-12-2026,,TRUE
+CS01820,C01367,999,29-10-2025,Internal,Medium,unknown,GOOD,1.2,10,1,5,25000,31-12-2026, v1 ,N
+CS01821,C00809,856,16-04-2025,Experian,High,,,-0.1,-1,,0,1000,, V1 ,Y
+CS01822,C00792,653,09-10-2026,Experian,High,unknown,GOOD,0.1,5,,2,1000, bad_date ,,N
+CS01823,C01700,999,19-12-2021,,Low,MISSING,Poor,,,3,0,25000,,v1,
+CS01824,C01410,,04-03-2022,, High , MISSING ,Poor,-0.1,10,1,0,-100,bad_date,,N
+ CS01825 ,C00584,999,,CIBIL,,,,high,-1,1,5,-100,bad_date,,
+CS01826,C01142,score unavailable,23-01-2021,CIBIL,Medium,unknown,Poor,,,three,,-100,bad_date,v2,  
+CS01827,C01555,999,07-04-2026,Internal,,MISSING,,0.5,1,three,,debt_unknown,,v2,
+CS01828, C01512 ,,26-05-2026,Internal,,,Excellent,0.5,10,3,many,debt_unknown,31-12-2026,,N
+CS01829,C01989,score unavailable,08-05-2025,Internal,,, Excellent ,,,three,5,debt_unknown,,V1,TRUE
+CS01830,C01258,,19-06-2024,NULL,Low,unknown,Excellent,0.5,5,three,0,,31-12-2026,v2,
+CS01831,C00830,364,02-08-2021,Experian,Low,MISSING, GOOD ,0.1,-1,three,many,debt_unknown,18-11-2027,,Y
+CS01832,C01368,999,06-07-2022,Experian,Low,MISSING,Excellent,,5,1,0,,18-11-2027,v1,Y
+CS01833,,score unavailable,16-07-2026,Internal,,unknown,Excellent,0.5,,,,debt_unknown,31-12-2026,v1,Y
+CS01834,C00491,score unavailable, 2024-12-03 ,,High,,Good,high,5,,-1,5000,,v2,N
+CS01835,C01684,999,24-11-2023,CIBIL,Low,unknown,Excellent,1.2,ten,-1,2,-100,bad_date,v2,
+CS01836,C01230,NULL,12-09-2021,CIBIL,Medium,unknown,,high,,3,5,25000,,v1,N
+CS01837,C00802,999,06-08-2020,,Medium,MISSING,Excellent,,ten,1,many,debt_unknown,,V1,
+CS01838,,score unavailable,14-02-2023,CIBIL,Low,unknown,,1.2,ten,,2,5000,18-11-2027, V1 ,
+CS01839,,score unavailable,NULL,,Medium,MISSING,Excellent,0.5,-1,,2,debt_unknown,bad_date, V1 ,TRUE
+CS01840,C00925,999,02-09-2025,CIBIL,High,MISSING,,-0.1,1,,5,1000,bad_date,,N
+CS01841,INVALID_5WZRM,800,28-11-2022,Internal,, MISSING , Good ,-0.1,5,three,0,,bad_date, v2 ,
+CS01842,C01076,score unavailable,26-03-2025,, Medium ,,Poor,1.2,,3,0,5000,,v2,N
+CS01843,C00855,,23-05-2026,,Medium, unknown ,Excellent,,5,-1,many,25000, 2027-11-18 ,V1,Y
+CS01844,C01490,, 2020-08-06 ,,  ,unknown,Poor,high,1,0,,25000,bad_date,v2,
+CS01845,C01346,659,18-03-2022,Experian,,,Good,,10,three,,,,v2,TRUE
+CS01846,C01821,734,12-06-2020,Experian,High,,Poor,1.2,,0,0,-100,18-11-2027,V1,TRUE
+CS01847,C00193,680,01-08-2025,,,unknown,GOOD,0.1,-1,3,0,5000,,V1,
+CS01848,C00002,999,06-11-2023,Experian,Low,,,-0.1,10,three,,25000,,V1,N
+CS01849,C00453,702,17-10-2026,CIBIL,Medium, MISSING ,Good,0.5,,1,5,25000,,,TRUE
+CS01850,,,NULL,CIBIL,High, unknown ,Poor,0.5,,0,-1,-100,31-12-2026,v1, N 
+CS01851,C00329,700,24-01-2024,,Low,MISSING,GOOD,0.1,,three,-1,,31-12-2026,,
+CS01852, C01312 ,999,30-04-2023,Internal,,,GOOD,0.5,-1,3,-1,25000,,V1,
+CS01853,C00651,,19-05-2023, CIBIL ,Medium,,,-0.1,,-1,5,1000,bad_date,V1,
+CS01854,C01548,score unavailable,05-01-2021,Internal,,unknown,Excellent,1.2,1,0,many,1000,,v2,
+CS01855,C00355,score unavailable,11-09-2020,Experian,,unknown,GOOD,-0.1,5,0,many, debt_unknown ,18-11-2027,,
+CS01856,C00014,,25-12-2025,Experian,Medium,MISSING,,0.1,10,-1,2,-100, bad_date ,v2,
+CS01857,C00815,,NULL,Experian,Medium,unknown,Poor,0.5,5,0,many,1000,31-12-2026,,
+CS01858,C01142,,22-03-2020,NULL,High,MISSING,Good,0.1,ten,-1,2,5000,,v2,TRUE
+CS01859,INVALID_MJ9NP,,01-03-2023,,Low,,,,10,0,many,-100,31-12-2026,V1,N
+CS01860,,,NULL,Internal,High,MISSING,Good,-0.1,10,three,5,1000,18-11-2027,v2,TRUE
+CS01861,INVALID_WY3W5,393,17-07-2025,,High,,Good,-0.1,,-1,2,25000,,V1,N
+NULL,C01890,,02-04-2020,CIBIL,Low,unknown,Good,-0.1,,0,2,debt_unknown,31-12-2026,,TRUE
+CS01863,C01358,,22-07-2025,Experian,NULL,,GOOD,0.1,ten,-1,2,1000,, v2 ,
+CS01864,,,25-06-2024,Experian,Low,MISSING,,1.2,ten,0,0,,bad_date,, Y 
+CS01865,C01099,NULL,15-05-2020,CIBIL,,MISSING,GOOD,,1,-1,-1,5000,,v2,
+CS01866,C00055,449,22-07-2026,Internal,High,,Excellent,,-1,,5,25000,18-11-2027,,TRUE
+CS01867,C01452,score unavailable,01-06-2021,,Low,unknown,Good,,5,1,2,1000,,v1,TRUE
+ CS01868 ,C01097,score unavailable,NULL,,Medium,MISSING,GOOD, high ,1,,0,1000,31-12-2026,,
+CS01869,,,,,High,,Good,-0.1,5,three,5,1000,bad_date,v2,N
+CS01870,C00275,score unavailable,21-09-2020,CIBIL,Low,MISSING,GOOD,0.1,10,-1,5,,18-11-2027,,
+CS01871,C00879,,29-08-2025,Internal, Medium ,MISSING,Good,1.2,1,three,many,25000,,v1,N
+CS01872,C00466,,06-03-2025,Internal,NULL,,Excellent,-0.1,-1,three,many,1000,31-12-2026,,N
+ CS01873 ,C01699,score unavailable,29-03-2020,Internal,Medium,, GOOD ,1.2,1,0, many ,debt_unknown,bad_date,V1,
+CS01874,C00611,score unavailable,29-11-2020,Internal,Medium,MISSING,GOOD,1.2,,three,-1,,bad_date,,TRUE
+CS01875,C00238,,09-06-2024,Experian,Medium,unknown,,-0.1,-1,three,2,5000,,,
+CS01876,C01094,score unavailable,01-05-2025,Internal,, MISSING ,Excellent,-0.1,-1,3,0,debt_unknown,,,  
+CS01877,C01495,319,03-01-2024,CIBIL,High,MISSING,, high ,-1,1,2,-100,bad_date,,TRUE
+CS01878, C00849 ,,24-12-2025,,Low,MISSING,GOOD,high,-1,3,5,5000,,,  
+CS01879,C00496,score unavailable,01-02-2025,Internal,Medium,,Excellent,,5,,-1,-100,bad_date,V1,TRUE
+CS01880,C01184,score unavailable,30-05-2022,Internal,,unknown,Excellent,1.2,10,3,2,-100,31-12-2026,,TRUE
+CS01881,C00837,,27-03-2024,,Low,unknown, Excellent ,high,5,0,-1,1000,18-11-2027,,TRUE
+CS01882,C01038,999,16-08-2022,CIBIL,Medium,,,1.2,5,,many,25000,31-12-2026,,Y
+CS01883,C00663,823,06-07-2026,Experian,Low,, Excellent ,high,,1,5,-100,bad_date,,
+ CS01884 ,C01716,,03-09-2024,,, unknown ,,0.1,5,0,2,25000,,,
+ CS01885 ,C00100,score unavailable,25-06-2021,Internal,,,Good,-0.1,ten,3, many ,-100,31-12-2026,,N
+CS01886,C01124,,21-09-2023,Internal,Low,,Good,0.1,ten,,-1,1000,,V1,
+CS01887,C01442,score unavailable,14-06-2024,,Medium,MISSING, Excellent ,1.2,5,-1,many,1000, bad_date ,,Y
+CS01888,C01920,score unavailable,24-06-2021,CIBIL, Low ,,Poor,,ten,,many,debt_unknown,,,TRUE
+NULL,C00338,,02-09-2024,Internal,Low,,Excellent,,1,,,25000,18-11-2027,v1,Y
+CS01890, C00700 ,score unavailable,26-01-2022,CIBIL,Medium,MISSING,GOOD,1.2,-1,3,,1000,31-12-2026,v1,
+CS01891,C01055,999, 2023-12-04 ,CIBIL,Medium,,Poor,high,,1,-1,-100,,,
+NULL,C01013,score unavailable,08-04-2020,CIBIL,Low,,,-0.1, ten ,0,2,5000,31-12-2026,,Y
+CS01893,C01045,,10-06-2024,Experian,,  ,,,10,,,debt_unknown,18-11-2027,,
+CS01894,C00073,,03-07-2025,NULL,NULL,,,-0.1,5,,,25000,18-11-2027,v2,
+CS01895,, score unavailable ,12-05-2020,,High,,,-0.1,ten,,,,18-11-2027,,N
+CS01896,C00893,999,17-04-2020,Experian,Low, MISSING ,Excellent,0.1,10,,2,,18-11-2027,,
+CS01897,C00151,999,30-06-2020,Experian,High,,Good,0.1,1,0,-1,25000, 2026/12/31 , V1 ,TRUE
+CS01898,C00085,999,22-08-2023,Internal,,unknown,,1.2,-1,,,25000, bad_date ,,
+CS01899,C01185,,08-07-2023,Experian,Medium,MISSING, Poor ,0.5,5,,0,-100,  ,v1, N 
+CS01900,C00005,XYZ304,13-03-2022,,Low, MISSING ,  , high ,10,,2,25000,,v2,
+CS01901,C01361,749,15-03-2026,CIBIL, Low , unknown ,GOOD,0.5,1,3,,debt_unknown,,,
+CS01902,C01335,378,23-09-2026,,Low,unknown,Good,0.5,-1,0,0,1000,,v1,
+CS01903,C00915,630, 2021-11-27 ,Experian,Medium,,Good,,-1,,2, debt_unknown ,,,Y
+CS01904,C01546,score unavailable,07-12-2021,Internal,High,,Poor,0.1,,three,-1,, 2027-11-18 ,,
+CS01905,C01384,, 2020-09-23 ,,,unknown,,-0.1,,1,-1,1000,,v2,
+CS01906,C01419,,14-08-2021,CIBIL,Medium,,Good,-0.1,,,0,-100,31-12-2026,V1,TRUE
+,C01235,score unavailable,16-05-2025,Experian,,unknown,Poor,1.2,5,three,many,,,,N
+CS01908,C01475,score unavailable,08-01-2026,Internal,NULL,unknown,Poor,0.1,10,1,-1,,,,
+CS01909,C00270,score unavailable,15-06-2020,Internal,,, Poor ,0.1,-1,,5,,,,N
+CS01910,C01957,999,09-12-2020,Experian,Low,MISSING,,0.1,-1,,2,1000,,,Y
+CS01911,C01544,  ,16-04-2021,Experian,Medium, unknown ,,0.1,,,-1,25000, 2027-11-18 ,v2,N
+CS01912,C00778,,24-07-2021,Experian,Low,,,0.1,,0,many,25000,bad_date,v1,TRUE
+CS01913,C01750,, 2020-08-15 ,CIBIL,,unknown,Excellent,high,10,1,-1,debt_unknown,18-11-2027,v2,
+CS01914,C01363,699,15-09-2026,,Medium,MISSING,Good,0.1,ten,3,5,1000,31-12-2026,,Y
+CS01915,C00939,999,14-11-2025,,Medium,,Poor,0.1,,three,-1,, bad_date ,v2,
+CS01916,C01354,score unavailable,05-01-2024, CIBIL ,,MISSING,,high,,three,many, debt_unknown ,,,Y
+CS01917,C00226,score unavailable,03-11-2025,Experian,,,Good,0.1,-1,,-1,,,v1,N
+NULL,C01104,score unavailable,17-02-2021,CIBIL,,unknown,,-0.1,10,,2,1000,31-12-2026,v2,N
+CS01919,C01184,999,,Internal,High,, Poor , high ,10,,,5000,,,
+CS01920,C01341,,24-10-2022,Experian,,unknown,Good,1.2,-1, three ,many,-100,31-12-2026,v1,
+CS01921,C00864,618,17-01-2026,  ,High,,,high,10,three,,1000,31-12-2026,,
+CS01922,C01153,score unavailable,20-02-2025,CIBIL,Low,,Poor,,5,1,,5000,bad_date,v1,TRUE
+CS01923,C00790,,,Internal,High,unknown,GOOD,1.2,10,1,0,5000,,,
+CS01924,C01664,score unavailable,16-01-2024,Experian,High,MISSING,Good,0.5,10,three,-1,,,V1,Y
+CS01925,C01280,831,04-08-2022,CIBIL,NULL,MISSING,, high ,5,0,,-100,bad_date,V1, N 
+CS01926,,689,30-05-2024,Experian,Medium,MISSING,,0.5,,,2,25000,,,TRUE
+CS01927,C00238,score unavailable, 2020-12-18 ,,Low,unknown,Poor,1.2,1,0,,-100,31-12-2026,V1,
+CS01928,INVALID_OIYQR,999,22-05-2026,Experian,High,,Excellent, high ,ten,1,0, debt_unknown ,,V1,
+CS01929,INVALID_XHRVI,999,01-06-2022,Internal,High,,GOOD,,ten,,0,1000,,V1,
+CS01930,C01567,score unavailable,06-06-2025,,,,Good,,1,3,many,5000,18-11-2027,,
+CS01931,C00506,,28-05-2025,Experian,NULL,,,-0.1,,three,,25000,31-12-2026,,Y
+CS01932,C00982,839,02-10-2021,Internal,High,unknown,,0.1,10,3,5,debt_unknown,31-12-2026,v1,
+CS01933,C00721,score unavailable,27-12-2025,Internal,Low,,Excellent,0.1,5,,0,,18-11-2027,v1,
+,C00243,score unavailable,01-04-2026,,,,,0.5,,3,5,-100,bad_date,v1,
+ CS01935 ,NULL,score unavailable,13-12-2025,Experian,,MISSING,Good,-0.1,1,,-1,1000,,v1,TRUE
+CS01936,C01441,score unavailable,08-08-2020,Experian,Medium,MISSING,Excellent,0.1,5,,2,5000,,V1,
+CS01937, C01409 ,score unavailable,21-09-2024,,Low,MISSING,GOOD,-0.1,,-1,,25000,,,N
+CS01938,C00637,564,07-02-2025,CIBIL,Medium,,GOOD,,10,3,0,-100,,,Y
+CS01939,C01693,,18-05-2024,Experian,NULL,MISSING,Poor,,-1,3,-1,5000,bad_date,v1, N 
+CS01940,C00577,999,13-04-2025,Experian,, unknown ,,0.5,,three,5,1000,,,  
+CS01941,C00490,999,02-06-2023,Internal,Low,,Good,1.2,-1,0,0,debt_unknown,31-12-2026,,TRUE
+CS01942,C00937,,04-10-2021,,,unknown,Excellent,0.5,1,three,many,-100,,v1,TRUE
+CS01943,C01686,score unavailable,16-02-2025,CIBIL,Low,,Poor,-0.1,5,3,many,-100,,,TRUE
+CS01944,C01098,454,13-07-2020,Internal,,unknown,Good,-0.1,5,three,0,1000,,v2,
+CS01945,C01862,999,28-03-2021,Internal,Low,unknown, Good ,-0.1,-1,three,,debt_unknown,18-11-2027,,
+CS01946,C01450,,18-10-2021,Experian,Medium,, Poor ,,-1,3,5,5000,18-11-2027,,TRUE
+CS01947,C00890,999,04-03-2023,Experian,,unknown,Excellent,0.1,-1,1,2,5000,, V1 ,N
+NULL,NULL,score unavailable,08-06-2020,Internal,Low,MISSING,Good,,10,three,2,debt_unknown,bad_date,,TRUE
+CS01949,C00458,,21-09-2020,Internal,Low,,GOOD,0.1,-1,0,-1,5000,31-12-2026, v1 ,TRUE
+CS01950,NULL,423,05-11-2020,, High ,,Excellent,-0.1,-1,1,many,25000, bad_date , v1 ,N
+NULL,C00905,score unavailable,23-11-2022,Experian,Medium, MISSING ,GOOD,0.5,ten,three,,debt_unknown,,v2, N 
+CS01952,C00453,score unavailable,17-02-2024,Experian,High,unknown,,0.5,,-1,5, debt_unknown ,bad_date,,N
+CS01953,C00722, score unavailable ,22-01-2024,,Medium,,,high,1,0,0,-100,,V1,
+CS01954,C00631,999,22-01-2024,,,MISSING,Excellent,-0.1,ten,3,2,,bad_date, V1 ,
+CS01955,C01170,999,11-08-2024,NULL,High,unknown,Poor,0.1,5, three ,,5000,31-12-2026,v2,Y
+CS01956,C01612,999,13-11-2025,Experian,Medium,unknown,Excellent,1.2,5,three,0,-100,31-12-2026,,N
+CS01957,NULL,score unavailable,09-09-2025,,High,,Poor,0.1, ten ,-1,5,1000,, v1 ,N
+CS01958,C01024,999,20-09-2024,,Low,,Poor,1.2,-1,3,-1, debt_unknown ,18-11-2027,,
+CS01959,C01089,999,07-11-2024,Experian,,,,1.2,ten,0,0,,31-12-2026,,
+CS01960,C01297,301,06-03-2020,CIBIL,High,  ,Excellent,-0.1,5,3,5,-100,18-11-2027,,
+CS01961,C01920,  ,15-11-2020,,Medium, MISSING ,Good,1.2,10,0,2,25000,bad_date,v1,TRUE
+CS01962,C00292,711,20-06-2026,Experian,,unknown,Poor,,5,1,2,,,v2,
+CS01963,C00674,429, 2022-05-16 ,,Medium,,,1.2,ten,3,-1,1000,18-11-2027,,
+CS01964,,999,15-10-2023,Internal,Medium,unknown,,0.1,-1,three,many,debt_unknown,18-11-2027,, TRUE 
+CS01965,C00037,,19-06-2026,Internal,High,unknown,GOOD, high ,5,three,2,-100,bad_date,v2,Y
+CS01966,C00344,NULL,08-05-2025,,,,Excellent,0.1,1,3,many,5000,,v1,TRUE
+CS01967,C00161,,12-08-2021, Experian ,, unknown ,,high,-1,-1,,debt_unknown,31-12-2026,,
+CS01968,C01900,score unavailable,02-03-2025,Experian,Medium,,Excellent,high,-1,3,-1,-100,31-12-2026,v1,N
+,C01632,999, 2021-12-28 ,,Low,,Good,1.2,-1,0,-1,1000,18-11-2027,V1, Y 
+CS01970,C00229,999,03-09-2023,,,unknown, Poor ,0.5,10,0,2,1000,  ,v1,N
+CS01971, C01611 ,407,04-12-2021,Experian,Medium, unknown ,Good,,-1,-1,-1,25000,31-12-2026,v1,N
+CS01972,C01693,999, 2025-05-09 ,Internal,Low,,Poor,,1,3,2,25000,,v1,
+ CS01973 ,C01047,595,24-03-2020,Experian,NULL,,Excellent, high ,5,,,-100,,V1,Y
+CS01974,C01499,999,22-01-2023,Internal,Medium,,Poor,0.1,ten,-1,many,debt_unknown,bad_date,v1,
+CS01975,C00900,999,13-07-2026,Experian,High,unknown,,,-1,-1,0,-100,18-11-2027,,
+CS01976,C00392,score unavailable,01-05-2022,,,,,0.5,5,0,0,1000,bad_date,,
+CS01977,C01844,score unavailable,24-11-2020,Internal,High,,Excellent,0.1,,3,,debt_unknown,18-11-2027,V1,N
+CS01978,C00416,671,29-04-2025,CIBIL,,,GOOD,1.2,ten,three,-1,-100,,V1,
+CS01979,C01268,,06-09-2022,Experian,Low,  ,Poor,high,5,0,,-100, 2026/12/31 ,V1, TRUE 
+CS01980,C01693,score unavailable,20-07-2022,CIBIL,,unknown,Excellent,0.1,ten,three,-1,-100,,,
+CS01981,C01000,790,24-02-2026,,  ,unknown,GOOD,-0.1,1,three,0,5000,,v2,
+CS01982,C00945,999,03-04-2025,Internal,Low,unknown,GOOD,,ten,1,-1,debt_unknown,31-12-2026,,TRUE
+CS01983,,464,14-12-2025,Experian,NULL,,Poor,-0.1,5,-1,5,5000,bad_date,v2,TRUE
+CS01984,C01799,999,01-03-2020,,,,Good,0.1,10,1,0,5000,,v2,Y
+CS01985,C00977,NULL,06-08-2020,,Medium,,,0.1,-1,three,-1,debt_unknown,bad_date,,Y
+CS01986,C00225,NULL,21-06-2023,Internal,Medium,,,-0.1,ten,,0,,18-11-2027,V1,TRUE
+CS01987,C01946,369,NULL,Internal,,,,,ten,three,-1,-100,,v2,
+CS01988,C00795,score unavailable,06-03-2026,NULL,NULL,,,0.5,5,,5,1000,bad_date,v2,
+CS01989,C01069,,05-06-2023,Experian,Low,,,0.5,5,three,5,debt_unknown, 2026/12/31 ,v1,
+CS01990,NULL,NULL,16-11-2022,,, MISSING ,GOOD,high,1,3,-1,-100,,v2,Y
+CS01991,C00923,599,12-03-2025,Experian,,,Excellent,0.1,1,-1,-1,5000,18-11-2027,v2, TRUE 
+CS01992, C01381 ,407,30-08-2021,Internal,,MISSING,GOOD,1.2,ten,,5,1000,31-12-2026,V1,N
+CS01993,C01386,,24-09-2024,CIBIL,Medium,MISSING,,high,1, three ,,1000,  ,V1,N
+CS01994,C01025,999,23-08-2024,Internal,High,unknown,,0.1,5,0,2,25000,bad_date,v1,N
+CS01995,C00989,, 2026-08-20 ,,Medium,MISSING,Good,-0.1,,0,5,-100,,v1,Y
+ CS01996 ,C00178,,13-12-2022,Internal,High,MISSING,Poor,-0.1,,three,,debt_unknown,31-12-2026,v1,
+CS01997,C01743,score unavailable,12-03-2024,Internal,,MISSING,,1.2, ten ,,2,debt_unknown,bad_date,,
+CS01998, C00932 ,565,07-09-2022,Experian,,, Excellent ,,,1,,5000,bad_date,v1,TRUE
+CS01999,C00585,,19-09-2024,Internal,  ,,GOOD,1.2,5,-1,5,5000,,v2,TRUE
+CS02000,C00033,score unavailable,11-01-2024,Experian,,MISSING,Poor,1.2,5,,-1,-100, 2026/12/31 ,,N
